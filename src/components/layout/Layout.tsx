@@ -1,14 +1,22 @@
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { TopNav, BottomNav, SiteFooter } from "./Navigation";
 
 const ROUTE_TITLES: Record<string, string> = {
   "/": "Ocean Samurai | Japanese Hibachi & Sushi Bar",
   "/menu": "Menu | Ocean Samurai",
-  "/locations": "Locations & Online Ordering | Ocean Samurai",
-  "/guide": "All You Can Eat Guide & Rules | Ocean Samurai",
-  "/hiring": "Careers & Hiring | Ocean Samurai",
+  "/locations": "Locations & Hours | Ocean Samurai",
+  "/guide": "All You Can Eat Guide & Pricing | Ocean Samurai",
+  "/hiring": "Careers | Ocean Samurai",
 };
+
+function PageFallback() {
+  return (
+    <div className="flex min-h-[55vh] items-center justify-center bg-obsidian px-6 text-xs uppercase tracking-[0.26em] text-gold-light">
+      Loading...
+    </div>
+  );
+}
 
 export default function Layout() {
   const { pathname, hash } = useLocation();
@@ -31,10 +39,12 @@ export default function Layout() {
   }, [pathname, hash]);
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-hidden bg-background text-foreground">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-obsidian text-ivory">
       <TopNav />
-      <main className="flex-1 pb-24 md:pb-0">
-        <Outlet />
+      <main className="flex-1 pb-20 md:pb-0">
+        <Suspense fallback={<PageFallback />}>
+          <Outlet />
+        </Suspense>
       </main>
       <SiteFooter />
       <BottomNav />

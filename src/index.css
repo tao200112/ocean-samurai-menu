@@ -5,38 +5,53 @@
 @source not "../node_modules/**";
 
 @theme {
-  --color-primary: #087fa3;
-  --color-primary-foreground: #ffffff;
-  --color-background: #eaf8fb;
-  --color-background-light: #ffffff;
-  --color-surface: #ffffff;
-  --color-surface-foreground: #07384e;
-  --color-muted: #d8f4fa;
-  --color-muted-foreground: #476879;
-  --color-accent: #ff6b3d;
-  --color-coral: #ff6b3d;
-  --color-ocean-50: #f1fbfd;
-  --color-ocean-100: #d8f4fa;
-  --color-ocean-200: #a9e4ef;
-  --color-ocean-500: #18a7c9;
-  --color-ocean-600: #087fa3;
-  --color-ocean-700: #076885;
-  --color-ocean-800: #07536d;
-  --color-ocean-900: #07384e;
-  --color-ocean-950: #052333;
-  
-  --font-sans: "Plus Jakarta Sans", sans-serif;
-  --font-serif: "Fraunces", serif;
-  --font-mono: "DM Mono", monospace;
+  /* Midnight Ocean & Champagne Gold Editorial Palette */
+  --color-obsidian: #090d11;
+  --color-obsidian-deep: #06090c;
+  --color-obsidian-soft: #0e141b;
+  --color-surface: #121922;
+  --color-surface-elevated: #17202b;
+  --color-surface-foreground: #ece4d6;
+
+  --color-background: #090d11;
+  --color-foreground: #ece4d6;
+
+  --color-gold: #c9a25a;
+  --color-gold-light: #e2c48a;
+  --color-gold-dim: #9c7c40;
+  --color-primary: #c9a25a;
+  --color-primary-foreground: #090d11;
+
+  --color-ivory: #ece4d6;
+  --color-ivory-soft: #d5cdc0;
+  --color-muted: #161f29;
+  --color-muted-foreground: #96a0ab;
+
+  --color-accent: #c9a25a;
+  --color-crimson: #c84b36;
+  --color-raw: #7fc4e6;
+  --color-veg: #6fbf8b;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-surface-foreground);
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
   font-family: var(--font-sans);
+  font-weight: 300;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
+/* Subtle deep-ocean ambient glow */
 body::before {
   content: "";
   position: fixed;
@@ -44,10 +59,8 @@ body::before {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 18% 12%, rgba(24, 167, 201, 0.12), transparent 28%),
-    repeating-linear-gradient(90deg, rgba(5, 35, 51, 0.018), rgba(5, 35, 51, 0.018) 1px, transparent 1px, transparent 4px);
-  mix-blend-mode: soft-light;
-  opacity: 0.7;
+    radial-gradient(ellipse 65% 45% at 15% 10%, rgba(28, 72, 102, 0.14), transparent 60%),
+    radial-gradient(ellipse 55% 45% at 88% 82%, rgba(201, 162, 90, 0.06), transparent 60%);
 }
 
 #root {
@@ -62,95 +75,223 @@ body,
   overflow-x: clip;
 }
 
-.ocean-hero {
-  background:
-    radial-gradient(circle at 14% 20%, rgba(255, 255, 255, 0.95), transparent 28%),
-    radial-gradient(circle at 82% 18%, rgba(24, 167, 201, 0.32), transparent 30%),
-    linear-gradient(135deg, #f7fdff 0%, #d8f4fa 46%, #9edfec 100%);
+::selection {
+  background: rgba(201, 162, 90, 0.28);
+  color: #fffaf0;
 }
 
-.wave-field {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 20% 80%, rgba(255, 255, 255, 0.65), transparent 28%),
-    repeating-radial-gradient(ellipse at 85% 12%, rgba(7, 83, 109, 0.16) 0 2px, transparent 2px 18px);
-  mask-image: linear-gradient(120deg, transparent 0%, black 18%, black 82%, transparent 100%);
-  animation: ocean-drift 18s ease-in-out infinite alternate;
+/* Editorial Gold Divider */
+.gold-rule {
+  width: 64px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
 }
 
-.hero-food-float {
-  animation: hero-float 7s ease-in-out infinite;
+.gold-rule-left {
+  width: 64px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--color-gold), rgba(201, 162, 90, 0.15));
 }
 
-.menu-tide-card {
+/* Editorial Eyebrow */
+.editorial-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* Gold Underline Sweep on Nav Links */
+.nav-sweep {
   position: relative;
-  min-height: 22rem;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-sweep::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -4px;
+  height: 1px;
+  background-color: var(--color-gold);
+  transition: right 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.nav-sweep:hover::after,
+.nav-sweep[data-active="true"]::after {
+  right: 0;
+}
+
+/* Double-Framed Editorial Pricing Card */
+.editorial-pcard {
+  position: relative;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 162, 90, 0.22);
+  background: linear-gradient(180deg, #131c26 0%, #0d131a 100%);
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.35s ease, box-shadow 0.4s ease;
+}
+
+.editorial-pcard::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 162, 90, 0.1);
+  pointer-events: none;
+}
+
+.editorial-pcard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(201, 162, 90, 0.42);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.52);
+}
+
+.editorial-pcard-feature {
+  border-color: rgba(201, 162, 90, 0.48);
+  background: linear-gradient(180deg, #1b2228 0%, #10151b 100%);
+  box-shadow: 0 26px 65px rgba(0, 0, 0, 0.55);
+}
+
+.editorial-pcard-feature::before {
+  border-color: rgba(201, 162, 90, 0.2);
+}
+
+/* Dotted Pricing Leader */
+.dotted-leader {
+  flex: 1 1 auto;
+  height: 1px;
+  margin: 0 0.75rem;
+  border-bottom: 1px dotted rgba(236, 228, 214, 0.24);
+  transform: translateY(-4px);
+}
+
+/* Editorial Photo L-Bracket Accent */
+.photo-l-frame {
+  position: relative;
+}
+
+.photo-l-frame::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: -14px;
+  width: 112px;
+  height: 112px;
+  border-top: 1px solid rgba(201, 162, 90, 0.55);
+  border-left: 1px solid rgba(201, 162, 90, 0.55);
+  pointer-events: none;
+}
+
+/* Mosaic Gallery Hover Frame */
+.mosaic-tile {
+  position: relative;
   overflow: hidden;
-  border-radius: 2rem;
-  background: #07384e;
-  box-shadow: 0 24px 60px rgba(5, 35, 51, 0.16);
-  transition: transform 220ms ease, box-shadow 220ms ease;
+  border-radius: 10px;
+  border: 1px solid rgba(201, 162, 90, 0.16);
+  background: #0d131a;
 }
 
-.menu-tide-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 30px 70px rgba(5, 35, 51, 0.24);
+.mosaic-tile img {
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.6s ease;
 }
 
-.sushi-rail-track {
-  animation: sushi-rail 38s linear infinite;
+.mosaic-tile:hover img {
+  transform: scale(1.06);
+  filter: brightness(1.06) saturate(1.08);
 }
 
-.sushi-rail:hover .sushi-rail-track {
-  animation-play-state: paused;
+.mosaic-tile::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(226, 196, 138, 0.55);
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
 }
 
-@keyframes ocean-drift {
-  from {
-    transform: translate3d(-1.5%, -1%, 0) scale(1);
+.mosaic-tile:hover::after {
+  opacity: 1;
+}
+
+/* Scroll Reveal Animations */
+.rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+.rv.d1 {
+  transition-delay: 0.12s;
+}
+
+.rv.d2 {
+  transition-delay: 0.24s;
+}
+
+.rv.d3 {
+  transition-delay: 0.36s;
+}
+
+/* Hero Scroll Cue Dot */
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
   }
-  to {
-    transform: translate3d(1.5%, 1%, 0) scale(1.03);
+  25% {
+    opacity: 1;
   }
-}
-
-@keyframes hero-float {
-  0%,
+  75% {
+    transform: translateY(14px);
+    opacity: 1;
+  }
   100% {
-    transform: translateY(0) rotate(-0.6deg);
-  }
-  50% {
-    transform: translateY(-14px) rotate(0.4deg);
+    transform: translateY(18px);
+    opacity: 0;
   }
 }
 
-@keyframes sushi-rail {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+.scroll-cue-dot {
+  animation: scroll-cue 2.2s ease-in-out infinite;
+}
+
+/* Dark-Styled Embedded Map */
+.dark-map-frame {
+  filter: grayscale(1) invert(0.92) contrast(0.92) brightness(0.88) hue-rotate(190deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .wave-field,
-  .hero-food-float,
-  .sushi-rail-track {
-    animation-duration: 1ms;
-    animation-iteration-count: 1;
+  html {
+    scroll-behavior: auto;
+  }
+  .rv {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .scroll-cue-dot {
+    animation: none;
+  }
+  .mosaic-tile img {
+    transition: none;
   }
 }
 
 @utility scrollbar-hide {
-  /* IE and Edge */
   -ms-overflow-style: none;
-  /* Firefox */
   scrollbar-width: none;
-  /* Safari and Chrome */
   &::-webkit-scrollbar {
     display: none;
   }
