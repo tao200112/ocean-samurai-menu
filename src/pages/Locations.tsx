@@ -1,10 +1,23 @@
 import React from "react";
 import { Button } from "@/components/ui/button";
-import { MapPin, Phone, Navigation, Clock, ShoppingBag, Instagram, Facebook } from "lucide-react";
+import {
+  ArrowRight,
+  MapPin,
+  Phone,
+  Navigation,
+  Clock,
+  ShoppingBag,
+  Instagram,
+  Facebook,
+  Sparkles,
+} from "lucide-react";
+import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import { ONLINE_ORDER_LINKS } from "@/lib/onlineOrder";
 import { SOCIAL_LINKS } from "@/lib/siteLinks";
 import { DINNER_AYCE, LUNCH_AYCE } from "@/lib/ayceConfig";
+import { EXPRESS_LOCATION } from "@/lib/expressMenu";
+import { SpotlightCard } from "@/components/SpotlightCard";
 import { useScrollReveal } from "@/lib/useReveal";
 
 type Location = {
@@ -27,7 +40,7 @@ const LOCATIONS: Location[] = [
   {
     id: "christiansburg",
     name: "Ocean Samurai Christiansburg",
-    shortName: "Christiansburg",
+    shortName: "Christiansburg, VA",
     address: "1635 N Franklin St, Christiansburg, VA 24073",
     phone: "+1 (540) 757-0888",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=1635+N+Franklin+St,+Christiansburg,+VA+24073",
@@ -51,7 +64,7 @@ const LOCATIONS: Location[] = [
   {
     id: "blacksburg",
     name: "Ocean Samurai Blacksburg",
-    shortName: "Blacksburg",
+    shortName: "Blacksburg, VA",
     address: "1560 S Main St #116, Blacksburg, VA 24060",
     phone: "+1 (540) 951-0068",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=1560+S+Main+St+%23116,+Blacksburg,+VA+24060",
@@ -74,7 +87,7 @@ const LOCATIONS: Location[] = [
   },
 ];
 
-const LocationCard: React.FC<{ loc: Location; featured?: boolean }> = ({ loc, featured = false }) => {
+const LocationCard: React.FC<{ loc: Location }> = ({ loc }) => {
   const isPaused = loc.ayceTone === "paused";
   const today = new Intl.DateTimeFormat("en-US", {
     weekday: "long",
@@ -82,54 +95,42 @@ const LocationCard: React.FC<{ loc: Location; featured?: boolean }> = ({ loc, fe
   }).format(new Date());
 
   return (
-    <article
-      className={cn(
-        "rv editorial-pcard flex flex-col overflow-hidden p-6 sm:p-8",
-        featured && "editorial-pcard-feature"
-      )}
-    >
+    <SpotlightCard className="rv overflow-hidden rounded-[2rem] border border-ocean-900/10 bg-white p-6 shadow-xl shadow-ocean-900/8 sm:p-7">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <span
             className={cn(
-              "inline-flex rounded-[2px] border px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.2em]",
-              isPaused
-                ? "border-gold/25 bg-obsidian/70 text-muted-foreground"
-                : "border-gold/55 bg-gold/16 text-gold-light"
+              "inline-flex rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-[0.16em] text-white",
+              isPaused ? "bg-ocean-700" : "bg-coral"
             )}
           >
             {loc.ayceStatus}
           </span>
-          <h2 className="mt-4 font-serif text-4xl font-medium text-ivory">{loc.shortName}</h2>
+          <h2 className="mt-4 text-3xl font-black tracking-tight text-ocean-950">{loc.shortName}</h2>
         </div>
-        <a
-          href={loc.callUrl}
-          className="text-sm font-normal tracking-[0.06em] text-gold-light transition hover:text-ivory"
-        >
+        <a href={loc.callUrl} className="text-sm font-black text-cyan-700 hover:text-ocean-950">
           {loc.phone}
         </a>
       </div>
 
-      <div className="mt-5 space-y-2.5 text-sm font-light text-ivory-soft">
-        <p className="flex items-start gap-2.5">
-          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-          <span>{loc.address}</span>
-        </p>
-      </div>
+      <p className="mt-4 flex items-start gap-2.5 text-sm font-semibold leading-relaxed text-ocean-800">
+        <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-700" />
+        <span>{loc.address}</span>
+      </p>
 
       {loc.note && (
-        <p className="mt-4 flex items-center rounded-[8px] border border-gold/18 bg-obsidian/65 px-4 py-3 text-xs leading-relaxed text-ivory-soft/90 lg:min-h-[64px]">
+        <div className="mt-4 flex items-center rounded-2xl border border-ocean-700/15 bg-cyan-50 p-4 text-xs font-semibold leading-relaxed text-ocean-800 lg:min-h-[64px]">
           {loc.note}
-        </p>
+        </div>
       )}
 
       {/* Store Hours with Live Today Highlight */}
-      <div className="mt-6 border-t border-gold/16 pt-5">
-        <p className="mb-3 flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-gold">
+      <div className="mt-5 rounded-2xl border border-ocean-900/10 bg-[#f6fcfd] p-4">
+        <p className="mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-cyan-700">
           <Clock className="h-3.5 w-3.5" />
           Store Hours
         </p>
-        <div className="divide-y divide-gold/10 text-sm">
+        <div className="divide-y divide-ocean-900/8 text-sm">
           {loc.hours.map((h) => {
             const isToday = h.day === today;
             const isClosed = h.time === "Closed";
@@ -137,21 +138,18 @@ const LocationCard: React.FC<{ loc: Location; featured?: boolean }> = ({ loc, fe
               <div
                 key={h.day}
                 className={cn(
-                  "grid grid-cols-[100px_1fr] items-baseline gap-3 py-2",
-                  isToday && "font-medium text-gold-light"
+                  "grid grid-cols-[96px_1fr] items-baseline gap-3 py-1.5",
+                  isToday && "font-black text-ocean-950"
                 )}
               >
-                <span className={cn("flex items-center gap-1.5", !isToday && "text-muted-foreground")}>
+                <span className={cn("flex items-center gap-1.5", !isToday && "font-bold text-ocean-700")}>
                   {h.day}
-                  {isToday && (
-                    <span className="h-1.5 w-1.5 rounded-full bg-gold-light" aria-label="Today" />
-                  )}
+                  {isToday && <span className="h-2 w-2 rounded-full bg-coral" aria-label="Today" />}
                 </span>
                 <span
                   className={cn(
                     "text-right",
-                    isClosed && !isToday && "text-[#ff7d66]/85",
-                    !isClosed && !isToday && "text-ivory-soft"
+                    isClosed ? "font-bold text-coral" : isToday ? "text-cyan-700" : "font-semibold text-ocean-900"
                   )}
                 >
                   {h.time}
@@ -164,19 +162,19 @@ const LocationCard: React.FC<{ loc: Location; featured?: boolean }> = ({ loc, fe
 
       {/* Actions */}
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
-        <Button asChild className="w-full gap-2 sm:col-span-3">
+        <Button asChild className="w-full gap-2 rounded-full bg-ocean-900 text-white hover:bg-ocean-800 sm:col-span-3">
           <a href={loc.orderUrl} target="_blank" rel="noopener noreferrer">
             <ShoppingBag className="h-4 w-4" />
             Order Online
           </a>
         </Button>
-        <Button asChild variant="outline" className="w-full gap-2 sm:col-span-2">
+        <Button asChild variant="outline" className="w-full gap-2 rounded-full border-ocean-700/20 text-ocean-900 sm:col-span-2">
           <a href={loc.mapUrl} target="_blank" rel="noopener noreferrer">
             <Navigation className="h-4 w-4" />
             Directions
           </a>
         </Button>
-        <Button asChild variant="secondary" className="w-full gap-2">
+        <Button asChild variant="secondary" className="w-full gap-2 rounded-full bg-cyan-50 text-ocean-900 hover:bg-cyan-100">
           <a href={loc.callUrl}>
             <Phone className="h-4 w-4" />
             Call
@@ -184,17 +182,17 @@ const LocationCard: React.FC<{ loc: Location; featured?: boolean }> = ({ loc, fe
         </Button>
       </div>
 
-      {/* Dark-Styled Map Embed */}
-      <div className="mt-6 overflow-hidden rounded-[10px] border border-gold/20 bg-obsidian-deep">
+      {/* Map */}
+      <div className="mt-5 overflow-hidden rounded-2xl border border-ocean-900/10">
         <iframe
           title={`${loc.name} Map`}
           src={loc.mapEmbedUrl}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          className="dark-map-frame h-52 w-full border-0"
+          className="h-52 w-full border-0"
         />
       </div>
-    </article>
+    </SpotlightCard>
   );
 };
 
@@ -202,71 +200,108 @@ export default function LocationsPage() {
   useScrollReveal();
 
   return (
-    <div id="order" className="bg-obsidian px-5 py-14 text-ivory sm:px-8 lg:py-20">
-      <div className="mx-auto max-w-[1200px]">
-        <section className="rv mx-auto max-w-2xl text-center">
-          <p className="editorial-eyebrow">Visit Us &middot; Order Online</p>
-          <h1 className="mt-3 font-serif text-4xl font-medium leading-[1.06] text-ivory sm:text-6xl">
-            Two <em className="italic text-gold-light">Locations</em> to Serve You
-          </h1>
-          <div className="gold-rule mx-auto mt-5" />
-          <p className="mt-5 text-sm font-light leading-relaxed text-ivory-soft/90 sm:text-base">
-            Lunch AYCE pricing ({LUNCH_AYCE.adultPrice}) is offered Monday to Friday, 11:00 AM–3:00 PM. Dinner pricing ({DINNER_AYCE.adultPrice}) applies weeknights and all day Saturday &amp; Sunday.
-          </p>
+    <div id="order" className="relative overflow-hidden bg-[#eaf8fb] px-5 py-10 sm:px-8 lg:py-14">
+      <div className="wave-field opacity-60" />
+      <div className="relative mx-auto max-w-7xl">
+        <section className="rv grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
+          <div>
+            <p className="text-xs font-black uppercase tracking-[0.24em] text-cyan-700">Visit Us &middot; Order Online</p>
+            <h1 className="mt-3 max-w-3xl font-serif text-5xl font-black leading-tight tracking-[-0.035em] text-ocean-950 sm:text-6xl">
+              Three locations across VA &amp; NC.
+            </h1>
+            <p className="mt-5 max-w-2xl text-base font-semibold leading-relaxed text-ocean-800">
+              Choose Christiansburg or Blacksburg for our full-service sushi &amp; hibachi menu, or explore our brand-new Express location in Greensboro, NC.
+            </p>
+          </div>
+          <img
+            src="/home/location-order-table.webp"
+            alt="Ocean Samurai dining table and sushi spread"
+            className="h-72 w-full rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/15 ring-1 ring-white/80 lg:h-96"
+          />
         </section>
 
-        <section className="mt-12 grid items-start gap-7 lg:grid-cols-2">
-          {LOCATIONS.map((loc, idx) => (
-            <LocationCard key={loc.id} loc={loc} featured={idx === 0} />
+        {/* VA Locations */}
+        <section className="mt-10 grid items-start gap-6 lg:grid-cols-2">
+          {LOCATIONS.map((loc) => (
+            <LocationCard key={loc.id} loc={loc} />
           ))}
         </section>
 
-        <section className="rv editorial-pcard mt-10 p-7 sm:p-9">
+        {/* Greensboro NC — Ocean Samurai Express */}
+        <section className="mt-8">
+          <SpotlightCard className="rv rounded-[2rem] bg-ocean-950 p-6 text-white shadow-2xl shadow-ocean-900/20 sm:p-8">
+            <div className="grid items-center gap-8 lg:grid-cols-[1fr_1fr]">
+              <div>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-coral px-3.5 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-white">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  New Concept · Separate Express Menu
+                </span>
+                <h2 className="mt-4 font-serif text-4xl font-black text-white">
+                  Greensboro, NC — Express
+                </h2>
+                <p className="mt-3 flex items-start gap-2.5 text-sm font-semibold text-cyan-100">
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
+                  <span>{EXPRESS_LOCATION.address}</span>
+                </p>
+                <p className="mt-4 rounded-2xl border border-white/12 bg-white/8 p-4 text-xs font-semibold leading-relaxed text-cyan-50/90">
+                  Ocean Samurai Express features its own dedicated menu: Build-Your-Own Bowls (from $9.99), 10 Signature Sushi Tacos, Flame-Seared Aburi Nigiri, and $10 / $15 Tue–Fri Lunch Combos (11AM–4PM).
+                </p>
+
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Button className="gap-2 rounded-full bg-coral text-white hover:bg-coral/90" asChild>
+                    <Link to="/express">
+                      View Express Menu
+                      <ArrowRight className="h-4 w-4" />
+                    </Link>
+                  </Button>
+                  <Button
+                    variant="outline"
+                    className="gap-2 rounded-full border-white/25 bg-white/10 text-white hover:bg-white/20"
+                    asChild
+                  >
+                    <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
+                      <Navigation className="h-4 w-4" />
+                      Directions
+                    </a>
+                  </Button>
+                </div>
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-white/15 bg-white">
+                <iframe
+                  title="Ocean Samurai Express Greensboro Map"
+                  src={EXPRESS_LOCATION.mapEmbedUrl}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  className="h-64 w-full border-0"
+                />
+              </div>
+            </div>
+          </SpotlightCard>
+        </section>
+
+        {/* Social Strip */}
+        <section className="rv mt-8 rounded-[2rem] bg-white p-6 shadow-xl shadow-ocean-900/8 sm:p-7">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <p className="editorial-eyebrow">Stay Connected</p>
-              <h2 className="mt-2 font-serif text-3xl font-medium text-ivory">
-                Follow Both Ocean Samurai Locations
-              </h2>
-              <p className="mt-1.5 text-sm font-light text-muted-foreground">
-                Store updates, seasonal rolls, specials, and announcements.
-              </p>
+              <h2 className="text-2xl font-black text-ocean-950">Follow Ocean Samurai.</h2>
+              <p className="mt-1 text-sm font-semibold text-ocean-700">Updates, photos, specials, and announcements.</p>
             </div>
-            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-              <a
-                href={SOCIAL_LINKS.instagramBlacksburg}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] border border-gold/30 px-4 text-xs uppercase tracking-[0.14em] text-ivory-soft transition hover:border-gold hover:bg-gold/10 hover:text-gold-light"
-              >
-                <Instagram className="h-3.5 w-3.5 text-gold" />
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              <a href={SOCIAL_LINKS.instagramBlacksburg} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-ocean-900/15 px-4 text-sm font-bold text-ocean-900 hover:bg-cyan-50">
+                <Instagram className="h-4 w-4 text-cyan-700" />
                 Blacksburg IG
               </a>
-              <a
-                href={SOCIAL_LINKS.instagramChristiansburg}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] border border-gold/30 px-4 text-xs uppercase tracking-[0.14em] text-ivory-soft transition hover:border-gold hover:bg-gold/10 hover:text-gold-light"
-              >
-                <Instagram className="h-3.5 w-3.5 text-gold" />
+              <a href={SOCIAL_LINKS.instagramChristiansburg} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-ocean-900/15 px-4 text-sm font-bold text-ocean-900 hover:bg-cyan-50">
+                <Instagram className="h-4 w-4 text-cyan-700" />
                 Christiansburg IG
               </a>
-              <a
-                href={SOCIAL_LINKS.facebookBlacksburg}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] border border-gold/30 px-4 text-xs uppercase tracking-[0.14em] text-ivory-soft transition hover:border-gold hover:bg-gold/10 hover:text-gold-light"
-              >
-                <Facebook className="h-3.5 w-3.5 text-gold" />
+              <a href={SOCIAL_LINKS.facebookBlacksburg} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-ocean-900/15 px-4 text-sm font-bold text-ocean-900 hover:bg-cyan-50">
+                <Facebook className="h-4 w-4 text-cyan-700" />
                 Blacksburg FB
               </a>
-              <a
-                href={SOCIAL_LINKS.facebookChristiansburg}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] border border-gold/30 px-4 text-xs uppercase tracking-[0.14em] text-ivory-soft transition hover:border-gold hover:bg-gold/10 hover:text-gold-light"
-              >
-                <Facebook className="h-3.5 w-3.5 text-gold" />
+              <a href={SOCIAL_LINKS.facebookChristiansburg} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-ocean-900/15 px-4 text-sm font-bold text-ocean-900 hover:bg-cyan-50">
+                <Facebook className="h-4 w-4 text-cyan-700" />
                 Christiansburg FB
               </a>
             </div>

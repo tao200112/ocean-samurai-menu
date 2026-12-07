@@ -16,19 +16,18 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <Comp
         ref={ref}
         className={cn(
-          "inline-flex items-center justify-center rounded-[2px] font-sans text-xs font-medium uppercase tracking-[0.2em] transition-all duration-300 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold disabled:pointer-events-none disabled:opacity-50 active:scale-[0.98]",
+          "inline-flex items-center justify-center rounded-xl text-sm font-bold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:pointer-events-none disabled:opacity-50 active:scale-95",
           {
-            "bg-gold text-obsidian hover:bg-gold-light shadow-[0_8px_28px_rgba(201,162,90,0.18)]":
+            "btn-ocean-sheen bg-primary text-primary-foreground shadow-lg shadow-primary/20 hover:bg-primary/90":
               variant === "default",
-            "border border-gold/55 bg-transparent text-ivory hover:border-gold-light hover:bg-gold/12 hover:text-gold-light":
+            "border border-primary/20 bg-transparent text-primary hover:bg-primary/10":
               variant === "outline",
-            "bg-transparent text-ivory-soft hover:bg-gold/10 hover:text-gold-light":
-              variant === "ghost",
-            "border border-gold/25 bg-surface-elevated text-ivory hover:border-gold/50 hover:text-gold-light":
+            "hover:bg-primary/10 text-primary": variant === "ghost",
+            "bg-surface text-surface-foreground hover:bg-surface/80":
               variant === "secondary",
-            "h-11 px-6": size === "default",
-            "h-9 px-4 text-[11px]": size === "sm",
-            "h-13 px-8 text-[13px]": size === "lg",
+            "h-12 px-6 py-3": size === "default",
+            "h-9 px-4 text-xs": size === "sm",
+            "h-14 px-8 text-lg": size === "lg",
             "h-10 w-10": size === "icon",
           },
           className

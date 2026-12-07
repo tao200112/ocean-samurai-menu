@@ -94,4 +94,14 @@ export const AYCE_RULES = [
     description: "18% gratuity will be added to parties of 5 or more.",
     highlight: "18% · Parties of 5+",
   },
+  {
+    title: "Last Seating",
+    description: "Last AYCE seating is 90 minutes before closing time so every guest enjoys a full dining window.",
+    highlight: "90 Min Before Close",
+  },
+  {
+    title: "Substitutions & Requests",
+    description: "Some custom substitutions may carry a surcharge. Please ask your server or manager before making requests.",
+    highlight: "Ask Server",
+  },
 ] as const;

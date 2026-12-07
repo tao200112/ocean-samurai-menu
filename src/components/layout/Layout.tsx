@@ -1,18 +1,20 @@
 import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { TopNav, BottomNav, SiteFooter } from "./Navigation";
+import { ScrollProgressBar } from "@/components/ScrollProgressBar";
 
 const ROUTE_TITLES: Record<string, string> = {
   "/": "Ocean Samurai | Japanese Hibachi & Sushi Bar",
   "/menu": "Menu | Ocean Samurai",
   "/locations": "Locations & Hours | Ocean Samurai",
   "/guide": "All You Can Eat Guide & Pricing | Ocean Samurai",
-  "/hiring": "Careers | Ocean Samurai",
+  "/express": "Ocean Samurai Express — Greensboro, NC | Bowls, Sushi Tacos & Aburi Nigiri",
+  "/hiring": "Hiring & Careers | Ocean Samurai",
 };
 
 function PageFallback() {
   return (
-    <div className="flex min-h-[55vh] items-center justify-center bg-obsidian px-6 text-xs uppercase tracking-[0.26em] text-gold-light">
+    <div className="flex min-h-[55vh] items-center justify-center bg-[#f6fcfd] px-6 text-sm font-bold text-ocean-700">
       Loading...
     </div>
   );
@@ -39,9 +41,10 @@ export default function Layout() {
   }, [pathname, hash]);
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-clip bg-obsidian text-ivory">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-background text-surface-foreground">
+      <ScrollProgressBar />
       <TopNav />
-      <main className="flex-1 pb-20 md:pb-0">
+      <main className="flex-1 pb-24 md:pb-0">
         <Suspense fallback={<PageFallback />}>
           <Outlet />
         </Suspense>

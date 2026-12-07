@@ -117,102 +117,73 @@ export default function MenuPage() {
   };
 
   return (
-    <div className="flex h-full min-w-0 flex-col overflow-x-clip bg-obsidian text-ivory">
-      {/* Editorial Menu Header + Lunch/Dinner Pricing Ribbon */}
-      <section className="border-b border-gold/18 bg-obsidian-soft px-5 py-10 sm:px-8">
-        <div className="mx-auto max-w-[1200px]">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <p className="editorial-eyebrow">Made Fresh to Order</p>
-              <h1 className="mt-2 font-serif text-4xl font-medium tracking-[0.01em] text-ivory sm:text-5xl">
-                Our <em className="italic text-gold-light">Menu</em>
-              </h1>
-              <div className="gold-rule-left mt-4" />
-            </div>
-
-            <div className="grid gap-3 sm:grid-cols-2">
-              <div className="rounded-[8px] border border-gold/22 bg-surface px-4 py-3">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-gold">
-                  Lunch AYCE · {LUNCH_AYCE.scheduleShort}
-                </p>
-                <p className="mt-1 font-serif text-2xl font-medium text-gold-light">
-                  {LUNCH_AYCE.adultPrice}
-                  <span className="ml-2 font-sans text-xs font-light text-muted-foreground">
-                    Kids 4–10 {LUNCH_AYCE.brackets[1].price} · 3 &amp; Under Free
-                  </span>
-                </p>
-              </div>
-              <div className="rounded-[8px] border border-gold/42 bg-surface-elevated px-4 py-3">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-gold-light">
-                  Dinner AYCE · {DINNER_AYCE.scheduleShort}
-                </p>
-                <p className="mt-1 font-serif text-2xl font-medium text-gold-light">
-                  {DINNER_AYCE.adultPrice}
-                  <span className="ml-2 font-sans text-xs font-light text-muted-foreground">
-                    Kids 4–10 {DINNER_AYCE.brackets[1].price} · 3 &amp; Under Free
-                  </span>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-gold/12 pt-4 text-xs text-muted-foreground">
-            <p>
-              Up to 4 regular items + 4 orders of sashimi or nigiri per person per round &middot; Roll add-ons +$1/roll &middot; Sashimi +$1/2 pcs
-            </p>
+    <div className="flex h-full min-w-0 flex-col overflow-x-clip bg-[#f6fcfd] text-ocean-950">
+      {/* Compact Lunch & Dinner AYCE Context Strip */}
+      <div className="border-b border-ocean-900/10 bg-ocean-950 px-4 py-3 text-white sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <p className="font-semibold text-cyan-50/90">
+            <strong className="font-black text-white">Lunch AYCE:</strong> {LUNCH_AYCE.adultPrice} (Mon–Fri 11AM–3PM)
+            <span className="mx-2 text-cyan-200/60">|</span>
+            <strong className="font-black text-white">Dinner AYCE:</strong> {DINNER_AYCE.adultPrice} (Nights &amp; Weekends)
+          </p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link
+              to="/express"
+              className="inline-flex items-center gap-1 font-black text-coral transition hover:text-white"
+            >
+              Greensboro Express Menu
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
             <Link
               to="/guide"
-              className="inline-flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-[0.2em] text-gold-light transition hover:text-ivory"
+              className="inline-flex items-center gap-1 font-black text-cyan-200 transition hover:text-white"
             >
-              Full AYCE Rules
+              AYCE Rules
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
         </div>
-      </section>
+      </div>
 
-      {/* Sticky Category Navigation */}
-      <div className="sticky top-[61px] z-30 border-b border-gold/18 bg-obsidian/95 shadow-[0_10px_28px_rgba(0,0,0,0.45)] backdrop-blur-md">
-        <div className="relative mx-auto max-w-[1200px]">
-          <div className="flex overflow-x-auto px-5 pt-2.5 pr-12 scrollbar-hide sm:px-8 sm:pr-14">
-            <div className="flex gap-6">
-              {CATEGORIES.map((cat) => {
-                const isActive = activeCategory === cat;
-                return (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setActiveCategory(cat)}
+      {/* Sticky Category Tabs */}
+      <div className="sticky top-[65px] z-30 border-b border-ocean-900/10 bg-white/95 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
+        <div className="relative mx-auto max-w-7xl">
+          <div className="flex overflow-x-auto px-4 pt-2 pr-12 scrollbar-hide sm:px-6 sm:pr-14">
+            <div className="flex gap-5">
+              {CATEGORIES.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveCategory(cat)}
+                  className={cn(
+                    "flex items-center gap-1.5 whitespace-nowrap border-b-2 pb-3 pt-1 text-sm font-bold tracking-wide transition-colors",
+                    activeCategory === cat
+                      ? "border-ocean-700 text-ocean-950"
+                      : "border-transparent text-ocean-700 hover:text-ocean-950"
+                  )}
+                >
+                  <span>{cat}</span>
+                  <span
                     className={cn(
-                      "flex items-center gap-2 whitespace-nowrap border-b-2 pb-3 pt-1 text-[12px] uppercase tracking-[0.16em] transition-colors",
-                      isActive
-                        ? "border-gold font-medium text-gold-light"
-                        : "border-transparent font-normal text-muted-foreground hover:text-ivory"
+                      "rounded-full px-1.5 py-0.5 text-[10px] font-black",
+                      activeCategory === cat ? "bg-ocean-100 text-ocean-900" : "bg-ocean-50 text-ocean-600"
                     )}
                   >
-                    <span>{cat}</span>
-                    <span
-                      className={cn(
-                        "rounded-[2px] px-1.5 py-0.5 text-[10px]",
-                        isActive ? "bg-gold/18 text-gold-light" : "bg-surface-elevated text-muted-foreground"
-                      )}
-                    >
-                      {categoryCounts[cat] || 0}
-                    </span>
-                  </button>
-                );
-              })}
+                    {categoryCounts[cat] || 0}
+                  </span>
+                </button>
+              ))}
             </div>
           </div>
-          <div className="pointer-events-none absolute inset-y-0 right-0 w-14 bg-gradient-to-l from-obsidian to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-white to-transparent" />
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-[1200px] space-y-7 px-5 py-8 sm:px-8">
-        {/* Contextual Surcharge Callout */}
+      <div className="mx-auto w-full max-w-7xl space-y-6 p-4 sm:p-6">
+        {/* Contextual Surcharge Note for Sashimi / Add-ons */}
         {(activeCategory === "Sashimi" || activeCategory === "Add-ons") && (
-          <div className="flex items-start gap-3 rounded-[10px] border border-gold/30 bg-surface p-4 text-sm text-ivory-soft">
-            <Info className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+          <div className="flex items-start gap-3 rounded-2xl border border-cyan-600/20 bg-cyan-50/90 p-4 text-sm font-semibold text-ocean-900">
+            <Info className="mt-0.5 h-5 w-5 shrink-0 text-cyan-700" />
             <p>
               {activeCategory === "Sashimi"
                 ? "Sashimi is $1 extra per 2 pieces during All-You-Can-Eat. Guests may order up to 4 orders of sashimi or nigiri per person per round."
@@ -221,34 +192,34 @@ export default function MenuPage() {
           </div>
         )}
 
-        {/* Search & Dietary Filters */}
-        <div className="rounded-[12px] border border-gold/18 bg-surface p-4 sm:p-5">
+        {/* Search and Filters */}
+        <div className="rounded-[1.75rem] border border-ocean-900/10 bg-white p-4 shadow-sm sm:p-5">
           <div className="relative mb-4">
             <div className="pointer-events-none absolute inset-y-0 left-4 flex items-center">
-              <Search className="h-4 w-4 text-gold/75" />
+              <Search className="h-4 w-4 text-ocean-600" />
             </div>
             <input
               type="text"
-              placeholder="Search dishes, ingredients, sauces, or dietary notes..."
+              placeholder="Search dishes, ingredients, sauces, or dietary preferences..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="h-12 w-full rounded-[4px] border border-gold/22 bg-obsidian/80 pl-11 pr-10 text-sm text-ivory transition-colors placeholder:text-muted-foreground/75 focus:border-gold focus:outline-none"
+              className="h-12 w-full rounded-full border border-ocean-900/12 bg-[#f6fcfd] pl-11 pr-10 text-sm font-semibold text-ocean-950 transition-all placeholder:text-ocean-600/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-cyan-500/35"
             />
             {searchQuery && (
               <button
                 type="button"
                 aria-label="Clear search"
                 onClick={() => setSearchQuery("")}
-                className="absolute inset-y-0 right-3 flex items-center text-muted-foreground hover:text-gold-light"
+                className="absolute inset-y-0 right-3 flex items-center text-ocean-600 hover:text-ocean-950"
               >
                 <X className="h-4 w-4" />
               </button>
             )}
           </div>
 
-          <div className="mb-3 flex items-center gap-2 text-[11px] uppercase tracking-[0.24em] text-gold">
+          <div className="mb-3 flex items-center gap-2 text-xs font-black uppercase tracking-widest text-cyan-700">
             <SlidersHorizontal className="h-3.5 w-3.5" />
-            <h2>Filter by Dietary Preference</h2>
+            <h2>Filter by dietary preference</h2>
           </div>
 
           <div className="flex flex-wrap gap-2">
@@ -261,10 +232,10 @@ export default function MenuPage() {
                   onClick={() => toggleFilter(filter.key)}
                   aria-pressed={isActive}
                   className={cn(
-                    "flex h-9 shrink-0 items-center justify-center rounded-[2px] border px-4 text-[11px] font-medium uppercase tracking-[0.16em] transition-all duration-200",
+                    "flex h-9 shrink-0 items-center justify-center rounded-full border px-4 text-xs font-bold transition-colors",
                     isActive
-                      ? "border-gold bg-gold text-obsidian"
-                      : "border-gold/25 bg-obsidian/60 text-ivory-soft hover:border-gold/55 hover:text-gold-light"
+                      ? "border-ocean-900 bg-ocean-900 text-white shadow-sm"
+                      : "border-ocean-900/12 bg-white text-ocean-800 hover:bg-cyan-50 hover:text-ocean-950"
                   )}
                 >
                   {filter.label}
@@ -273,11 +244,11 @@ export default function MenuPage() {
             })}
           </div>
 
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-gold/12 pt-3">
-            <p className="text-xs tracking-[0.06em] text-muted-foreground" aria-live="polite">
-              Showing <span className="font-medium text-ivory">{filteredItems.length}</span> of {menuData.length} items
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-ocean-900/8 pt-3">
+            <p className="text-sm font-bold text-ocean-700" aria-live="polite">
+              Showing <span className="text-ocean-950">{filteredItems.length}</span> of {menuData.length} items
               {activeCategory !== "All" && (
-                <span className="text-gold-light"> &middot; {activeCategory}</span>
+                <span className="text-cyan-700"> in {activeCategory}</span>
               )}
             </p>
             {(searchQuery.trim() || activeFilters.length > 0 || activeCategory !== "All") && (
@@ -288,16 +259,16 @@ export default function MenuPage() {
                   setActiveFilters([]);
                   setActiveCategory("All");
                 }}
-                className="inline-flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-[0.18em] text-gold-light hover:text-ivory"
+                className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-cyan-700 hover:text-ocean-950"
               >
-                <X className="h-3.5 w-3.5" />
-                Reset All
+                <X className="h-4 w-4" />
+                Reset all
               </button>
             )}
           </div>
         </div>
 
-        {/* Responsive Dark-Slate Menu Grid */}
+        {/* Previous Clean White Rounded Food Cards */}
         {filteredItems.length > 0 ? (
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {filteredItems.map((item) => {
@@ -312,28 +283,27 @@ export default function MenuPage() {
 
               return (
                 <Link to={`/menu/${item.id}`} key={item.id} className="group block min-w-0">
-                  <Card className="flex h-full min-w-0 flex-col overflow-hidden rounded-[12px] border border-gold/18 bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-gold/48 hover:shadow-[0_24px_54px_rgba(0,0,0,0.55)]">
-                    <div className="relative aspect-[16/11] w-full overflow-hidden bg-obsidian-deep">
+                  <Card className="flex h-full min-w-0 flex-col overflow-hidden rounded-[1.5rem] border border-ocean-900/10 bg-white shadow-sm shadow-ocean-900/5 transition-all duration-200 hover:-translate-y-1 hover:border-cyan-500/35 hover:shadow-xl hover:shadow-ocean-900/12">
+                    <div className="relative aspect-[16/11] w-full overflow-hidden bg-ocean-950">
                       <img
                         src={getItemImage(item)}
                         alt={item.name}
                         loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-surface via-surface/30 to-transparent" />
                       <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
                         {displayTags.map((tag) => (
                           <span
                             key={tag}
                             className={cn(
-                              "rounded-[2px] border px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.14em] backdrop-blur-sm",
+                              "rounded-full px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider shadow-sm",
                               tag === "Raw"
-                                ? "border-raw/45 bg-obsidian/80 text-raw"
+                                ? "bg-sky-600 text-white"
                                 : tag === "Spicy"
-                                  ? "border-crimson/55 bg-obsidian/80 text-[#ff7d66]"
+                                  ? "bg-coral text-white"
                                   : tag === "GF"
-                                    ? "border-gold/50 bg-obsidian/80 text-gold-light"
-                                    : "border-veg/45 bg-obsidian/80 text-veg"
+                                    ? "bg-amber-400 text-ocean-950"
+                                    : "bg-emerald-600 text-white"
                             )}
                           >
                             {tag}
@@ -341,41 +311,47 @@ export default function MenuPage() {
                         ))}
                       </div>
                       {item.pieces && (
-                        <span className="absolute bottom-2.5 right-3 rounded-[2px] border border-gold/25 bg-obsidian/85 px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.14em] text-ivory-soft backdrop-blur-sm">
+                        <span className="absolute bottom-3 right-3 rounded-full bg-ocean-950/80 px-2.5 py-1 text-[11px] font-black text-white backdrop-blur-sm">
                           {item.pieces} pcs
                         </span>
                       )}
                     </div>
 
-                    <div className="flex flex-1 flex-col justify-between p-5">
+                    <div className="flex flex-1 flex-col justify-between p-4 sm:p-5">
                       <div>
                         <div className="flex items-start justify-between gap-3">
-                          <h3 className="min-w-0 break-words font-serif text-[23px] font-medium leading-snug text-ivory transition-colors group-hover:text-gold-light">
+                          <h3 className="min-w-0 break-words text-lg font-black leading-snug text-ocean-950 transition-colors group-hover:text-cyan-700">
                             {item.name}
                           </h3>
                           <span
                             className={cn(
-                              "mt-1 shrink-0 whitespace-nowrap rounded-[2px] border px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.14em]",
+                              "shrink-0 whitespace-nowrap rounded-full px-2.5 py-1 text-[11px] font-black",
                               isExtraCharge
-                                ? "border-gold/45 bg-gold/14 text-gold-light"
-                                : "border-gold/20 bg-obsidian/60 text-muted-foreground"
+                                ? "bg-coral/12 text-coral"
+                                : item.tier?.includes("condiment")
+                                  ? "bg-ocean-100 text-ocean-800"
+                                  : "bg-cyan-50 text-ocean-900"
                             )}
                           >
                             {badgeText}
                           </span>
                         </div>
-                        <p className="mt-2 line-clamp-2 break-words text-sm font-light leading-relaxed text-muted-foreground">
+                        <p className="mt-2 line-clamp-2 break-words text-sm font-medium leading-relaxed text-ocean-700">
                           {item.description_short}
                         </p>
+                        {item.proteins && item.proteins.length > 0 && (
+                          <p className="mt-2 truncate text-xs font-semibold italic capitalize text-ocean-600">
+                            {item.proteins.map((i: string) => i.replace(/_/g, " ")).join(", ")}
+                          </p>
+                        )}
                       </div>
 
-                      <div className="mt-4 flex items-center justify-between border-t border-gold/12 pt-3">
-                        <span className="text-[10px] uppercase tracking-[0.22em] text-gold/85">
+                      <div className="mt-4 flex items-center justify-between border-t border-ocean-900/8 pt-3">
+                        <span className="text-[11px] font-black uppercase tracking-wider text-cyan-700">
                           {item.category}
                         </span>
-                        <span className="inline-flex items-center gap-1 text-[11px] uppercase tracking-[0.18em] text-ivory-soft transition-colors group-hover:text-gold-light">
+                        <span className="inline-flex h-8 items-center rounded-full bg-ocean-900 px-3.5 text-xs font-black text-white transition-colors group-hover:bg-ocean-800">
                           Details
-                          <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                         </span>
                       </div>
                     </div>
@@ -385,11 +361,9 @@ export default function MenuPage() {
             })}
           </div>
         ) : (
-          <div className="rounded-[12px] border border-gold/20 bg-surface py-16 text-center">
-            <p className="font-serif text-2xl text-ivory">No dishes matched your filters.</p>
-            <p className="mt-2 text-sm font-light text-muted-foreground">
-              Try clearing a dietary tag or switching back to All categories.
-            </p>
+          <div className="rounded-[2rem] border border-ocean-900/10 bg-white py-14 text-center text-ocean-700 shadow-sm">
+            <p className="text-base font-bold text-ocean-950">No menu items matched your current search or filters.</p>
+            <p className="mt-1 text-sm">Try removing a dietary filter or switching to All categories.</p>
             <Button
               variant="outline"
               onClick={() => {
@@ -397,7 +371,7 @@ export default function MenuPage() {
                 setActiveFilters([]);
                 setActiveCategory("All");
               }}
-              className="mt-6"
+              className="mt-5 rounded-full border-ocean-700/20 text-ocean-900 hover:bg-cyan-50"
             >
               Reset Search &amp; Filters
             </Button>
