@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, BookOpen, Check, Info, Share2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, Check, Info, Share2 } from "lucide-react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import menuData from "../../data/menu-completed.json";
 import { cn } from "@/lib/utils";
@@ -12,36 +12,58 @@ export default function ItemDetailPage() {
   const item = menuData.find((i) => i.id === id);
   const [shareState, setShareState] = useState<"idle" | "shared">("idle");
 
+  useEffect(() => {
+    if (item) {
+      document.title = `${item.name} | Ocean Samurai`;
+    }
+  }, [item]);
+
   if (!item) {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center bg-[#f6fcfd] p-8 text-center">
-        <h2 className="text-2xl font-black text-ocean-950">Item Not Found</h2>
-        <p className="mt-2 text-ocean-700">This menu item doesn't exist or may have been removed.</p>
-        <Button onClick={() => navigate("/menu")} className="mt-5 rounded-full bg-ocean-900 text-white">Return to Menu</Button>
+        <h1 className="text-2xl font-black text-ocean-950">Item Not Found</h1>
+        <p className="mt-2 text-ocean-700">This menu item doesn&apos;t exist or is no longer on the current menu.</p>
+        <Button onClick={() => navigate("/menu")} className="mt-5 rounded-full bg-ocean-900 text-white hover:bg-ocean-800">
+          Return to Menu
+        </Button>
       </div>
     );
   }
 
-  const getFallbackImage = (menuItem: any) => {
+  const getFallbackImage = (menuItem: typeof item) => {
     if (menuItem.image?.main) return menuItem.image.main;
-    if (menuItem.category.includes("Roll")) return "/home/category-sushi-rolls.png";
-    if (menuItem.category.includes("Sushi") || menuItem.category.includes("Sashimi")) return "/home/category-nigiri-sashimi.png";
-    if (menuItem.category.includes("Hibachi") || menuItem.category.includes("Teriyaki")) return "/home/category-hibachi-teriyaki.png";
-    if (menuItem.category.includes("Soup") || menuItem.category.includes("Salad")) return "/home/category-appetizers.png";
-    return "/home/ayce-premium-supreme.png";
+    if (menuItem.category.includes("Roll")) return "/home/category-sushi-rolls.webp";
+    if (menuItem.category === "Nigiri" || menuItem.category === "Sashimi") return "/home/category-nigiri-sashimi.webp";
+    if (menuItem.category === "Hibachi" || menuItem.category === "Teriyaki") return "/home/category-hibachi-teriyaki.webp";
+    if (menuItem.category === "Soup" || menuItem.category === "Salads") return "/home/category-appetizers.webp";
+    return "/home/ayce-spread.webp";
   };
 
-  const displayTags = [];
-  if (item.beginner_friendly) displayTags.push("Beginner Friendly");
-  if (item.is_raw) displayTags.push("Raw");
-  if ((item.spice_level || 0) > 0) displayTags.push("Spicy");
-  if (item.dietary_flags?.includes("vegetarian")) displayTags.push("Vegetarian");
+  const displayTags: { label: string; style: string }[] = [];
+  if (item.is_raw) displayTags.push({ label: "Raw", style: "border-sky-600/20 bg-sky-50 text-sky-800" });
+  if (item.dietary_flags?.includes("gluten_free")) {
+    displayTags.push({ label: "Gluten Free", style: "border-amber-500/30 bg-amber-50 text-amber-900" });
+  }
+  if ((item.spice_level || 0) > 0) displayTags.push({ label: "Spicy", style: "border-coral/25 bg-coral/10 text-coral" });
+  if (item.dietary_flags?.includes("vegetarian")) {
+    displayTags.push({ label: "Vegetarian", style: "border-emerald-600/25 bg-emerald-50 text-emerald-800" });
+  }
+  if (item.beginner_friendly) {
+    displayTags.push({ label: "Beginner Friendly", style: "border-cyan-700/20 bg-white text-cyan-800" });
+  }
 
-  const tierLabel = item.tier?.includes("supreme")
-    ? "Supreme Menu"
+  const isExtraCharge = Boolean(item.sashimi_surcharge || item.tier?.includes("add_on"));
+  const badgeLabel = item.sashimi_surcharge
+    ? "AYCE · +$1 per 2 pcs"
     : item.tier?.includes("add_on")
-      ? item.category === "Condiments" ? "Condiment" : "Add-on"
-      : "Premium Menu";
+      ? "Add-on · +$1 per roll"
+      : item.tier?.includes("condiment")
+        ? "Condiment"
+        : "Included in AYCE";
+
+  const relatedItems = menuData
+    .filter((candidate) => candidate.category === item.category && candidate.id !== item.id)
+    .slice(0, 3);
 
   const handleShare = async () => {
     const shareData = {
@@ -68,7 +90,11 @@ export default function ItemDetailPage() {
   return (
     <div className="bg-[#f6fcfd] px-5 py-6 text-ocean-950 sm:px-8 lg:py-10">
       <div className="mx-auto max-w-6xl">
-        <Button variant="ghost" className="mb-5 rounded-full text-ocean-800 hover:bg-cyan-50" onClick={() => navigate(-1)}>
+        <Button
+          variant="ghost"
+          className="mb-5 rounded-full text-ocean-800 hover:bg-cyan-50"
+          onClick={() => navigate(-1)}
+        >
           <ArrowLeft className="mr-2 h-4 w-4" />
           Back
         </Button>
@@ -80,25 +106,35 @@ export default function ItemDetailPage() {
 
           <div>
             <div className="mb-4 flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 rounded-full border border-ocean-900/10 bg-white px-3 py-1 text-[10px] font-black uppercase tracking-wider text-ocean-800">
+              <Link
+                to={`/menu?category=${encodeURIComponent(item.category)}`}
+                className="inline-flex items-center gap-1 rounded-full border border-ocean-900/10 bg-white px-3 py-1 text-[10px] font-black uppercase tracking-wider text-ocean-800 transition hover:bg-cyan-50"
+              >
                 {item.category}
-              </span>
+              </Link>
               <span
                 className={cn(
                   "inline-flex items-center gap-1 rounded-full border px-3 py-1 text-[10px] font-black uppercase tracking-wider",
-                  item.tier?.includes("supreme")
-                    ? "border-coral/40 bg-coral/10 text-coral"
-                    : item.tier?.includes("add_on")
-                      ? "border-cyan-600/40 bg-cyan-50 text-cyan-700"
+                  isExtraCharge
+                    ? "border-coral/35 bg-coral/10 text-coral"
+                    : item.tier?.includes("condiment")
+                      ? "border-cyan-600/35 bg-cyan-50 text-cyan-800"
                       : "border-ocean-900/20 bg-ocean-900 text-white"
                 )}
               >
-                {tierLabel}
+                {badgeLabel}
               </span>
+              {item.pieces && (
+                <span className="inline-flex items-center rounded-full border border-ocean-900/10 bg-cyan-50 px-3 py-1 text-[10px] font-black uppercase tracking-wider text-ocean-900">
+                  {item.pieces} pieces
+                </span>
+              )}
             </div>
 
             <div className="flex flex-wrap items-start justify-between gap-4">
-              <h1 className="font-serif text-5xl font-black leading-tight tracking-[-0.035em] text-ocean-950">{item.name}</h1>
+              <h1 className="font-serif text-4xl font-black leading-tight tracking-[-0.035em] text-ocean-950 sm:text-5xl">
+                {item.name}
+              </h1>
               <Button
                 variant="outline"
                 size="sm"
@@ -109,61 +145,79 @@ export default function ItemDetailPage() {
                 {shareState === "shared" ? "Link Copied" : "Share"}
               </Button>
             </div>
+
             <p className="mt-4 text-lg font-semibold leading-relaxed text-ocean-800">
               {item.description_long || item.description_short}
             </p>
 
-            <div className="mt-6 flex flex-wrap gap-2">
-              {displayTags.map((tag) => (
-                <span key={tag} className="rounded-full border border-cyan-700/20 bg-white px-4 py-1.5 text-xs font-black text-cyan-800">
-                  {tag}
-                </span>
-              ))}
-            </div>
+            {displayTags.length > 0 && (
+              <div className="mt-5 flex flex-wrap gap-2">
+                {displayTags.map((tag) => (
+                  <span
+                    key={tag.label}
+                    className={cn("rounded-full border px-3.5 py-1.5 text-xs font-black", tag.style)}
+                  >
+                    {tag.label}
+                  </span>
+                ))}
+              </div>
+            )}
 
-            <div className="mt-8 grid gap-4">
-              <section className="rounded-[2rem] border border-ocean-900/10 bg-white p-5 shadow-sm">
-                <h3 className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Information</h3>
-                {item.cultural_note && (
-                  <p className="mt-3 text-base font-bold italic leading-relaxed text-ocean-900">"{item.cultural_note}"</p>
-                )}
-                {item.chef_note && (
-                  <p className="mt-3 text-sm font-semibold leading-relaxed text-ocean-700">{item.chef_note}</p>
-                )}
-              </section>
-
-              {(item.proteins?.length > 0 || item.sauces?.length > 0) && (
-                <section className="rounded-[2rem] border border-ocean-900/10 bg-white p-5 shadow-sm">
-                  <h3 className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Ingredients & Sauces</h3>
-                  {item.proteins?.length > 0 && (
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {item.proteins.map((ing: string) => (
-                        <span key={ing} className="rounded-full bg-cyan-50 px-3 py-1 text-sm font-bold capitalize text-ocean-800">
-                          {ing.replace(/_/g, " ")}
-                        </span>
-                      ))}
-                    </div>
+            <div className="mt-7 grid gap-4">
+              {(item.cultural_note || item.chef_note) && (
+                <section className="rounded-[1.75rem] border border-ocean-900/10 bg-white p-5 shadow-sm">
+                  <h2 className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Tasting Notes</h2>
+                  {item.cultural_note && (
+                    <p className="mt-3 text-base font-bold italic leading-relaxed text-ocean-900">
+                      &ldquo;{item.cultural_note}&rdquo;
+                    </p>
                   )}
-                  {item.sauces?.length > 0 && (
-                    <div className="mt-4 flex flex-wrap gap-2 border-t border-ocean-900/10 pt-4">
-                      {item.sauces.map((sauce: string) => (
-                        <span key={sauce} className="rounded-full bg-coral/10 px-3 py-1 text-sm font-bold capitalize text-coral">
-                          {sauce.replace(/_/g, " ")}
-                        </span>
-                      ))}
-                    </div>
+                  {item.chef_note && (
+                    <p className="mt-2.5 text-sm font-semibold leading-relaxed text-ocean-700">{item.chef_note}</p>
                   )}
                 </section>
               )}
 
+              {(item.proteins?.length > 0 || item.vegetables?.length > 0 || item.sauces?.length > 0) && (
+                <section className="rounded-[1.75rem] border border-ocean-900/10 bg-white p-5 shadow-sm">
+                  <h2 className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Ingredients &amp; Sauces</h2>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {(item.proteins || []).map((ing) => (
+                      <span
+                        key={`p-${ing}`}
+                        className="rounded-full bg-cyan-50 px-3 py-1 text-sm font-bold capitalize text-ocean-900"
+                      >
+                        {ing.replace(/_/g, " ")}
+                      </span>
+                    ))}
+                    {(item.vegetables || []).map((veg) => (
+                      <span
+                        key={`v-${veg}`}
+                        className="rounded-full bg-emerald-50 px-3 py-1 text-sm font-bold capitalize text-emerald-900"
+                      >
+                        {veg.replace(/_/g, " ")}
+                      </span>
+                    ))}
+                    {(item.sauces || []).map((sauce) => (
+                      <span
+                        key={`s-${sauce}`}
+                        className="rounded-full bg-coral/10 px-3 py-1 text-sm font-bold capitalize text-coral"
+                      >
+                        {sauce.replace(/_/g, " ")}
+                      </span>
+                    ))}
+                  </div>
+                </section>
+              )}
+
               {item.allergens?.length > 0 && (
-                <section className="rounded-[2rem] border border-coral/20 bg-coral/8 p-5">
+                <section className="rounded-[1.75rem] border border-coral/20 bg-coral/8 p-5">
                   <div className="flex items-start gap-3">
                     <Info className="mt-0.5 h-5 w-5 shrink-0 text-coral" />
                     <div>
-                      <h4 className="text-sm font-black text-ocean-950">Allergen Notice</h4>
+                      <h2 className="text-sm font-black text-ocean-950">Allergen Notice</h2>
                       <p className="mt-1 text-sm font-semibold leading-relaxed text-ocean-700">
-                        Contains: {item.allergens.map((a: string) => a.replace(/_/g, " ")).join(", ")}
+                        Contains: {item.allergens.map((a) => a.replace(/_/g, " ")).join(", ")}. Please advise your server of any food allergies or dietary needs.
                       </p>
                     </div>
                   </div>
@@ -174,18 +228,62 @@ export default function ItemDetailPage() {
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <OrderLocationMenu
                 fullWidth
-                label="Order This Item"
+                label="Order Online"
                 buttonClassName="h-12 w-full rounded-full px-5 text-base"
               />
-              <Button variant="outline" className="w-full gap-2 rounded-full border-ocean-700/20 bg-white text-ocean-900 hover:bg-cyan-50" asChild>
-                <Link to="/menu">
-                  <BookOpen className="h-5 w-5" />
-                  Return to Menu
+              <Button
+                variant="outline"
+                className="h-12 w-full gap-2 rounded-full border-ocean-700/20 bg-white text-ocean-900 hover:bg-cyan-50"
+                asChild
+              >
+                <Link to={`/menu?category=${encodeURIComponent(item.category)}`}>
+                  <BookOpen className="h-4 w-4" />
+                  More {item.category}
                 </Link>
               </Button>
             </div>
           </div>
         </section>
+
+        {/* Related Dishes */}
+        {relatedItems.length > 0 && (
+          <section className="mt-14 border-t border-ocean-900/10 pt-10">
+            <div className="mb-6 flex items-center justify-between gap-4">
+              <h2 className="font-serif text-3xl font-black tracking-tight text-ocean-950">
+                More in {item.category}
+              </h2>
+              <Link
+                to={`/menu?category=${encodeURIComponent(item.category)}`}
+                className="inline-flex items-center gap-1.5 text-sm font-black text-cyan-700 hover:text-ocean-950"
+              >
+                View all
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="grid gap-5 sm:grid-cols-3">
+              {relatedItems.map((rel) => (
+                <Link
+                  key={rel.id}
+                  to={`/menu/${rel.id}`}
+                  className="group overflow-hidden rounded-[1.5rem] border border-ocean-900/10 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg"
+                >
+                  <div className="aspect-[16/10] w-full overflow-hidden bg-ocean-950">
+                    <img
+                      src={rel.image?.main || "/home/ayce-spread.webp"}
+                      alt={rel.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-black text-ocean-950 group-hover:text-cyan-700">{rel.name}</h3>
+                    <p className="mt-1 line-clamp-2 text-xs font-semibold text-ocean-700">{rel.description_short}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </div>
   );

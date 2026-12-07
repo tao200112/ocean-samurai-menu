@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Clock, MapPin, Sparkles, Users } from "lucide-react";
+import { Link } from "react-router-dom";
 import { HIRING_FORM_URL } from "@/lib/siteLinks";
 
 const OPENINGS = [
@@ -26,7 +27,7 @@ export default function HiringPage() {
               <Sparkles className="h-4 w-4 text-cyan-700" />
               Join Ocean Samurai
             </div>
-            <h1 className="mt-6 max-w-3xl font-serif text-6xl font-black leading-[0.95] tracking-[-0.045em] text-ocean-950 sm:text-7xl">
+            <h1 className="mt-6 max-w-3xl font-serif text-5xl font-black leading-[0.95] tracking-[-0.045em] text-ocean-950 sm:text-7xl">
               Bring good energy to the table.
             </h1>
             <p className="mt-6 max-w-2xl text-lg font-semibold leading-relaxed text-ocean-800">
@@ -40,14 +41,14 @@ export default function HiringPage() {
                 </a>
               </Button>
               <Button size="lg" variant="outline" className="rounded-full border-ocean-700/20 bg-white/75 px-8 text-ocean-900 hover:bg-white" asChild>
-                <a href="/locations">View Locations</a>
+                <Link to="/locations">View Locations</Link>
               </Button>
             </div>
           </div>
 
           <div className="relative">
             <img
-              src="/home/hiring-team-table.png"
+              src="/home/hiring-team-table.webp"
               alt="Ocean Samurai dining table and restaurant service setting"
               className="h-80 w-full rounded-[2.5rem] object-cover shadow-2xl shadow-ocean-900/18 ring-1 ring-white/80 lg:h-[520px]"
             />

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { MapPin, ShoppingBag } from "lucide-react";
 import { ONLINE_ORDER_LINKS } from "@/lib/onlineOrder";
 import { cn } from "@/lib/utils";
@@ -17,13 +17,13 @@ const ORDER_LOCATIONS = [
   {
     name: "Christiansburg",
     address: "1635 N Franklin St",
-    note: "AYCE and à la carte options available",
+    note: "AYCE ($25.99 adult) & à la carte available",
     url: ONLINE_ORDER_LINKS.christiansburg,
   },
   {
     name: "Blacksburg",
     address: "1560 S Main St #116",
-    note: "À la carte available, AYCE temporarily unavailable",
+    note: "À la carte available · AYCE temporarily unavailable",
     url: ONLINE_ORDER_LINKS.blacksburg,
   },
 ];
@@ -38,6 +38,15 @@ export function OrderLocationMenu({
   label = "Order Online",
 }: OrderLocationMenuProps) {
   const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open]);
 
   return (
     <div className={cn("relative", fullWidth && "w-full", className)}>

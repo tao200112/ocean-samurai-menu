@@ -7,7 +7,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Soup",
     "subcategory": null,
@@ -50,11 +50,11 @@
       "soy"
     ],
     "dietary_flags": [
-      "vegetarian"
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -96,7 +96,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Salads",
     "subcategory": null,
@@ -142,11 +142,13 @@
       "soy"
     ],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -185,7 +187,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Salads",
     "subcategory": null,
@@ -236,7 +238,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -275,7 +277,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Salads",
     "subcategory": null,
@@ -321,7 +323,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -357,91 +359,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of House Salad. Must visibly include: lettuce, cucumber, carrot, ginger dressing. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "salmon-skin-salad",
-    "slug": "salmon-skin-salad",
-    "name": "Salmon Skin Salad",
-    "display_name": "Salmon Skin Salad",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Salads",
-    "subcategory": null,
-    "item_type": "dish",
-    "pieces": null,
-    "image": {
-      "main": "/menu/salads/salmon-skin-salad.jpg",
-      "gallery": []
-    },
-    "description_short": "Crispy salmon skin served over fresh greens.",
-    "description_long": "Fresh mixed greens provide a bright contrast to the rich, smoky crunch of fried salmon skin. It tossed lightly to balance the savory and fresh elements perfectly.",
-    "ingredients_known": [
-      "fried salmon skin",
-      "lettuce",
-      "cucumber",
-      "carrot"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "salmon skin"
-    ],
-    "vegetables": [
-      "lettuce",
-      "cucumber",
-      "carrot"
-    ],
-    "sauces": [],
-    "cooking_methods": [
-      "fried"
-    ],
-    "flavor_profile": [
-      "savory",
-      "crispy",
-      "fresh"
-    ],
-    "texture": [
-      "crispy",
-      "crisp"
-    ],
-    "allergens": [
-      "fish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Utilizing the skin of the fish is a traditional Japanese practice honoring the whole ingredient.",
-    "chef_note": "An excellent light starter before moving onto richer sashimi or hibachi dishes.",
-    "search_keywords": [
-      "salmon skin salad",
-      "salads",
-      "salmon skin",
-      "salmon"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "soup-salads-owner-feedback",
-      "source_rule": "Item list follows supplied menu images; ingredients, labels, and descriptions are refined from item names and common restaurant usage."
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Salmon Skin Salad. Must visibly include: salmon skin, salmon. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "seaweed-salad",
     "slug": "seaweed-salad",
     "name": "Seaweed Salad",
@@ -449,7 +366,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Salads",
     "subcategory": null,
@@ -495,7 +412,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -529,96 +446,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Seaweed Salad. Must visibly include: seaweed. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "spicy-crawfish-salad",
-    "slug": "spicy-crawfish-salad",
-    "name": "Spicy Crawfish Salad",
-    "display_name": "Spicy Crawfish Salad",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Salads",
-    "subcategory": null,
-    "item_type": "dish",
-    "pieces": null,
-    "image": {
-      "main": "/menu/salads/spicy-crawfish-salad.jpg",
-      "gallery": []
-    },
-    "description_short": "Crawfish salad tossed with spicy mayo and served over fresh greens.",
-    "description_long": "Succulent crawfish meat is tossed with a spicy, creamy dressing and served over fresh greens. It delivers a robust, savory heat with every bite.",
-    "ingredients_known": [
-      "crawfish",
-      "lettuce",
-      "cucumber",
-      "carrot",
-      "spicy mayo"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "crawfish"
-    ],
-    "vegetables": [
-      "lettuce",
-      "cucumber",
-      "carrot"
-    ],
-    "sauces": [
-      "spicy mayo"
-    ],
-    "cooking_methods": [
-      "assembled"
-    ],
-    "flavor_profile": [
-      "spicy",
-      "creamy",
-      "savory",
-      "fresh"
-    ],
-    "texture": [
-      "creamy",
-      "crisp"
-    ],
-    "allergens": [
-      "shellfish",
-      "egg"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "SPICY"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 2,
-    "is_raw": false,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "While crawfish is non-traditional in classic Japanese cuisine, it has become a popular fusion ingredient in modern izakaya menus.",
-    "chef_note": "Ideal for guests who crave a bit of spice early in their meal.",
-    "search_keywords": [
-      "spicy crawfish salad",
-      "salads",
-      "crawfish"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "soup-salads",
-      "source_rule": "Item list follows supplied menu images; ingredients, labels, and descriptions are refined from item names and common restaurant usage."
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Spicy Crawfish Salad. Must visibly include: crawfish. Show a subtle spicy visual cue such as red sauce or chili garnish. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "squid-salad",
     "slug": "squid-salad",
     "name": "Squid Salad",
@@ -626,7 +453,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Salads",
     "subcategory": null,
@@ -636,7 +463,7 @@
       "main": "/menu/salads/squid-salad.jpg",
       "gallery": []
     },
-    "description_short": "Raw-style seasoned squid salad with crisp vegetables and a savory dressing.",
+    "description_short": "Seasoned tender squid salad with crisp vegetables and savory sesame dressing.",
     "description_long": "Carefully prepared squid mixed with subtle aromatics and dressing. It offers a firm but tender bite and a clean, oceanic flavor.",
     "ingredients_known": [
       "seasoned squid",
@@ -674,15 +501,14 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
-      "RAW"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish",
       "light_dish"
     ],
     "spice_level": 0,
-    "is_raw": true,
+    "is_raw": false,
     "beginner_friendly": false,
     "limit_per_person": null,
     "sashimi_surcharge": null,
@@ -714,18 +540,18 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
     "item_type": "dish",
-    "pieces": null,
+    "pieces": 3,
     "image": {
       "main": "/menu/appetizers/age-tofu.jpg",
       "gallery": []
     },
-    "description_short": "Fried tofu served over shredded pickled radish with green onion and ponzu sauce.",
-    "description_long": "Agedashi-style tofu offers a delicate, crispy exterior giving way to a warm, silken center. Served with a deeply savory dashi-based ponzu sauce.",
+    "description_short": "Three pieces of lightly fried tofu served with savory dipping sauce.",
+    "description_long": "Three pieces of golden crispy fried tofu over delicate garnish with savory house dipping sauce.",
     "ingredients_known": [
       "tofu",
       "tempura batter",
@@ -765,7 +591,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -808,7 +634,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -850,7 +676,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -889,18 +715,18 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
     "item_type": "dish",
-    "pieces": 6,
+    "pieces": 3,
     "image": {
       "main": "/menu/appetizers/crab-rangoon.jpg",
       "gallery": []
     },
-    "description_short": "Six crispy crab stick and cream cheese wontons with dipping sauce.",
-    "description_long": "Crispy wontons filled with crab and cream cheese.",
+    "description_short": "Three deep-fried crab and cream cheese wontons served with dipping sauce.",
+    "description_long": "Three crispy deep-fried crab and cream cheese wontons served warm with sweet dipping sauce.",
     "ingredients_known": [
       "crab stick",
       "cream cheese",
@@ -934,7 +760,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -975,7 +801,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1012,11 +838,13 @@
       "soy"
     ],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -1049,107 +877,28 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Edamame Bean. Must visibly include: edamame. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "fried-calamari",
-    "slug": "fried-calamari",
-    "name": "Fried Calamari",
-    "display_name": "Fried Calamari",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Appetizers",
-    "subcategory": null,
-    "item_type": "dish",
-    "pieces": null,
-    "image": {
-      "main": "/menu/appetizers/fried-calamari.jpg",
-      "gallery": []
-    },
-    "description_short": "Fried calamari with a crisp coating and dipping sauce.",
-    "description_long": "Delicate calamari is coated in a light batter and flash-fried to ensure a tender interior and a crisp shell. A universally comforting and savory dish.",
-    "ingredients_known": [
-      "calamari",
-      "batter",
-      "dipping sauce"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "calamari"
-    ],
-    "vegetables": [],
-    "sauces": [
-      "dipping sauce"
-    ],
-    "cooking_methods": [
-      "fried"
-    ],
-    "flavor_profile": [
-      "savory",
-      "crispy"
-    ],
-    "texture": [
-      "crispy",
-      "tender"
-    ],
-    "allergens": [
-      "mollusk",
-      "wheat"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "beginner_friendly",
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Fried seafood (agemono) is a beloved aspect of Japanese dining, emphasizing light, greaseless batters.",
-    "chef_note": "A highly approachable dish that pairs well with our house dipping sauces.",
-    "search_keywords": [
-      "fried calamari",
-      "appetizers",
-      "calamari"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "appetizers",
-      "source_rule": "Item list and tier follow supplied menu images; ingredients, labels, and descriptions are refined from item names and common restaurant usage."
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Fried Calamari. Must visibly include: calamari. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "gyoza-dumplings",
     "slug": "gyoza-dumplings",
-    "name": "Gyoza Dumplings",
-    "display_name": "Gyoza Dumplings",
+    "name": "Beef Dumplings",
+    "display_name": "Beef Dumplings",
     "chinese_name": null,
-    "aliases": [],
+    "aliases": [
+      "Beef Gyoza",
+      "Gyoza Dumplings"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
     "item_type": "dish",
-    "pieces": 6,
+    "pieces": 3,
     "image": {
       "main": "/menu/appetizers/gyoza-dumplings.jpg",
       "gallery": []
     },
-    "description_short": "Six pan-fried beef gyoza dumplings with dipping sauce.",
-    "description_long": "Pan-fried beef dumplings with a savory dipping sauce.",
+    "description_short": "Three pan-fried beef dumplings served with house dipping sauce.",
+    "description_long": "Three savory pan-fried beef gyoza dumplings with crisp bottoms, served hot with dipping sauce.",
     "ingredients_known": [
       "beef",
       "dumpling wrapper",
@@ -1179,7 +928,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -1193,11 +942,10 @@
     "cultural_note": "Gyoza are deeply ingrained in Japanese casual dining, evolved from Chinese jiaozi to feature a thinner wrapper and garlic-forward filling.",
     "chef_note": "Dip lightly into a mix of soy sauce and a drop of chili oil for an elevated bite.",
     "search_keywords": [
-      "gyoza dumplings",
-      "appetizers",
-      "beef",
-      "dumpling wrapper",
-      "gyoza sauce"
+      "beef dumplings",
+      "gyoza",
+      "dumplings",
+      "appetizer"
     ],
     "data_quality": {
       "confidence": "high",
@@ -1213,119 +961,28 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Gyoza Dumplings. Must visibly include: beef, dumpling wrapper, gyoza sauce. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "jalapeo-yellowtail",
-    "slug": "jalapeo-yellowtail",
-    "name": "Jalapeno Yellowtail",
-    "display_name": "Jalapeno Yellowtail",
-    "chinese_name": null,
-    "aliases": [
-      "Jalapeno Yellowtail"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Appetizers",
-    "subcategory": null,
-    "item_type": "dish",
-    "pieces": null,
-    "image": {
-      "main": "/menu/appetizers/jalapeo-yellowtail.jpg",
-      "gallery": []
-    },
-    "description_short": "Raw yellowtail slices with jalapeno and ponzu sauce.",
-    "description_long": "Sliced yellowtail & jalapeno, drizzled with ponzu sauce",
-    "ingredients_known": [
-      "yellowtail",
-      "jalapeno",
-      "ponzu sauce"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "yellowtail"
-    ],
-    "vegetables": [
-      "jalapeno"
-    ],
-    "sauces": [
-      "ponzu sauce"
-    ],
-    "cooking_methods": [
-      "raw"
-    ],
-    "flavor_profile": [
-      "fresh",
-      "spicy",
-      "citrusy",
-      "savory"
-    ],
-    "texture": [
-      "tender"
-    ],
-    "allergens": [
-      "fish",
-      "soy",
-      "wheat"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "SPICY"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 1,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Pairing rich fish like Hamachi with citrus (ponzu) and heat (jalapeno) is a modern classic popularized in the late 20th century.",
-    "chef_note": "Eat this in one bite to experience the contrast of the rich fish and the sharp pepper.",
-    "search_keywords": [
-      "jalapeno yellowtail",
-      "appetizers",
-      "yellowtail",
-      "tai",
-      "jalapeno",
-      "ponzu sauce",
-      "ponzu",
-      "jalapeno yellowtail"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "global-menu-coverage",
-      "source_rule": "Item list and tier follow supplied menu images; ingredients, labels, and descriptions are refined from item names and common restaurant usage."
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Jalapeno Yellowtail. Must visibly include: yellowtail, tai, jalapeno, ponzu sauce, ponzu. Show a subtle spicy visual cue such as red sauce or chili garnish. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "shrimp-shumai-dumplings",
     "slug": "shrimp-shumai-dumplings",
-    "name": "Shrimp Shumai Dumplings",
-    "display_name": "Shrimp Shumai Dumplings",
+    "name": "Shrimp Dumplings",
+    "display_name": "Shrimp Dumplings",
     "chinese_name": null,
-    "aliases": [],
+    "aliases": [
+      "Shrimp Shumai Dumplings",
+      "Shrimp Shumai"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
     "item_type": "dish",
-    "pieces": 6,
+    "pieces": 3,
     "image": {
       "main": "/menu/appetizers/shrimp-shumai-dumplings.jpg",
       "gallery": []
     },
-    "description_short": "Six fried shrimp shumai dumplings with dipping sauce.",
-    "description_long": "Bite-sized dumplings filled with a sweet, savory shrimp mixture. They offer a comforting, soft texture with a delicate seafood profile.",
+    "description_short": "Three crispy shrimp dumplings served with house dipping sauce.",
+    "description_long": "Three golden fried shrimp dumplings (shumai) served hot with house dipping sauce.",
     "ingredients_known": [
       "shrimp",
       "shumai wrapper",
@@ -1356,7 +1013,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -1371,9 +1028,10 @@
     "cultural_note": "Shumai originated in China but has been highly adapted into Japanese cuisine as a popular dim sum and bento item.",
     "chef_note": "A great starter for the table, offering a familiar and highly approachable flavor.",
     "search_keywords": [
-      "shrimp shumai dumplings",
-      "appetizers",
-      "shrimp"
+      "shrimp dumplings",
+      "shrimp shumai",
+      "dumplings",
+      "appetizer"
     ],
     "data_quality": {
       "confidence": "high",
@@ -1396,7 +1054,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1440,7 +1098,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -1480,7 +1138,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1524,7 +1182,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -1566,7 +1224,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1616,7 +1274,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -1655,7 +1313,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1702,10 +1360,13 @@
       "wheat",
       "sesame"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
-      "RAW"
+      "AYCE",
+      "RAW",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -1746,7 +1407,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Appetizers",
     "subcategory": null,
@@ -1790,7 +1451,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -1824,91 +1485,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Vegetable Tempura. Must visibly include: vegetables. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "wasabi-shrimp",
-    "slug": "wasabi-shrimp",
-    "name": "Wasabi Shrimp",
-    "display_name": "Wasabi Shrimp",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Appetizers",
-    "subcategory": null,
-    "item_type": "dish",
-    "pieces": 5,
-    "image": {
-      "main": "/menu/appetizers/wasabi-shrimp.jpg",
-      "gallery": []
-    },
-    "description_short": "Five fried shrimp tossed with creamy wasabi sauce.",
-    "description_long": "Tender shrimp are lightly battered and fried, then accented with the sharp, clean heat of wasabi. The result is a savory, fiery bite with a satisfying crunch.",
-    "ingredients_known": [
-      "shrimp",
-      "batter",
-      "wasabi sauce"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "shrimp"
-    ],
-    "vegetables": [],
-    "sauces": [
-      "wasabi sauce"
-    ],
-    "cooking_methods": [
-      "fried"
-    ],
-    "flavor_profile": [
-      "spicy",
-      "savory",
-      "crispy",
-      "creamy"
-    ],
-    "texture": [
-      "crispy",
-      "tender"
-    ],
-    "allergens": [
-      "shellfish",
-      "wheat",
-      "egg"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "SPICY"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 1,
-    "is_raw": false,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Wasabi is traditionally used in Japanese cuisine not just for its heat, but for its sharp flavor that cuts through rich ingredients.",
-    "chef_note": "Great for sharing. The wasabi heat is present but manageable.",
-    "search_keywords": [
-      "wasabi shrimp",
-      "appetizers",
-      "shrimp"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "appetizers",
-      "source_rule": "Item list and tier follow supplied menu images; ingredients, labels, and descriptions are refined from item names and common restaurant usage."
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Wasabi Shrimp. Must visibly include: shrimp. Show a subtle spicy visual cue such as red sauce or chili garnish. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "avocado",
     "slug": "avocado",
     "name": "Avocado Nigiri",
@@ -1918,7 +1494,7 @@
       "Avocado"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -1955,11 +1531,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -2001,7 +1579,7 @@
       "Shrimp"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2039,9 +1617,11 @@
     "allergens": [
       "shellfish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "GLUTEN FREE"
     ],
     "experience_tags": [
@@ -2083,7 +1663,7 @@
       "White Tuna"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2120,9 +1700,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2164,7 +1746,7 @@
       "Yellowtail"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2201,9 +1783,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2245,7 +1829,7 @@
       "Tofu Skin"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2286,7 +1870,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -2329,7 +1913,7 @@
       "Crab"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2370,7 +1954,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -2411,7 +1995,7 @@
       "Mackerel"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2448,9 +2032,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2492,7 +2078,7 @@
       "Salmon"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2529,9 +2115,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2572,7 +2160,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2610,17 +2198,18 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
-      "RAW",
+      "AYCE",
       "GLUTEN FREE"
     ],
     "experience_tags": [
       "rich_dish"
     ],
     "spice_level": 0,
-    "is_raw": true,
+    "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
     "sashimi_surcharge": null,
@@ -2653,7 +2242,7 @@
       "Tilapia"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2690,9 +2279,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2734,7 +2325,7 @@
       "Egg"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2776,7 +2367,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -2816,7 +2407,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2853,9 +2444,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -2896,7 +2489,7 @@
       "Eel"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Nigiri",
     "subcategory": null,
@@ -2942,7 +2535,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -2974,423 +2567,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Unagi (Eel). Must visibly include: unagi, eel, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "amaebi-sweet-shrimp-w-head",
-    "slug": "amaebi-sweet-shrimp-w-head",
-    "name": "Amaebi (Sweet Shrimp w/ Head)",
-    "display_name": "Amaebi Sashimi",
-    "chinese_name": null,
-    "aliases": [
-      "Sweet Shrimp"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Sashimi",
-    "subcategory": null,
-    "item_type": "sashimi",
-    "pieces": null,
-    "image": {
-      "main": "/menu/sashimi/amaebi-sweet-shrimp-w-head.jpg",
-      "gallery": []
-    },
-    "description_short": "Sweet shrimp sashimi with head, served without rice; limited to one order.",
-    "description_long": "This premium shrimp is prized for its soft, melting texture and inherent sweetness. The edible, lightly fried head provides a stunning savory contrast.",
-    "ingredients_known": [
-      "sweet shrimp",
-      "shrimp head"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "sweet shrimp"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "assembled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "clean",
-      "fresh"
-    ],
-    "texture": [
-      "soft",
-      "tender"
-    ],
-    "allergens": [
-      "shellfish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE",
-      "LIMIT ONE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": 1,
-    "sashimi_surcharge": null,
-    "cultural_note": "Serving the fried head alongside the raw tail is a revered tradition that ensures no part of this delicacy goes to waste.",
-    "chef_note": "Eat the tail raw for sweetness, and enjoy the fried head for its intense, savory crunch.",
-    "search_keywords": [
-      "amaebi",
-      "sweet shrimp",
-      "shrimp head",
-      "sashimi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Amaebi (Sweet Shrimp w/ Head). Must visibly include: shrimp, ebi. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "ikura-salmon-roe",
-    "slug": "ikura-salmon-roe",
-    "name": "Ikura (Salmon Roe)",
-    "display_name": "Ikura Sushi",
-    "chinese_name": null,
-    "aliases": [
-      "Salmon Roe"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Nigiri",
-    "subcategory": null,
-    "item_type": "nigiri",
-    "pieces": null,
-    "image": {
-      "main": "/menu/sashimi/ikura-salmon-roe.jpg",
-      "gallery": []
-    },
-    "description_short": "Salmon roe in a nori cup with sushi rice and cucumber; limited to one order.",
-    "description_long": "Large, orange pearls of salmon roe deliver a burst of savory, briny flavor. They offer a luxurious, oceanic taste that coats the palate beautifully.",
-    "ingredients_known": [
-      "salmon roe",
-      "sushi rice",
-      "cucumber",
-      "nori cup"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "salmon roe"
-    ],
-    "vegetables": [
-      "cucumber"
-    ],
-    "sauces": [],
-    "cooking_methods": [
-      "assembled"
-    ],
-    "flavor_profile": [
-      "briny",
-      "savory",
-      "fresh"
-    ],
-    "texture": [
-      "popping",
-      "crisp"
-    ],
-    "allergens": [
-      "fish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE",
-      "LIMIT ONE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": 1,
-    "sashimi_surcharge": null,
-    "cultural_note": "Ikura is often marinated in soy sauce and sake, a technique that enhances its natural savory depth.",
-    "chef_note": "Let the pearls burst naturally - avoid pressing them with your tongue too aggressively.",
-    "search_keywords": [
-      "ikura",
-      "salmon roe",
-      "sushi",
-      "nigiri"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-separation"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Ikura (Salmon Roe). Must visibly include: salmon roe, salmon. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "surf-clam",
-    "slug": "surf-clam",
-    "name": "Surf Clam",
-    "display_name": "Surf Clam Sashimi",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Sashimi",
-    "subcategory": null,
-    "item_type": "sashimi",
-    "pieces": null,
-    "image": {
-      "main": "/menu/sashimi/surf-clam.jpg",
-      "gallery": []
-    },
-    "description_short": "Surf clam sashimi served without rice with a sweet, briny seafood bite.",
-    "description_long": "Hokkigai (surf clam) offers a beautiful visual presentation and a unique, slightly chewy texture. Its flavor is remarkably sweet and mild.",
-    "ingredients_known": [
-      "surf clam"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "surf clam"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "prepared",
-      "sliced",
-      "assembled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "briny",
-      "fresh"
-    ],
-    "texture": [
-      "firm",
-      "tender"
-    ],
-    "allergens": [
-      "shellfish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": 1,
-    "cultural_note": "Hokkigai is treasured in sushi for its vibrant coloration and clean, oceanic sweetness.",
-    "chef_note": "A great choice for diners looking to expand their sashimi palate beyond typical fish.",
-    "search_keywords": [
-      "surf clam",
-      "clam",
-      "sashimi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Surf Clam. Must visibly include: clam. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "tako-octopus",
-    "slug": "tako-octopus",
-    "name": "Tako (Octopus)",
-    "display_name": "Tako Sashimi",
-    "chinese_name": null,
-    "aliases": [
-      "Octopus"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Sashimi",
-    "subcategory": null,
-    "item_type": "sashimi",
-    "pieces": null,
-    "image": {
-      "main": "/menu/sashimi/tako-octopus.jpg",
-      "gallery": []
-    },
-    "description_short": "Octopus sashimi served without rice with a clean flavor and firm, tender chew.",
-    "description_long": "Expertly prepared to ensure a firm yet tender chew. This octopus delivers a clean, sweet oceanic flavor that highlights the quality of the seafood.",
-    "ingredients_known": [
-      "octopus"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "octopus"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "prepared",
-      "sliced",
-      "assembled"
-    ],
-    "flavor_profile": [
-      "clean",
-      "savory",
-      "mild"
-    ],
-    "texture": [
-      "firm",
-      "tender"
-    ],
-    "allergens": [
-      "mollusk"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": 1,
-    "cultural_note": "Tako must be massaged or gently simmered to tenderize the meat while maintaining its signature texture.",
-    "chef_note": "Appreciate the distinct, firm texture - a hallmark of traditional Japanese seafood preparation.",
-    "search_keywords": [
-      "tako",
-      "octopus",
-      "sashimi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Tako (Octopus). Must visibly include: octopus, tako. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "tobiko-flying-fish-roe",
-    "slug": "tobiko-flying-fish-roe",
-    "name": "Tobiko (Flying Fish Roe)",
-    "display_name": "Tobiko Sushi",
-    "chinese_name": null,
-    "aliases": [
-      "Flying Fish Roe"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Nigiri",
-    "subcategory": null,
-    "item_type": "nigiri",
-    "pieces": null,
-    "image": {
-      "main": "/menu/sashimi/tobiko-flying-fish-roe.jpg",
-      "gallery": []
-    },
-    "description_short": "Flying fish roe in a nori cup with sushi rice and cucumber.",
-    "description_long": "Flying fish roe with a bright briny pop.",
-    "ingredients_known": [
-      "flying fish roe",
-      "sushi rice",
-      "cucumber",
-      "nori cup"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "flying fish roe"
-    ],
-    "vegetables": [
-      "cucumber"
-    ],
-    "sauces": [],
-    "cooking_methods": [
-      "assembled"
-    ],
-    "flavor_profile": [
-      "briny",
-      "savory",
-      "fresh"
-    ],
-    "texture": [
-      "popping",
-      "crisp"
-    ],
-    "allergens": [
-      "fish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Tobiko is naturally pale but is often cured to achieve its bright, jewel-like colors and nuanced flavors.",
-    "chef_note": "Often used as a garnish, but equally enjoyable on its own to truly appreciate its unique crunch.",
-    "search_keywords": [
-      "tobiko",
-      "flying fish roe",
-      "sushi",
-      "nigiri"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-separation"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Tobiko (Flying Fish Roe). Must visibly include: flying fish roe, fish roe. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "alaska-roll",
     "slug": "alaska-roll",
     "name": "Alaska Roll",
@@ -3398,7 +2574,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3408,7 +2584,7 @@
       "main": "/menu/rolls/alaska-roll.jpg",
       "gallery": []
     },
-    "description_short": "Salmon, avocado, and cucumber rolled with rice and seaweed.",
+    "description_short": "Salmon, cucumber, and avocado.",
     "description_long": "Salmon, cucumber, and avocado rolled into a fresh, clean classic.",
     "ingredients_known": [
       "salmon",
@@ -3444,9 +2620,8 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
-      "RAW",
-      "GLUTEN FREE"
+      "AYCE",
+      "RAW"
     ],
     "experience_tags": [
       "rich_dish"
@@ -3485,7 +2660,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3522,11 +2697,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -3565,7 +2742,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3575,8 +2752,8 @@
       "main": "/menu/rolls/blacksburg-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab stick, avocado, and cucumber rolled with rice and seaweed.",
-    "description_long": "Crab stick, cucumber & cream cheese",
+    "description_short": "Crab stick, cucumber, and cream cheese.",
+    "description_long": "A local favorite combining savory crab stick, crisp cucumber, and smooth cream cheese.",
     "ingredients_known": [
       "crab stick",
       "avocado",
@@ -3590,7 +2767,6 @@
       "crab stick"
     ],
     "vegetables": [
-      "avocado",
       "cucumber"
     ],
     "sauces": [],
@@ -3614,7 +2790,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -3653,7 +2829,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3663,8 +2839,8 @@
       "main": "/menu/rolls/california-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab salad, avocado, and cucumber rolled with rice and seaweed.",
-    "description_long": "Crab salad, avocado, cucumber & fish roe",
+    "description_short": "Crab salad, avocado, cucumber, and fish roe.",
+    "description_long": "Classic roll with creamy crab salad, avocado, crisp cucumber, and a bright finish of fish roe.",
     "ingredients_known": [
       "crab salad",
       "avocado",
@@ -3703,7 +2879,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -3744,7 +2920,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3754,8 +2930,8 @@
       "main": "/menu/rolls/chicken-tempura-roll.jpg",
       "gallery": []
     },
-    "description_short": "Chicken tempura and cucumber rolled with eel sauce.",
-    "description_long": "Crispy chicken tempura wrapped in sushi rice for a warm, savory bite.",
+    "description_short": "Fried chicken, lettuce, cucumber, and mayo, topped with eel sauce.",
+    "description_long": "Crispy fried chicken tempura with fresh lettuce, cucumber, and mayo, finished with sweet-savory eel sauce.",
     "ingredients_known": [
       "chicken tempura",
       "cucumber",
@@ -3794,7 +2970,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -3834,7 +3010,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3844,8 +3020,8 @@
       "main": "/menu/rolls/crab-rangoon-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab stick and cream cheese roll topped with crunchy tempura flakes.",
-    "description_long": "Cream cheese, crab, and tempura crunch rolled into a rich, crispy bite.",
+    "description_short": "Cream cheese, crab meat, and crunchy tempura crisps.",
+    "description_long": "Rich cream cheese, savory crab meat, and crunchy tempura crisps rolled into a crowd-pleasing bite.",
     "ingredients_known": [
       "crab stick",
       "cream cheese",
@@ -3880,7 +3056,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -3920,7 +3096,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -3930,7 +3106,7 @@
       "main": "/menu/rolls/crunch-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab stick roll topped with crunch and sweet-savory eel sauce.",
+    "description_short": "Crab stick and tempura crisps finished with eel sauce.",
     "description_long": "Crab stick and tempura crisps with a sweet-savory eel sauce finish.",
     "ingredients_known": [
       "crab stick",
@@ -3967,7 +3143,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -4007,7 +3183,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4044,11 +3220,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -4086,7 +3264,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4124,9 +3302,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -4165,7 +3345,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4202,11 +3382,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "light_dish"
@@ -4244,7 +3426,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4254,8 +3436,8 @@
       "main": "/menu/rolls/philadelphia-roll.jpg",
       "gallery": []
     },
-    "description_short": "Salmon, cream cheese, and avocado rolled with rice and seaweed.",
-    "description_long": "Smoked salmon & cream cheese",
+    "description_short": "Smoked salmon and cream cheese.",
+    "description_long": "Savory smoked salmon paired with smooth, rich cream cheese rolled with seasoned sushi rice.",
     "ingredients_known": [
       "salmon",
       "cream cheese",
@@ -4265,11 +3447,9 @@
     ],
     "ingredients_inferred": [],
     "proteins": [
-      "salmon"
+      "smoked_salmon"
     ],
-    "vegetables": [
-      "avocado"
-    ],
+    "vegetables": [],
     "sauces": [],
     "cooking_methods": [
       "rolled"
@@ -4289,7 +3469,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW"
     ],
     "experience_tags": [
@@ -4328,7 +3508,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4370,9 +3550,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -4413,7 +3595,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4451,9 +3633,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -4493,7 +3677,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4503,7 +3687,7 @@
       "main": "/menu/rolls/salmon-skin-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crispy salmon skin and cucumber rolled with sweet-savory eel sauce.",
+    "description_short": "Fried salmon skin and cucumber finished with eel sauce.",
     "description_long": "Fried salmon skin, cucumber, with eel sauce",
     "ingredients_known": [
       "fried salmon skin",
@@ -4543,7 +3727,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -4584,18 +3768,18 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
     "item_type": "roll",
-    "pieces": 6,
+    "pieces": 8,
     "image": {
       "main": "/menu/rolls/shrimp-tempura-roll.jpg",
       "gallery": []
     },
-    "description_short": "Shrimp tempura and cucumber rolled with eel sauce.",
-    "description_long": "Crispy shrimp tempura rolled with cucumber and finished with savory sauce.",
+    "description_short": "Fried shrimp and cucumber, topped with eel sauce and fish roe.",
+    "description_long": "Crispy fried shrimp tempura and fresh cucumber rolled with sushi rice, topped with sweet-savory eel sauce and fish roe.",
     "ingredients_known": [
       "shrimp tempura",
       "cucumber",
@@ -4635,7 +3819,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -4676,7 +3860,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4686,8 +3870,8 @@
       "main": "/menu/rolls/spicy-california-roll.jpg",
       "gallery": []
     },
-    "description_short": "California roll with spicy mayo for a creamy, lightly spicy finish.",
-    "description_long": "A California roll with a spicy kick from creamy chili mayo.",
+    "description_short": "Spicy crab salad, avocado, cucumber, and fish roe.",
+    "description_long": "Spicy crab salad paired with creamy avocado, crisp cucumber, and fish roe.",
     "ingredients_known": [
       "crab salad",
       "avocado",
@@ -4729,7 +3913,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
@@ -4773,7 +3957,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4783,8 +3967,8 @@
       "main": "/menu/rolls/spicy-salmon-roll.jpg",
       "gallery": []
     },
-    "description_short": "Fresh salmon mixed with spicy mayo and rolled with rice and seaweed.",
-    "description_long": "This spicy salmon roll offers a balanced and fresh profile. It highlights quality ingredients carefully prepared. Ideal for guests looking for a savory experience.",
+    "description_short": "Fresh salmon with spicy mayo and crunchy tempura crisps.",
+    "description_long": "Fresh salmon tossed with creamy spicy mayo and crunchy tempura crisps rolled with sushi rice and seaweed.",
     "ingredients_known": [
       "salmon",
       "spicy mayo",
@@ -4817,7 +4001,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "SPICY"
     ],
@@ -4857,7 +4041,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4867,8 +4051,8 @@
       "main": "/menu/rolls/spicy-tuna-roll.jpg",
       "gallery": []
     },
-    "description_short": "Fresh tuna mixed with spicy mayo and rolled with rice and seaweed.",
-    "description_long": "Lean, clean tuna is elevated by a vibrant spicy blend, providing a rich heat that lingers pleasantly. A staple for those who appreciate robust flavors.",
+    "description_short": "Fresh tuna with spicy mayo and crunchy tempura crisps.",
+    "description_long": "Fresh tuna mixed with creamy spicy mayo and crunchy tempura crisps rolled with sushi rice and seaweed.",
     "ingredients_known": [
       "tuna",
       "spicy mayo",
@@ -4901,7 +4085,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "SPICY"
     ],
@@ -4941,7 +4125,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -4988,7 +4172,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -5028,17 +4212,17 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
     "item_type": "roll",
-    "pieces": 6,
+    "pieces": 8,
     "image": {
       "main": "/menu/rolls/tuna-avocado-roll.jpg",
       "gallery": []
     },
-    "description_short": "Fresh tuna and avocado rolled with rice and seaweed.",
+    "description_short": "Fresh tuna and avocado rolled with sushi rice and seaweed.",
     "description_long": "This tuna avocado roll offers a balanced and fresh profile. It highlights quality ingredients carefully prepared. Ideal for guests looking for a savory experience.",
     "ingredients_known": [
       "tuna",
@@ -5070,9 +4254,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -5112,7 +4298,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -5150,9 +4336,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -5189,7 +4377,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -5199,8 +4387,8 @@
       "main": "/menu/rolls/unagi-roll-eel.jpg",
       "gallery": []
     },
-    "description_short": "Grilled eel and cucumber rolled with sweet-savory eel sauce.",
-    "description_long": "This unagi roll (eel) offers a balanced and fresh profile. It highlights quality ingredients carefully prepared. Ideal for guests looking for a savory experience.",
+    "description_short": "Eel, cucumber, and avocado with eel sauce on top.",
+    "description_long": "Grilled unagi (eel), crisp cucumber, and creamy avocado rolled with sushi rice and finished with sweet-savory eel sauce on top.",
     "ingredients_known": [
       "cooked eel",
       "cucumber",
@@ -5213,7 +4401,8 @@
       "eel"
     ],
     "vegetables": [
-      "cucumber"
+      "cucumber",
+      "avocado"
     ],
     "sauces": [
       "eel sauce"
@@ -5238,7 +4427,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -5276,7 +4465,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -5286,7 +4475,7 @@
       "main": "/menu/rolls/vegetable-roll.jpg",
       "gallery": []
     },
-    "description_short": "Avocado, cucumber, and oshinko rolled with rice and seaweed.",
+    "description_short": "Avocado, cucumber, and oshinko pickles.",
     "description_long": "Avocado, cucumber, Oshinko pickles",
     "ingredients_known": [
       "avocado",
@@ -5318,11 +4507,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -5363,7 +4554,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -5401,9 +4592,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -5436,202 +4629,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of White Tuna Roll. Must visibly include: white tuna, tuna. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "big-easy-roll",
-    "slug": "big-easy-roll",
-    "name": "Big Easy Roll",
-    "display_name": "Big Easy Roll",
-    "chinese_name": null,
-    "aliases": [
-      "Big East Roll"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/big-easy-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Raw salmon, tuna, yellowtail, tilapia, tobiko, and green onion rolled with rice and seaweed.",
-    "description_long": "Tuna, salmon, yellowtail, scallions & wasabi fish roe",
-    "ingredients_known": [
-      "salmon",
-      "tuna",
-      "yellowtail",
-      "tilapia",
-      "tobiko",
-      "green onion",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "salmon",
-      "tuna",
-      "yellowtail",
-      "tilapia",
-      "tobiko"
-    ],
-    "vegetables": [
-      "green onion"
-    ],
-    "sauces": [],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "fresh",
-      "savory",
-      "briny"
-    ],
-    "texture": [
-      "soft",
-      "popping"
-    ],
-    "allergens": [
-      "fish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "A satisfying centerpiece for any sushi combination.",
-    "search_keywords": [
-      "salmon",
-      "tuna",
-      "yellowtail",
-      "special roll",
-      "big easy roll",
-      "big east roll"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-owner-feedback"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Big Easy Roll. Must visibly include: fish roe, yellowtail, salmon, tuna, tai, scallions. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "black-dragon-roll",
-    "slug": "black-dragon-roll",
-    "name": "Black Dragon Roll",
-    "display_name": "Black Dragon Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/black-dragon-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Shrimp tempura and cucumber topped with cooked eel, avocado, and eel sauce.",
-    "description_long": "Shrimp tempura & cucumber, topped with eel, avocado & eel sauce",
-    "ingredients_known": [
-      "shrimp tempura",
-      "cucumber",
-      "cooked eel",
-      "avocado",
-      "eel sauce",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "shrimp",
-      "eel"
-    ],
-    "vegetables": [
-      "cucumber",
-      "avocado"
-    ],
-    "sauces": [
-      "eel sauce"
-    ],
-    "cooking_methods": [
-      "fried",
-      "grilled",
-      "rolled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "savory",
-      "crispy"
-    ],
-    "texture": [
-      "crispy",
-      "soft",
-      "creamy"
-    ],
-    "allergens": [
-      "shellfish",
-      "fish",
-      "wheat",
-      "egg",
-      "soy"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "An excellent bridge for guests transitioning from classic to specialty rolls.",
-    "search_keywords": [
-      "black dragon roll",
-      "special rolls",
-      "shrimp tempura",
-      "shrimp",
-      "eel",
-      "avocado",
-      "cucumber",
-      "eel sauce"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Black Dragon Roll. Must visibly include: shrimp tempura, shrimp, eel, avocado, cucumber, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "christina-roll",
     "slug": "christina-roll",
     "name": "Christina Roll",
@@ -5639,7 +4636,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -5649,8 +4646,8 @@
       "main": "/menu/rolls/christina-roll.jpg",
       "gallery": []
     },
-    "description_short": "Spicy tuna, crab salad, and avocado finished with eel sauce.",
-    "description_long": "Minced tuna with crab salad and spicy mixture, topped with avocado and eel sauce",
+    "description_short": "Minced tuna with crab salad and spicy mixture, topped with avocado and eel sauce.",
+    "description_long": "Minced raw tuna blended with crab salad and house spicy mixture, topped with fresh avocado slices and eel sauce.",
     "ingredients_known": [
       "spicy tuna",
       "crab salad",
@@ -5693,7 +4690,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "SPICY"
     ],
@@ -5736,7 +4733,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -5746,8 +4743,8 @@
       "main": "/menu/rolls/cowboy-roll.jpg",
       "gallery": []
     },
-    "description_short": "Steak and avocado roll with creamy spicy mayo.",
-    "description_long": "Grilled steak, avocado, & cream cheese, topped with spicy mayo",
+    "description_short": "Grilled steak, avocado, and cream cheese, topped with spicy mayo.",
+    "description_long": "Savory grilled steak paired with creamy avocado and cream cheese, topped with spicy mayo.",
     "ingredients_known": [
       "steak",
       "avocado",
@@ -5784,7 +4781,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
@@ -5825,7 +4822,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -5835,8 +4832,8 @@
       "main": "/menu/rolls/dynamite-roll.jpg",
       "gallery": []
     },
-    "description_short": "Spicy tuna, shrimp, octopus, and tobiko rolled with spicy mayo and eel sauce.",
-    "description_long": "Deep-fried roll with spicy octopus, spicy shrimp & spicy tuna, topped with eel sauce",
+    "description_short": "Deep-fried roll with spicy octopus, spicy shrimp, and spicy tuna, topped with eel sauce.",
+    "description_long": "Crisp deep-fried specialty roll filled with spicy octopus, spicy shrimp, and spicy tuna, finished with sweet-savory eel sauce.",
     "ingredients_known": [
       "spicy tuna",
       "spicy shrimp",
@@ -5881,15 +4878,14 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
-      "RAW",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
       "rich_dish"
     ],
-    "spice_level": 3,
-    "is_raw": true,
+    "spice_level": 2,
+    "is_raw": false,
     "beginner_friendly": false,
     "limit_per_person": null,
     "sashimi_surcharge": null,
@@ -5927,18 +4923,18 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
     "item_type": "roll",
-    "pieces": 8,
+    "pieces": 6,
     "image": {
       "main": "/menu/rolls/fire-cracker-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab salad and avocado roll with spicy mayo and sriracha heat.",
-    "description_long": "Deep-fried roll with white fish, avocado, crab stick, & crab salad, topped with spicy mayo",
+    "description_short": "Deep-fried roll with white fish, avocado, crab stick, and crab salad, topped with spicy mayo.",
+    "description_long": "Crispy deep-fried roll packed with white fish, avocado, crab stick, and crab salad, finished with spicy mayo.",
     "ingredients_known": [
       "crab salad",
       "avocado",
@@ -5978,13 +4974,13 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
       "rich_dish"
     ],
-    "spice_level": 3,
+    "spice_level": 2,
     "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
@@ -6013,103 +5009,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Fire Cracker Roll. Must visibly include: crab salad, crab stick, avocado, spicy mayo, mayo. Show a subtle spicy visual cue such as red sauce or chili garnish. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "four-seasons-roll",
-    "slug": "four-seasons-roll",
-    "name": "Four Seasons Roll",
-    "display_name": "Four Seasons Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/four-seasons-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Four-fish raw roll with salmon, tuna, yellowtail, tilapia, tobiko, and avocado.",
-    "description_long": "Salmon, tuna, yellowtail, & 4 colorful flying fish roe",
-    "ingredients_known": [
-      "salmon",
-      "tuna",
-      "yellowtail",
-      "tilapia",
-      "tobiko",
-      "avocado",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "salmon",
-      "tuna",
-      "yellowtail",
-      "tilapia",
-      "tobiko"
-    ],
-    "vegetables": [
-      "avocado"
-    ],
-    "sauces": [],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "fresh",
-      "savory",
-      "briny"
-    ],
-    "texture": [
-      "soft",
-      "creamy",
-      "popping"
-    ],
-    "allergens": [
-      "fish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "A great choice if you appreciate textural variety in your meal.",
-    "search_keywords": [
-      "four seasons roll",
-      "special rolls",
-      "fish roe",
-      "flying fish roe",
-      "yellowtail",
-      "salmon",
-      "tuna",
-      "tai"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Four Seasons Roll. Must visibly include: fish roe, flying fish roe, yellowtail, salmon, tuna, tai. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "gold-point-roll",
     "slug": "gold-point-roll",
     "name": "Gold Point Roll",
@@ -6117,7 +5016,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6127,8 +5026,8 @@
       "main": "/menu/rolls/gold-point-roll.jpg",
       "gallery": []
     },
-    "description_short": "Salmon, crab salad, cream cheese, and tobiko rolled with rice and seaweed.",
-    "description_long": "Salmon Tempura, crab meat & fish roe, topped with eel sauce",
+    "description_short": "Salmon tempura, crab meat, and fish roe, topped with eel sauce.",
+    "description_long": "Crispy salmon tempura rolled with savory crab meat and fish roe, finished with sweet-savory eel sauce.",
     "ingredients_known": [
       "salmon",
       "crab salad",
@@ -6167,14 +5066,13 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
-      "RAW"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
     ],
     "spice_level": 0,
-    "is_raw": true,
+    "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
     "sashimi_surcharge": null,
@@ -6209,7 +5107,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6219,7 +5117,7 @@
       "main": "/menu/rolls/green-dragon-roll.jpg",
       "gallery": []
     },
-    "description_short": "Cooked eel and cucumber topped with avocado and eel sauce.",
+    "description_short": "Eel and cucumber, topped with avocado and eel sauce.",
     "description_long": "Eel & cucumber, topped with avocado, topped with eel sauce",
     "ingredients_known": [
       "cooked eel",
@@ -6261,7 +5159,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -6294,105 +5192,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Green Dragon Roll. Must visibly include: eel, avocado, cucumber, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "greensboro-roll",
-    "slug": "greensboro-roll",
-    "name": "Greensboro Roll",
-    "display_name": "Greensboro Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/greensboro-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Yellowtail, tilapia, eel, tobiko, and green onion with chef special sauce.",
-    "description_long": "Yellowtail, eel, scallions & fish roe, topped with scallions & chef's special sauces",
-    "ingredients_known": [
-      "yellowtail",
-      "tilapia",
-      "cooked eel",
-      "tobiko",
-      "green onion",
-      "chef special sauce",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "yellowtail",
-      "tilapia",
-      "eel",
-      "tobiko"
-    ],
-    "vegetables": [
-      "green onion"
-    ],
-    "sauces": [
-      "chef special sauce"
-    ],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "savory",
-      "fresh",
-      "briny"
-    ],
-    "texture": [
-      "soft",
-      "popping"
-    ],
-    "allergens": [
-      "fish",
-      "soy",
-      "wheat"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "Built for diners who enjoy bold flavors and modern flair.",
-    "search_keywords": [
-      "greensboro roll",
-      "special rolls",
-      "fish roe",
-      "yellowtail",
-      "eel",
-      "tai",
-      "scallions",
-      "chef s special sauce",
-      "special sauce"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Greensboro Roll. Must visibly include: fish roe, yellowtail, eel, tai, scallions, chef's special sauce, special sauce. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "hawaiian-roll",
     "slug": "hawaiian-roll",
     "name": "Hawaiian Roll",
@@ -6400,7 +5199,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6410,8 +5209,8 @@
       "main": "/menu/rolls/hawaiian-roll.jpg",
       "gallery": []
     },
-    "description_short": "Shrimp, avocado, and mango roll with a creamy yum yum style sauce.",
-    "description_long": "Coconut shrimp, cream cheese, mango & avocado, topped with white sauce",
+    "description_short": "Coconut shrimp, cream cheese, mango, and avocado, topped with white sauce.",
+    "description_long": "Sweet and savory specialty roll featuring crispy coconut shrimp, cream cheese, fresh mango, and avocado, finished with creamy white sauce.",
     "ingredients_known": [
       "shrimp",
       "avocado",
@@ -6449,7 +5248,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -6489,7 +5288,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6499,8 +5298,8 @@
       "main": "/menu/rolls/hokie-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab salad, salmon, tuna, avocado, and cucumber with sweet wasabi sauce.",
-    "description_long": "Salmon, tuna, crab meat, avocado, & cucumber, topped with sweet wasabi",
+    "description_short": "Salmon, tuna, crab meat, avocado, and cucumber, topped with sweet wasabi.",
+    "description_long": "Colorful house specialty filled with salmon, tuna, crab meat, avocado, and cucumber, finished with sweet wasabi sauce.",
     "ingredients_known": [
       "crab salad",
       "salmon",
@@ -6545,7 +5344,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "SPICY"
     ],
@@ -6582,114 +5381,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Hokie Roll. Must visibly include: crab meat, salmon, tuna, avocado, cucumber, sweet wasabi. Show a subtle spicy visual cue such as red sauce or chili garnish. Use a warm appetizing finish that suggests a lightly sweet flavor. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "lovers-roll",
-    "slug": "lovers-roll",
-    "name": "Lover's Roll",
-    "display_name": "Lover's Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/lovers-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Shrimp tempura, salmon, eel, tobiko, and green onion with eel sauce and spicy mayo.",
-    "description_long": "Shrimp tempura, topped with smoked salmon, eel, scallions, fish roe, eel sauce & spicy mayo",
-    "ingredients_known": [
-      "shrimp tempura",
-      "salmon",
-      "cooked eel",
-      "tobiko",
-      "green onion",
-      "eel sauce",
-      "spicy mayo",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "shrimp",
-      "salmon",
-      "eel",
-      "tobiko"
-    ],
-    "vegetables": [
-      "green onion"
-    ],
-    "sauces": [
-      "eel sauce",
-      "spicy mayo"
-    ],
-    "cooking_methods": [
-      "fried",
-      "rolled"
-    ],
-    "flavor_profile": [
-      "spicy",
-      "sweet",
-      "savory"
-    ],
-    "texture": [
-      "crispy",
-      "soft",
-      "creamy"
-    ],
-    "allergens": [
-      "shellfish",
-      "fish",
-      "wheat",
-      "egg",
-      "soy"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "SPICY"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 2,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "Pairs wonderfully with a robust sake or our house soy blend.",
-    "search_keywords": [
-      "lover s roll",
-      "special rolls",
-      "fish roe",
-      "shrimp tempura",
-      "shrimp",
-      "salmon",
-      "eel",
-      "scallions",
-      "eel sauce",
-      "spicy mayo",
-      "mayo"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Lover's Roll. Must visibly include: fish roe, shrimp tempura, shrimp, salmon, eel, scallions, eel sauce, spicy mayo, mayo. Show a subtle spicy visual cue such as red sauce or chili garnish. Use a warm appetizing finish that suggests a lightly sweet flavor. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "marble-rock-and-roll",
     "slug": "marble-rock-and-roll",
     "name": "Marble Rock & Roll",
@@ -6697,7 +5388,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6707,8 +5398,8 @@
       "main": "/menu/rolls/marble-rock-and-roll.jpg",
       "gallery": []
     },
-    "description_short": "Shrimp tempura, crab salad, avocado, cucumber, and tobiko with eel sauce.",
-    "description_long": "Soy wrap with shrimp tempura, crab salad, avocado, cucumber, fish roe, topped with eel sauce",
+    "description_short": "Soy wrap with shrimp tempura, crab salad, avocado, cucumber, and fish roe, topped with eel sauce.",
+    "description_long": "Delicate soy wrap rolled around crispy shrimp tempura, crab salad, avocado, cucumber, and fish roe, finished with eel sauce.",
     "ingredients_known": [
       "shrimp tempura",
       "crab salad",
@@ -6756,7 +5447,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -6793,104 +5484,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Marble Rock & Roll. Must visibly include: fish roe, shrimp tempura, crab salad, shrimp, eel, avocado, cucumber, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "motor-city-roll",
-    "slug": "motor-city-roll",
-    "name": "Motor City Roll",
-    "display_name": "Motor City Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 8,
-    "image": {
-      "main": "/menu/rolls/motor-city-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Crab salad, cooked eel, avocado, and cucumber finished with eel sauce.",
-    "description_long": "Crab meat, avocado & cucumber, topped with grilled eel & eel sauce",
-    "ingredients_known": [
-      "crab salad",
-      "cooked eel",
-      "avocado",
-      "cucumber",
-      "eel sauce",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "crab salad",
-      "crab stick",
-      "eel"
-    ],
-    "vegetables": [
-      "avocado",
-      "cucumber"
-    ],
-    "sauces": [
-      "eel sauce"
-    ],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "savory",
-      "creamy"
-    ],
-    "texture": [
-      "soft",
-      "creamy",
-      "crisp"
-    ],
-    "allergens": [
-      "fish",
-      "shellfish",
-      "egg",
-      "soy",
-      "wheat"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "Perfect for guests who enjoy a lively, multifaceted sushi experience.",
-    "search_keywords": [
-      "motor city roll",
-      "special rolls",
-      "crab meat",
-      "eel",
-      "avocado",
-      "cucumber",
-      "eel sauce"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Motor City Roll. Must visibly include: crab meat, eel, avocado, cucumber, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "new-river-roll",
     "slug": "new-river-roll",
     "name": "New River Roll",
@@ -6898,7 +5491,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -6908,8 +5501,8 @@
       "main": "/menu/rolls/new-river-roll.jpg",
       "gallery": []
     },
-    "description_short": "Escolar, cooked eel, and cucumber rolled with sweet-savory eel sauce.",
-    "description_long": "White tuna tempura, cucumber & cream cheese, topped with eel sauce",
+    "description_short": "White tuna tempura, cucumber, and cream cheese, topped with eel sauce.",
+    "description_long": "Crispy white tuna tempura paired with fresh cucumber and cream cheese, finished with sweet-savory eel sauce.",
     "ingredients_known": [
       "escolar",
       "cooked eel",
@@ -6920,8 +5513,7 @@
     ],
     "ingredients_inferred": [],
     "proteins": [
-      "escolar",
-      "eel"
+      "escolar"
     ],
     "vegetables": [
       "cucumber"
@@ -6948,14 +5540,13 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
-      "RAW"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
     ],
     "spice_level": 0,
-    "is_raw": true,
+    "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
     "sashimi_surcharge": null,
@@ -6992,7 +5583,7 @@
       "Ocean Samurai Roll"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -7002,8 +5593,8 @@
       "main": "/menu/rolls/ocean-samurai-roll.jpg",
       "gallery": []
     },
-    "description_short": "Shrimp tempura, crab tempura, avocado, and tobiko with eel sauce and spicy mayo.",
-    "description_long": "Shrimp tempura, cream cheese, avocado, topped with crab tempura, spicy mayo, eel sauce & fly fish roe",
+    "description_short": "Shrimp tempura, cream cheese, and avocado, topped with crab tempura, spicy mayo, eel sauce, and flying fish roe.",
+    "description_long": "Signature house roll with shrimp tempura, cream cheese, and avocado inside, topped with crispy crab tempura, spicy mayo, eel sauce, and flying fish roe.",
     "ingredients_known": [
       "shrimp tempura",
       "crab tempura",
@@ -7050,7 +5641,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
@@ -7081,112 +5672,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Ocean Samurai Roll. Must visibly include: fish roe, shrimp tempura, crab tempura, shrimp, eel, avocado, eel sauce, spicy mayo, mayo. Show a subtle spicy visual cue such as red sauce or chili garnish. Use a warm appetizing finish that suggests a lightly sweet flavor. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "phoenix-tail-roll",
-    "slug": "phoenix-tail-roll",
-    "name": "Phoenix Tail Roll",
-    "display_name": "Phoenix Tail Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 6,
-    "image": {
-      "main": "/menu/rolls/phoenix-tail-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Crab stick, salmon, tuna, tilapia, eel, avocado, and tobiko with eel sauce.",
-    "description_long": "Deep-fried roll with salmon, tuna, white fish, crab stick, avocado & fish roe, topped with eel sauce",
-    "ingredients_known": [
-      "crab stick",
-      "salmon",
-      "tuna",
-      "tilapia",
-      "cooked eel",
-      "avocado",
-      "tobiko",
-      "eel sauce",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "crab stick",
-      "salmon",
-      "tuna",
-      "tilapia",
-      "eel",
-      "tobiko"
-    ],
-    "vegetables": [
-      "avocado"
-    ],
-    "sauces": [
-      "eel sauce"
-    ],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "savory",
-      "fresh"
-    ],
-    "texture": [
-      "soft",
-      "creamy",
-      "popping"
-    ],
-    "allergens": [
-      "fish",
-      "shellfish",
-      "wheat",
-      "soy"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "A crowd-pleaser that works well for sharing.",
-    "search_keywords": [
-      "phoenix tail roll",
-      "special rolls",
-      "fish roe",
-      "crab stick",
-      "salmon",
-      "tuna",
-      "eel",
-      "tai",
-      "avocado",
-      "eel sauce"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Phoenix Tail Roll. Must visibly include: fish roe, crab stick, salmon, tuna, eel, tai, avocado, eel sauce. Use a warm appetizing finish that suggests a lightly sweet flavor. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "rainbow-roll",
     "slug": "rainbow-roll",
     "name": "Rainbow Roll",
@@ -7194,7 +5679,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -7204,8 +5689,8 @@
       "main": "/menu/rolls/rainbow-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab salad, avocado, and cucumber topped with salmon, tuna, and escolar.",
-    "description_long": "Crab salad, avocado, cucumber, topped with salmon, tuna, white fish, white tuna & avocado",
+    "description_short": "Crab salad, avocado, and cucumber, topped with salmon, tuna, white fish, white tuna, and avocado.",
+    "description_long": "California-style base of crab salad, avocado, and cucumber draped with colorful slices of salmon, tuna, white fish, white tuna, and avocado.",
     "ingredients_known": [
       "crab salad",
       "avocado",
@@ -7249,7 +5734,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW"
     ],
     "experience_tags": [
@@ -7292,7 +5777,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Classic Rolls",
     "subcategory": null,
@@ -7302,7 +5787,7 @@
       "main": "/menu/rolls/spider-roll.jpg",
       "gallery": []
     },
-    "description_short": "Soft-shell crab tempura with cucumber, lettuce, eel sauce, and mayo.",
+    "description_short": "Fried soft shell crab, lettuce, cucumber, and mayo, topped with eel sauce.",
     "description_long": "Fried soft shell crab, lettuce, cucumber & mayo, topped with eel sauce",
     "ingredients_known": [
       "soft shell crab tempura",
@@ -7347,7 +5832,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "rich_dish"
@@ -7389,7 +5874,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -7399,8 +5884,8 @@
       "main": "/menu/rolls/the-bomb-roll.jpg",
       "gallery": []
     },
-    "description_short": "Spicy tuna, crab salad, crawfish, avocado, and tobiko with eel sauce.",
-    "description_long": "Spicy crawfish & avocado, topped with spicy tuna, crab meat, & wasabi fish roe, topped with eel sauce",
+    "description_short": "Spicy crawfish and avocado, topped with spicy tuna, crab meat, wasabi fish roe, and eel sauce.",
+    "description_long": "Bold specialty roll stuffed with spicy crawfish and avocado, layered with spicy tuna, crab meat, wasabi fish roe, and sweet-savory eel sauce.",
     "ingredients_known": [
       "spicy tuna",
       "crab salad",
@@ -7448,7 +5933,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "SPICY"
     ],
@@ -7494,7 +5979,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -7504,8 +5989,8 @@
       "main": "/menu/rolls/volcano-roll.jpg",
       "gallery": []
     },
-    "description_short": "Salmon and avocado roll baked or finished with spicy mayo and sriracha.",
-    "description_long": "Deep-fried roll with salmon, cream cheese & avocado, topped with spicy mayo & sriracha sauce",
+    "description_short": "Deep-fried roll with salmon, cream cheese, and avocado, topped with spicy mayo and sriracha sauce.",
+    "description_long": "Warm deep-fried sushi roll filled with salmon, cream cheese, and avocado, drizzled with spicy mayo and sriracha sauce.",
     "ingredients_known": [
       "salmon",
       "avocado",
@@ -7544,13 +6029,13 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "SPICY"
     ],
     "experience_tags": [
       "rich_dish"
     ],
-    "spice_level": 3,
+    "spice_level": 2,
     "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
@@ -7579,296 +6064,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Volcano Roll. Must visibly include: salmon, avocado, spicy mayo, sriracha, mayo. Show a subtle spicy visual cue such as red sauce or chili garnish. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "wildcat-roll",
-    "slug": "wildcat-roll",
-    "name": "Wildcat Roll",
-    "display_name": "Wildcat Roll",
-    "chinese_name": null,
-    "aliases": [],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Special Rolls",
-    "subcategory": null,
-    "item_type": "roll",
-    "pieces": 10,
-    "image": {
-      "main": "/menu/rolls/wildcat-roll.jpg",
-      "gallery": []
-    },
-    "description_short": "Tuna, tobiko, and green onion roll with chef special sauce.",
-    "description_long": "Deep-fried roll with grilled tuna, topped with scallions & fish roe, topped with chef's special sauce",
-    "ingredients_known": [
-      "tuna",
-      "tobiko",
-      "green onion",
-      "chef special sauce",
-      "sushi rice",
-      "seaweed"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "tuna",
-      "tobiko"
-    ],
-    "vegetables": [
-      "green onion"
-    ],
-    "sauces": [
-      "chef special sauce"
-    ],
-    "cooking_methods": [
-      "rolled"
-    ],
-    "flavor_profile": [
-      "fresh",
-      "savory",
-      "briny"
-    ],
-    "texture": [
-      "soft",
-      "popping"
-    ],
-    "allergens": [
-      "fish",
-      "soy",
-      "wheat"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Specialty rolls reflect the modern global evolution of traditional Japanese sushi techniques.",
-    "chef_note": "Best enjoyed with minimal soy sauce to let the natural flavors shine.",
-    "search_keywords": [
-      "wildcat roll",
-      "special rolls",
-      "fish roe",
-      "tuna",
-      "scallions",
-      "chef s special sauce",
-      "special sauce"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "special-rolls-refine"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Wildcat Roll. Must visibly include: fish roe, tuna, scallions, chef's special sauce, special sauce. Show crisp fried texture clearly. Composition: sushi roll pieces with clear cut surfaces showing the fillings, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "hibachi-filet-mignon",
-    "slug": "hibachi-filet-mignon",
-    "name": "Hibachi Filet Mignon",
-    "display_name": "Hibachi Filet Mignon",
-    "chinese_name": null,
-    "aliases": [
-      "Hibachi/Teriyaki Filet Mignon",
-      "Hibachi Teriyaki Filet Mignon"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Hibachi",
-    "subcategory": null,
-    "item_type": "hibachi",
-    "pieces": null,
-    "image": {
-      "main": "/menu/hibachi/hibachi-filet-mignon.jpg",
-      "gallery": []
-    },
-    "description_short": "Filet Mignon grilled hibachi-style with zucchini, onion, broccoli, carrot, sesame, and hibachi sauce.",
-    "description_long": "Grilled to perfection with our signature sauce, served with broccoli, carrot, zucchini and onion, and a choice of white rice or fried rice",
-    "ingredients_known": [
-      "filet mignon",
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot",
-      "hibachi vegetables",
-      "hibachi sauce",
-      "sesame seeds"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "filet mignon"
-    ],
-    "vegetables": [
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot"
-    ],
-    "sauces": [
-      "hibachi sauce"
-    ],
-    "cooking_methods": [
-      "grilled",
-      "stir_fried"
-    ],
-    "flavor_profile": [
-      "savory",
-      "umami",
-      "mild"
-    ],
-    "texture": [
-      "tender",
-      "saucy",
-      "crisp"
-    ],
-    "allergens": [
-      "soy",
-      "wheat",
-      "sesame"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "beginner_friendly",
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": 1,
-    "sashimi_surcharge": null,
-    "cultural_note": "The term \"teriyaki\" refers to a cooking method (yaki) involving a glaze of soy sauce, mirin, and sugar that gives a shine (teri).",
-    "chef_note": "A highly satisfying entree. Pairs perfectly with hibachi vegetables or fried rice.",
-    "search_keywords": [
-      "hibachi filet mignon",
-      "hibachi",
-      "filet mignon"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "hibachi-teriyaki-split"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Hibachi Filet Mignon. Must visibly include: filet mignon, zucchini, onion, broccoli, carrot, sesame seeds, hibachi sauce. Generous hibachi entreeeee portion on a dark plate, square crop. Avoid text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "hibachi-scallop",
-    "slug": "hibachi-scallop",
-    "name": "Hibachi Scallop",
-    "display_name": "Hibachi Scallop",
-    "chinese_name": null,
-    "aliases": [
-      "Hibachi/Teriyaki Scallop",
-      "Hibachi Teriyaki Scallop"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Hibachi",
-    "subcategory": null,
-    "item_type": "hibachi",
-    "pieces": null,
-    "image": {
-      "main": "/menu/hibachi/hibachi-scallop.jpg",
-      "gallery": []
-    },
-    "description_short": "Scallop grilled hibachi-style with zucchini, onion, broccoli, carrot, sesame, and hibachi sauce.",
-    "description_long": "Grilled to perfection with our signature sauce, served with broccoli, carrot, zucchini and onion, and a choice of white rice or fried rice",
-    "ingredients_known": [
-      "scallop",
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot",
-      "hibachi vegetables",
-      "hibachi sauce",
-      "sesame seeds"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "scallop"
-    ],
-    "vegetables": [
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot"
-    ],
-    "sauces": [
-      "hibachi sauce"
-    ],
-    "cooking_methods": [
-      "grilled",
-      "stir_fried"
-    ],
-    "flavor_profile": [
-      "savory",
-      "umami",
-      "mild"
-    ],
-    "texture": [
-      "tender",
-      "saucy",
-      "crisp"
-    ],
-    "allergens": [
-      "shellfish",
-      "soy",
-      "wheat",
-      "sesame"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "beginner_friendly",
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "High-heat grilling (teppanyaki style) allows delicate seafood like scallops to cook rapidly without becoming rubbery.",
-    "chef_note": "These cook quickly; savor the tender interior layered beneath the dark, savory glaze.",
-    "search_keywords": [
-      "hibachi scallop",
-      "hibachi",
-      "scallop"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "hibachi-teriyaki-split"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Hibachi Scallop. Must visibly include: scallop, zucchini, onion, broccoli, carrot, sesame seeds, hibachi sauce. Generous hibachi entreeeee portion on a dark plate, square crop. Avoid text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "hibachi-chicken",
     "slug": "hibachi-chicken",
     "name": "Hibachi Chicken",
@@ -7879,7 +6074,7 @@
       "Hibachi Teriyaki Chicken"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Hibachi",
     "subcategory": null,
@@ -7935,7 +6130,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -7976,7 +6171,7 @@
       "Hibachi Teriyaki Shrimp"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Hibachi",
     "subcategory": null,
@@ -8033,7 +6228,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8074,7 +6269,7 @@
       "Hibachi Teriyaki Steak"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Hibachi",
     "subcategory": null,
@@ -8130,7 +6325,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8171,7 +6366,7 @@
       "Hibachi Teriyaki Vegetable"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Hibachi",
     "subcategory": null,
@@ -8226,7 +6421,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -8260,12 +6455,14 @@
   {
     "id": "katsu-chicken",
     "slug": "katsu-chicken",
-    "name": "Katsu Chicken",
-    "display_name": "Katsu Chicken",
+    "name": "Chicken Katsu",
+    "display_name": "Chicken Katsu",
     "chinese_name": null,
-    "aliases": [],
+    "aliases": [
+      "Katsu Chicken"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Hibachi",
     "subcategory": null,
@@ -8309,7 +6506,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8342,12 +6539,12 @@
   {
     "id": "yakisoba-chicken",
     "slug": "yakisoba-chicken",
-    "name": "Yakisoba Chicken",
-    "display_name": "Yakisoba Chicken",
+    "name": "Chicken Yakisoba",
+    "display_name": "Chicken Yakisoba",
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Noodles",
     "subcategory": null,
@@ -8400,7 +6597,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8434,12 +6631,12 @@
   {
     "id": "yakisoba-shrimp",
     "slug": "yakisoba-shrimp",
-    "name": "Yakisoba Shrimp",
-    "display_name": "Yakisoba Shrimp",
+    "name": "Shrimp Yakisoba",
+    "display_name": "Shrimp Yakisoba",
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Noodles",
     "subcategory": null,
@@ -8493,7 +6690,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8527,12 +6724,15 @@
   {
     "id": "yakisoba-steak",
     "slug": "yakisoba-steak",
-    "name": "Yakisoba Steak",
-    "display_name": "Yakisoba Steak",
+    "name": "Beef Yakisoba",
+    "display_name": "Beef Yakisoba",
     "chinese_name": null,
-    "aliases": [],
+    "aliases": [
+      "Yakisoba Steak",
+      "Steak Yakisoba"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Noodles",
     "subcategory": null,
@@ -8542,7 +6742,7 @@
       "main": "/menu/noodles/yakisoba-steak.jpg",
       "gallery": []
     },
-    "description_short": "Stir-fried yakisoba noodles with steak, vegetables, and savory sauce.",
+    "description_short": "Stir-fried yakisoba noodles with tender beef, mixed vegetables, and savory sauce.",
     "description_long": "Stir-fried thin noodle, served with cabbage, carrot, onion, and green onion",
     "ingredients_known": [
       "steak",
@@ -8585,7 +6785,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8619,12 +6819,12 @@
   {
     "id": "yakisoba-vegetable",
     "slug": "yakisoba-vegetable",
-    "name": "Yakisoba Vegetable",
-    "display_name": "Yakisoba Vegetable",
+    "name": "Vegetable Yakisoba",
+    "display_name": "Vegetable Yakisoba",
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Noodles",
     "subcategory": null,
@@ -8676,7 +6876,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -8711,12 +6911,14 @@
   {
     "id": "fried-rice",
     "slug": "fried-rice",
-    "name": "Fried Rice",
-    "display_name": "Fried Rice",
+    "name": "Plain Fried Rice",
+    "display_name": "Plain Fried Rice",
     "chinese_name": null,
-    "aliases": [],
+    "aliases": [
+      "Fried Rice"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Rice",
     "subcategory": null,
@@ -8726,7 +6928,7 @@
       "main": "/menu/rice/fried-rice.jpg",
       "gallery": []
     },
-    "description_short": "Stir-fried rice with egg, carrot, onion, green onion, and soy sauce.",
+    "description_short": "Savory Japanese-style stir-fried rice with egg, carrot, onion, green onion, and soy sauce.",
     "description_long": "Stir-fried rice with egg, vegetables, and house savory sauce.",
     "ingredients_known": [
       "rice",
@@ -8765,9 +6967,12 @@
       "soy",
       "wheat"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "vegetarian"
+    ],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE",
+      "VEG"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -8798,6 +7003,377 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Fried Rice. Must visibly include: rice, egg, cabbage, carrot, onion, green onion, vegetables, house sauce. Show crisp fried texture clearly. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
+    "id": "beef-fried-rice",
+    "slug": "beef-fried-rice",
+    "name": "Beef Fried Rice",
+    "display_name": "Beef Fried Rice",
+    "chinese_name": "牛肉炒饭",
+    "aliases": [
+      "Steak Fried Rice"
+    ],
+    "tier": [
+      "ayce"
+    ],
+    "category": "Rice",
+    "subcategory": null,
+    "item_type": "rice",
+    "pieces": null,
+    "image": {
+      "main": "/menu/rice/beef-fried-rice.jpg",
+      "gallery": []
+    },
+    "description_short": "Savory hibachi-style fried rice wok-tossed with seared beef, egg, carrots, onions, and green onion.",
+    "description_long": "Japanese hibachi-style fried rice stir-fried with tender seared beef, scrambled egg, diced carrots, onions, green onion, and savory house sauce.",
+    "ingredients_known": [
+      "rice",
+      "beef",
+      "egg",
+      "carrot",
+      "onion",
+      "green onion",
+      "soy sauce"
+    ],
+    "ingredients_inferred": [],
+    "proteins": [
+      "beef",
+      "egg"
+    ],
+    "vegetables": [
+      "carrot",
+      "onion",
+      "green onion"
+    ],
+    "sauces": [
+      "soy sauce"
+    ],
+    "cooking_methods": [
+      "stir_fried"
+    ],
+    "flavor_profile": [
+      "savory",
+      "umami",
+      "rich"
+    ],
+    "texture": [
+      "fluffy",
+      "tender"
+    ],
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat"
+    ],
+    "dietary_flags": [],
+    "menu_labels": [
+      "AYCE"
+    ],
+    "experience_tags": [
+      "beginner_friendly",
+      "rich_dish"
+    ],
+    "spice_level": 0,
+    "is_raw": false,
+    "beginner_friendly": true,
+    "limit_per_person": null,
+    "sashimi_surcharge": null,
+    "cultural_note": "Hibachi fried rice combines smoky griddle sear with tender short-grain rice and savory butter-soy seasoning.",
+    "chef_note": "A hearty, comforting pick that pairs easily with any roll or appetizer.",
+    "search_keywords": [
+      "beef fried rice",
+      "steak fried rice",
+      "fried rice",
+      "rice"
+    ],
+    "data_quality": {
+      "confidence": "high",
+      "needs_review": false,
+      "review_notes": [],
+      "sources": [
+        "updated_menu_2026"
+      ]
+    },
+    "image_status": "generated",
+    "image_prompt": ""
+  },
+  {
+    "id": "shrimp-fried-rice",
+    "slug": "shrimp-fried-rice",
+    "name": "Shrimp Fried Rice",
+    "display_name": "Shrimp Fried Rice",
+    "chinese_name": "鲜虾炒饭",
+    "aliases": [],
+    "tier": [
+      "ayce"
+    ],
+    "category": "Rice",
+    "subcategory": null,
+    "item_type": "rice",
+    "pieces": null,
+    "image": {
+      "main": "/menu/rice/shrimp-fried-rice.jpg",
+      "gallery": []
+    },
+    "description_short": "Hibachi-style fried rice tossed with plump seared shrimp, egg, vegetables, and savory soy seasoning.",
+    "description_long": "Japanese hibachi-style fried rice stir-fried with juicy seared shrimp, scrambled egg, diced carrots, onions, and fresh green onion.",
+    "ingredients_known": [
+      "rice",
+      "shrimp",
+      "egg",
+      "carrot",
+      "onion",
+      "green onion",
+      "soy sauce"
+    ],
+    "ingredients_inferred": [],
+    "proteins": [
+      "shrimp",
+      "egg"
+    ],
+    "vegetables": [
+      "carrot",
+      "onion",
+      "green onion"
+    ],
+    "sauces": [
+      "soy sauce"
+    ],
+    "cooking_methods": [
+      "stir_fried"
+    ],
+    "flavor_profile": [
+      "savory",
+      "umami",
+      "sweet"
+    ],
+    "texture": [
+      "fluffy",
+      "tender"
+    ],
+    "allergens": [
+      "shellfish",
+      "egg",
+      "soy",
+      "wheat"
+    ],
+    "dietary_flags": [],
+    "menu_labels": [
+      "AYCE"
+    ],
+    "experience_tags": [
+      "beginner_friendly"
+    ],
+    "spice_level": 0,
+    "is_raw": false,
+    "beginner_friendly": true,
+    "limit_per_person": null,
+    "sashimi_surcharge": null,
+    "cultural_note": "Shrimp adds natural sweetness to traditional Japanese chahan fried rice.",
+    "chef_note": "Try it with a drizzle of Yum Yum sauce on the side.",
+    "search_keywords": [
+      "shrimp fried rice",
+      "fried rice",
+      "rice",
+      "seafood"
+    ],
+    "data_quality": {
+      "confidence": "high",
+      "needs_review": false,
+      "review_notes": [],
+      "sources": [
+        "updated_menu_2026"
+      ]
+    },
+    "image_status": "generated",
+    "image_prompt": ""
+  },
+  {
+    "id": "chicken-fried-rice",
+    "slug": "chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "display_name": "Chicken Fried Rice",
+    "chinese_name": "鸡肉炒饭",
+    "aliases": [],
+    "tier": [
+      "ayce"
+    ],
+    "category": "Rice",
+    "subcategory": null,
+    "item_type": "rice",
+    "pieces": null,
+    "image": {
+      "main": "/menu/rice/chicken-fried-rice.jpg",
+      "gallery": []
+    },
+    "description_short": "Hibachi-style fried rice stir-fried with tender diced chicken, egg, carrots, onions, and green onion.",
+    "description_long": "Savory Japanese fried rice tossed with golden-seared chicken pieces, fluffy egg, diced carrots, onions, and house soy seasoning.",
+    "ingredients_known": [
+      "rice",
+      "chicken",
+      "egg",
+      "carrot",
+      "onion",
+      "green onion",
+      "soy sauce"
+    ],
+    "ingredients_inferred": [],
+    "proteins": [
+      "chicken",
+      "egg"
+    ],
+    "vegetables": [
+      "carrot",
+      "onion",
+      "green onion"
+    ],
+    "sauces": [
+      "soy sauce"
+    ],
+    "cooking_methods": [
+      "stir_fried"
+    ],
+    "flavor_profile": [
+      "savory",
+      "umami",
+      "mild"
+    ],
+    "texture": [
+      "fluffy",
+      "tender"
+    ],
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat"
+    ],
+    "dietary_flags": [],
+    "menu_labels": [
+      "AYCE"
+    ],
+    "experience_tags": [
+      "beginner_friendly"
+    ],
+    "spice_level": 0,
+    "is_raw": false,
+    "beginner_friendly": true,
+    "limit_per_person": null,
+    "sashimi_surcharge": null,
+    "cultural_note": "One of the most popular hibachi classics for guests of all ages.",
+    "chef_note": "Great for kids and anyone looking for a warm, cooked entree alongside sushi.",
+    "search_keywords": [
+      "chicken fried rice",
+      "fried rice",
+      "rice"
+    ],
+    "data_quality": {
+      "confidence": "high",
+      "needs_review": false,
+      "review_notes": [],
+      "sources": [
+        "updated_menu_2026"
+      ]
+    },
+    "image_status": "generated",
+    "image_prompt": ""
+  },
+  {
+    "id": "vegetable-fried-rice",
+    "slug": "vegetable-fried-rice",
+    "name": "Vegetable Fried Rice",
+    "display_name": "Vegetable Fried Rice",
+    "chinese_name": "蔬菜炒饭",
+    "aliases": [
+      "Veg Fried Rice"
+    ],
+    "tier": [
+      "ayce"
+    ],
+    "category": "Rice",
+    "subcategory": null,
+    "item_type": "rice",
+    "pieces": null,
+    "image": {
+      "main": "/menu/rice/vegetable-fried-rice.jpg",
+      "gallery": []
+    },
+    "description_short": "Hibachi-style fried rice stir-fried with broccoli, zucchini, carrots, onions, egg, and green onion.",
+    "description_long": "Colorful vegetarian hibachi fried rice wok-tossed with fresh broccoli, zucchini, carrots, onions, fluffy egg, and savory house sauce.",
+    "ingredients_known": [
+      "rice",
+      "broccoli",
+      "zucchini",
+      "carrot",
+      "onion",
+      "green onion",
+      "egg",
+      "soy sauce"
+    ],
+    "ingredients_inferred": [],
+    "proteins": [
+      "egg"
+    ],
+    "vegetables": [
+      "broccoli",
+      "zucchini",
+      "carrot",
+      "onion",
+      "green onion"
+    ],
+    "sauces": [
+      "soy sauce"
+    ],
+    "cooking_methods": [
+      "stir_fried"
+    ],
+    "flavor_profile": [
+      "savory",
+      "umami",
+      "fresh"
+    ],
+    "texture": [
+      "fluffy",
+      "crisp_tender"
+    ],
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat"
+    ],
+    "dietary_flags": [
+      "vegetarian"
+    ],
+    "menu_labels": [
+      "AYCE",
+      "VEG"
+    ],
+    "experience_tags": [
+      "beginner_friendly"
+    ],
+    "spice_level": 0,
+    "is_raw": false,
+    "beginner_friendly": true,
+    "limit_per_person": null,
+    "sashimi_surcharge": null,
+    "cultural_note": "Packed with crisp hibachi vegetables for a lighter, balanced fried rice dish.",
+    "chef_note": "An easy vegetarian favorite that pairs great with vegetable tempura or avocado rolls.",
+    "search_keywords": [
+      "vegetable fried rice",
+      "veg fried rice",
+      "fried rice",
+      "rice",
+      "vegetarian"
+    ],
+    "data_quality": {
+      "confidence": "high",
+      "needs_review": false,
+      "review_notes": [],
+      "sources": [
+        "updated_menu_2026"
+      ]
+    },
+    "image_status": "generated",
+    "image_prompt": ""
+  },
+  {
     "id": "white-rice",
     "slug": "white-rice",
     "name": "White Rice",
@@ -8805,7 +7381,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Rice",
     "subcategory": null,
@@ -8841,7 +7417,7 @@
       "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG",
       "GLUTEN FREE"
     ],
@@ -8874,38 +7450,39 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of White Rice. Must visibly include: white rice. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "mochi-ice-cream",
-    "slug": "mochi-ice-cream",
-    "name": "Mochi Ice Cream",
-    "display_name": "Mochi Ice Cream",
-    "chinese_name": null,
-    "aliases": [],
+    "id": "hershey-ice-cream",
+    "slug": "hershey-ice-cream",
+    "name": "Hershey Ice Cream",
+    "display_name": "Hershey Ice Cream",
+    "chinese_name": "好时冰淇淋",
+    "aliases": [
+      "Ice Cream",
+      "Chocolate Vanilla Strawberry Ice Cream"
+    ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Dessert",
     "subcategory": null,
     "item_type": "dessert",
     "pieces": null,
     "image": {
-      "main": "/menu/dessert/mochi-ice-cream.jpg",
+      "main": "/menu/dessert/hershey-ice-cream.jpg",
       "gallery": []
     },
-    "description_short": "Chewy mochi wrapped around strawberry, chocolate, or green tea ice cream.",
-    "description_long": "Soft mochi wrapped around sweet ice cream in assorted flavors.",
+    "description_short": "Classic creamy Hershey's ice cream available in Chocolate, Vanilla, or Strawberry.",
+    "description_long": "Finish your All-You-Can-Eat meal with a cool cup of classic Hershey's ice cream, available in your choice of Chocolate, Vanilla, or Strawberry.",
     "ingredients_known": [
-      "mochi rice cake",
-      "ice cream",
-      "strawberry flavor",
-      "chocolate flavor",
-      "green tea flavor"
+      "milk",
+      "cream",
+      "sugar",
+      "chocolate / vanilla / strawberry"
     ],
     "ingredients_inferred": [],
     "proteins": [],
     "vegetables": [],
     "sauces": [],
     "cooking_methods": [
-      "assembled",
       "frozen"
     ],
     "flavor_profile": [
@@ -8914,9 +7491,8 @@
       "mild"
     ],
     "texture": [
-      "chewy",
       "creamy",
-      "soft"
+      "smooth"
     ],
     "allergens": [
       "milk"
@@ -8925,7 +7501,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -8936,13 +7512,14 @@
     "beginner_friendly": true,
     "limit_per_person": null,
     "sashimi_surcharge": null,
-    "cultural_note": "Mochi has been enjoyed in Japan for over a millennium, traditionally pounded by hand during the new year.",
-    "chef_note": "Eat these with your hands! Let them sit for a minute so the mochi softens slightly.",
+    "cultural_note": "A refreshing sweet finish after savory hibachi and sushi rounds.",
+    "chef_note": "Ask your server for your choice of Chocolate, Vanilla, or Strawberry.",
     "search_keywords": [
-      "mochi ice cream",
-      "strawberry",
+      "hershey ice cream",
+      "ice cream",
       "chocolate",
-      "green tea",
+      "vanilla",
+      "strawberry",
       "dessert"
     ],
     "data_quality": {
@@ -8950,12 +7527,11 @@
       "needs_review": false,
       "review_notes": [],
       "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "hibachi-noodles-rice-dessert-refine"
+        "updated_menu_2026"
+      ]
     },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Mochi Ice Cream. Must visibly include: mochi, ice cream. Use a warm appetizing finish that suggests a lightly sweet flavor. Composition: Japanese restaurant menu plating, appetizing, clean plating, square crop. Lighting: soft studio restaurant lighting, realistic food photography. Avoid: text, logo, watermark, hands, menu board, price, labels."
+    "image_status": "generated",
+    "image_prompt": ""
   },
   {
     "id": "avocado-add-on",
@@ -9605,7 +8181,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -9684,7 +8260,7 @@
     "display_name": "Ginger Dressing",
     "aliases": [],
     "tier": [
-      "add_on"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -9762,7 +8338,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -9797,12 +8373,13 @@
       "soy"
     ],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
       "CONDIMENT",
-      "GLUTEN FREE",
-      "VEG"
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -9840,7 +8417,7 @@
     "display_name": "Honey Wasabi",
     "aliases": [],
     "tier": [
-      "add_on"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -9918,7 +8495,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -9996,7 +8573,7 @@
     "display_name": "Ponzu Sauce",
     "aliases": [],
     "tier": [
-      "add_on"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -10072,7 +8649,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -10150,7 +8727,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -10231,7 +8808,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -10313,7 +8890,7 @@
       "Yum Yum"
     ],
     "tier": [
-      "premium"
+      "condiment"
     ],
     "category": "Condiments",
     "subcategory": null,
@@ -10395,7 +8972,7 @@
       "Saba (Mackerel)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10432,9 +9009,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -10480,7 +9059,7 @@
       "Ebi (Shrimp)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10517,9 +9096,11 @@
     "allergens": [
       "shellfish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "GLUTEN FREE"
     ],
     "experience_tags": [
@@ -10566,7 +9147,7 @@
       "Kani (Crab)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10606,7 +9187,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -10651,7 +9232,7 @@
       "Sake (Salmon)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10688,9 +9269,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -10737,7 +9320,7 @@
       "Tai (Tilapia)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10774,9 +9357,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -10821,7 +9406,7 @@
       "Tuna"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10858,9 +9443,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -10905,7 +9492,7 @@
       "Escolar (White Tuna)"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -10942,9 +9529,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -10989,7 +9578,7 @@
       "Smoked Salmon"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -11026,10 +9615,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
-      "RAW",
+      "AYCE",
       "GLUTEN FREE"
     ],
     "experience_tags": [
@@ -11037,7 +9627,7 @@
       "sashimi_option"
     ],
     "spice_level": 0,
-    "is_raw": true,
+    "is_raw": false,
     "beginner_friendly": true,
     "limit_per_person": null,
     "sashimi_surcharge": 1,
@@ -11073,7 +9663,7 @@
       "Hamachi"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -11110,9 +9700,11 @@
     "allergens": [
       "fish"
     ],
-    "dietary_flags": [],
+    "dietary_flags": [
+      "gluten_free"
+    ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW",
       "GLUTEN FREE"
     ],
@@ -11148,257 +9740,6 @@
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Hamachi Sashimi. Must visibly include: yellowtail. Sashimi plating without sushi rice, clean black plate, square crop. Avoid: text, logo, watermark, hands, menu board, price, labels."
   },
   {
-    "id": "tako-octopus-nigiri",
-    "slug": "tako-octopus-nigiri",
-    "name": "Tako (Octopus) Nigiri",
-    "display_name": "Tako Nigiri",
-    "chinese_name": null,
-    "aliases": [
-      "Octopus Nigiri"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Nigiri",
-    "subcategory": null,
-    "item_type": "nigiri",
-    "pieces": null,
-    "image": {
-      "main": "/menu/nigiri/tako-octopus-nigiri.jpg",
-      "gallery": []
-    },
-    "description_short": "Octopus over seasoned sushi rice with a clean flavor and firm, tender chew.",
-    "description_long": "The sushi option from the menu's combined tako sushi or sashimi selection.",
-    "ingredients_known": [
-      "octopus",
-      "sushi rice"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "octopus"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "prepared",
-      "assembled"
-    ],
-    "flavor_profile": [
-      "clean",
-      "savory",
-      "mild"
-    ],
-    "texture": [
-      "firm",
-      "tender"
-    ],
-    "allergens": [
-      "mollusk"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Tako must be massaged or gently simmered to tenderize the meat while maintaining its signature texture.",
-    "chef_note": "Appreciate the distinct, firm texture - a hallmark of traditional Japanese seafood preparation.",
-    "search_keywords": [
-      "tako",
-      "octopus",
-      "nigiri",
-      "sushi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-separation"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Tako (Octopus) Nigiri. Must visibly include: octopus, sushi rice. Clean black plate, square crop. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "surf-clam-nigiri",
-    "slug": "surf-clam-nigiri",
-    "name": "Surf Clam Nigiri",
-    "display_name": "Surf Clam Nigiri",
-    "chinese_name": null,
-    "aliases": [
-      "Clam Nigiri"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Nigiri",
-    "subcategory": null,
-    "item_type": "nigiri",
-    "pieces": null,
-    "image": {
-      "main": "/menu/nigiri/surf-clam-nigiri.jpg",
-      "gallery": []
-    },
-    "description_short": "Surf clam over seasoned sushi rice with a sweet, briny seafood bite.",
-    "description_long": "The sushi option from the menu's combined surf clam sushi or sashimi selection.",
-    "ingredients_known": [
-      "surf clam",
-      "sushi rice"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "surf clam"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "prepared",
-      "assembled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "briny",
-      "fresh"
-    ],
-    "texture": [
-      "firm",
-      "tender"
-    ],
-    "allergens": [
-      "shellfish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "Hokkigai is treasured in sushi for its vibrant coloration and clean, oceanic sweetness.",
-    "chef_note": "A great choice for diners looking to expand their sashimi palate beyond typical fish.",
-    "search_keywords": [
-      "surf clam",
-      "clam",
-      "nigiri",
-      "sushi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-separation"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Surf Clam Nigiri. Must visibly include: surf clam, sushi rice. Clean black plate, square crop. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "amaebi-sweet-shrimp-w-head-nigiri",
-    "slug": "amaebi-sweet-shrimp-w-head-nigiri",
-    "name": "Amaebi (Sweet Shrimp w/ Head) Nigiri",
-    "display_name": "Amaebi Nigiri",
-    "chinese_name": null,
-    "aliases": [
-      "Sweet Shrimp Nigiri"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Nigiri",
-    "subcategory": null,
-    "item_type": "nigiri",
-    "pieces": null,
-    "image": {
-      "main": "/menu/nigiri/amaebi-sweet-shrimp-w-head-nigiri.jpg",
-      "gallery": []
-    },
-    "description_short": "Sweet shrimp with head over seasoned sushi rice; limited to one order.",
-    "description_long": "The sushi option from the menu's limited amaebi sushi or sashimi selection.",
-    "ingredients_known": [
-      "sweet shrimp",
-      "shrimp head",
-      "sushi rice"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "sweet shrimp"
-    ],
-    "vegetables": [],
-    "sauces": [],
-    "cooking_methods": [
-      "assembled"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "clean",
-      "fresh"
-    ],
-    "texture": [
-      "soft",
-      "tender"
-    ],
-    "allergens": [
-      "shellfish"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME",
-      "RAW",
-      "GLUTEN FREE",
-      "LIMIT ONE"
-    ],
-    "experience_tags": [
-      "premium_pick",
-      "light_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": true,
-    "beginner_friendly": false,
-    "limit_per_person": 1,
-    "sashimi_surcharge": null,
-    "cultural_note": "Serving the fried head alongside the raw tail is a revered tradition that ensures no part of this delicacy goes to waste.",
-    "chef_note": "Eat the tail raw for sweetness, and enjoy the fried head for its intense, savory crunch.",
-    "search_keywords": [
-      "amaebi",
-      "sweet shrimp",
-      "shrimp head",
-      "nigiri",
-      "sushi"
-    ],
-    "data_quality": {
-      "confidence": "high",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "nigiri-sashimi-separation"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Amaebi Nigiri. Must visibly include: sweet shrimp with head, sushi rice. Clean black plate, square crop. Avoid: text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
     "id": "avocado-sashimi",
     "slug": "avocado-sashimi",
     "name": "Avocado Sashimi",
@@ -11408,7 +9749,7 @@
       "Avocado"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Sashimi",
     "subcategory": null,
@@ -11444,11 +9785,13 @@
     ],
     "allergens": [],
     "dietary_flags": [
-      "vegetarian"
+      "vegetarian",
+      "gluten_free"
     ],
     "menu_labels": [
-      "PREMIUM",
-      "VEG"
+      "AYCE",
+      "VEG",
+      "GLUTEN FREE"
     ],
     "experience_tags": [
       "light_dish",
@@ -11486,7 +9829,7 @@
     "chinese_name": null,
     "aliases": [],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Special Rolls",
     "subcategory": null,
@@ -11496,8 +9839,8 @@
       "main": "/menu/special-rolls/sapporo-roll.jpg",
       "gallery": []
     },
-    "description_short": "Crab salad and avocado roll topped with salmon and tuna.",
-    "description_long": "Crab salad and avocado roll topped with salmon and tuna.",
+    "description_short": "Salmon, tuna, and avocado.",
+    "description_long": "Fresh salmon, clean-tasting tuna, and creamy avocado rolled together for a classic fish-forward bite.",
     "ingredients_known": [
       "salmon",
       "tuna",
@@ -11509,9 +9852,7 @@
     "ingredients_inferred": [],
     "proteins": [
       "salmon",
-      "tuna",
-      "crab salad",
-      "crab stick"
+      "tuna"
     ],
     "vegetables": [
       "avocado"
@@ -11536,7 +9877,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "RAW"
     ],
     "experience_tags": [],
@@ -11573,7 +9914,7 @@
       "Hibachi Teriyaki Chicken"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Teriyaki",
     "subcategory": null,
@@ -11628,7 +9969,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -11669,7 +10010,7 @@
       "Hibachi Teriyaki Shrimp"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Teriyaki",
     "subcategory": null,
@@ -11725,7 +10066,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -11766,7 +10107,7 @@
       "Hibachi Teriyaki Steak"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Teriyaki",
     "subcategory": null,
@@ -11821,7 +10162,7 @@
     ],
     "dietary_flags": [],
     "menu_labels": [
-      "PREMIUM"
+      "AYCE"
     ],
     "experience_tags": [
       "beginner_friendly",
@@ -11862,7 +10203,7 @@
       "Hibachi Teriyaki Vegetable"
     ],
     "tier": [
-      "premium"
+      "ayce"
     ],
     "category": "Teriyaki",
     "subcategory": null,
@@ -11916,7 +10257,7 @@
       "vegetarian"
     ],
     "menu_labels": [
-      "PREMIUM",
+      "AYCE",
       "VEG"
     ],
     "experience_tags": [
@@ -11946,200 +10287,5 @@
     },
     "image_status": "generated_openai",
     "image_prompt": "Photorealistic Japanese restaurant menu photo of Teriyaki Vegetable. Must visibly include: mixed vegetables, zucchini, onion, broccoli, carrot, glossy teriyaki sauce, sesame seeds. Generous teriyaki entreeeee portion on a dark plate, square crop. Avoid text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "teriyaki-filet-mignon",
-    "slug": "teriyaki-filet-mignon",
-    "name": "Teriyaki Filet Mignon",
-    "display_name": "Teriyaki Filet Mignon",
-    "chinese_name": null,
-    "aliases": [
-      "Hibachi/Teriyaki Filet Mignon",
-      "Hibachi Teriyaki Filet Mignon"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Teriyaki",
-    "subcategory": null,
-    "item_type": "teriyaki",
-    "pieces": null,
-    "image": {
-      "main": "/menu/teriyaki/teriyaki-filet-mignon.jpg",
-      "gallery": []
-    },
-    "description_short": "Filet Mignon glazed with teriyaki sauce and served with zucchini, onion, broccoli, carrot, and sesame.",
-    "description_long": "Grilled to perfection with our signature sauce, served with broccoli, carrot, zucchini and onion, and a choice of white rice or fried rice",
-    "ingredients_known": [
-      "filet mignon",
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot",
-      "teriyaki sauce",
-      "sesame seeds"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "filet mignon"
-    ],
-    "vegetables": [
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot"
-    ],
-    "sauces": [
-      "teriyaki sauce"
-    ],
-    "cooking_methods": [
-      "grilled",
-      "stir_fried"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "savory",
-      "umami"
-    ],
-    "texture": [
-      "tender",
-      "glazed",
-      "crisp"
-    ],
-    "allergens": [
-      "soy",
-      "wheat",
-      "sesame"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "beginner_friendly",
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": 1,
-    "sashimi_surcharge": null,
-    "cultural_note": "The term \"teriyaki\" refers to a cooking method (yaki) involving a glaze of soy sauce, mirin, and sugar that gives a shine (teri).",
-    "chef_note": "A highly satisfying entree. Pairs perfectly with hibachi vegetables or fried rice.",
-    "search_keywords": [
-      "teriyaki filet mignon",
-      "teriyaki",
-      "filet mignon"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "hibachi-teriyaki-split"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Teriyaki Filet Mignon. Must visibly include: filet mignon, zucchini, onion, broccoli, carrot, glossy teriyaki sauce, sesame seeds. Generous teriyaki entreeeee portion on a dark plate, square crop. Avoid text, logo, watermark, hands, menu board, price, labels."
-  },
-  {
-    "id": "teriyaki-scallop",
-    "slug": "teriyaki-scallop",
-    "name": "Teriyaki Scallop",
-    "display_name": "Teriyaki Scallop",
-    "chinese_name": null,
-    "aliases": [
-      "Hibachi/Teriyaki Scallop",
-      "Hibachi Teriyaki Scallop"
-    ],
-    "tier": [
-      "supreme"
-    ],
-    "category": "Teriyaki",
-    "subcategory": null,
-    "item_type": "teriyaki",
-    "pieces": null,
-    "image": {
-      "main": "/menu/teriyaki/teriyaki-scallop.jpg",
-      "gallery": []
-    },
-    "description_short": "Scallop glazed with teriyaki sauce and served with zucchini, onion, broccoli, carrot, and sesame.",
-    "description_long": "Grilled to perfection with our signature sauce, served with broccoli, carrot, zucchini and onion, and a choice of white rice or fried rice",
-    "ingredients_known": [
-      "scallop",
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot",
-      "teriyaki sauce",
-      "sesame seeds"
-    ],
-    "ingredients_inferred": [],
-    "proteins": [
-      "scallop"
-    ],
-    "vegetables": [
-      "zucchini",
-      "onion",
-      "broccoli",
-      "carrot"
-    ],
-    "sauces": [
-      "teriyaki sauce"
-    ],
-    "cooking_methods": [
-      "grilled",
-      "stir_fried"
-    ],
-    "flavor_profile": [
-      "sweet",
-      "savory",
-      "umami"
-    ],
-    "texture": [
-      "tender",
-      "glazed",
-      "crisp"
-    ],
-    "allergens": [
-      "shellfish",
-      "soy",
-      "wheat",
-      "sesame"
-    ],
-    "dietary_flags": [],
-    "menu_labels": [
-      "SUPREME"
-    ],
-    "experience_tags": [
-      "beginner_friendly",
-      "premium_pick",
-      "rich_dish"
-    ],
-    "spice_level": 0,
-    "is_raw": false,
-    "beginner_friendly": true,
-    "limit_per_person": null,
-    "sashimi_surcharge": null,
-    "cultural_note": "High-heat grilling (teppanyaki style) allows delicate seafood like scallops to cook rapidly without becoming rubbery.",
-    "chef_note": "These cook quickly; savor the tender interior layered beneath the dark, savory glaze.",
-    "search_keywords": [
-      "teriyaki scallop",
-      "teriyaki",
-      "scallop"
-    ],
-    "data_quality": {
-      "confidence": "owner-confirmed",
-      "needs_review": false,
-      "review_notes": [],
-      "sources": [
-        "raw_menu.js"
-      ],
-      "last_refined_section": "hibachi-teriyaki-split"
-    },
-    "image_status": "generated_openai",
-    "image_prompt": "Photorealistic Japanese restaurant menu photo of Teriyaki Scallop. Must visibly include: scallop, zucchini, onion, broccoli, carrot, glossy teriyaki sauce, sesame seeds. Generous teriyaki entreeeee portion on a dark plate, square crop. Avoid text, logo, watermark, hands, menu board, price, labels."
   }
 ]

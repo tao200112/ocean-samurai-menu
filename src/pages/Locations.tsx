@@ -186,7 +186,7 @@ export default function LocationsPage() {
             </p>
           </div>
           <img
-            src="/home/location-order-table.png"
+            src="/home/location-order-table.webp"
             alt="Ocean Samurai sushi and hibachi table setting for online ordering"
             className="h-72 w-full rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/15 ring-1 ring-white/80 lg:h-96"
           />
