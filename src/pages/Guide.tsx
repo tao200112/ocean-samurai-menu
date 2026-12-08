@@ -133,7 +133,7 @@ export default function GuidePage() {
   useScrollReveal();
 
   return (
-    <div className="relative overflow-hidden bg-[#eaf8fb] text-ocean-950">
+    <div className="relative isolate overflow-x-clip bg-[#eaf8fb] text-ocean-950">
       {/* Hero + Lunch & Dinner Pricing Cards */}
       <section className="relative px-5 pb-16 pt-10 sm:px-8 lg:pt-14">
         <div className="wave-field opacity-65" />

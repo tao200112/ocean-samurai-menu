@@ -25,7 +25,7 @@ export default function HiringPage() {
   useScrollReveal();
 
   return (
-    <div className="relative overflow-hidden bg-[#eaf8fb] px-5 py-10 sm:px-8 lg:py-14">
+    <div className="relative isolate overflow-x-clip bg-[#eaf8fb] px-5 py-10 sm:px-8 lg:py-14">
       <div className="wave-field opacity-60" />
       <div className="relative mx-auto max-w-7xl">
         <section className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
@@ -34,32 +34,32 @@ export default function HiringPage() {
               <Sparkles className="h-4 w-4 text-cyan-700" />
               Join Ocean Samurai
             </div>
-            <h1 className="mt-6 max-w-3xl font-serif text-5xl font-black leading-[0.95] tracking-[-0.045em] text-ocean-950 sm:text-7xl">
+            <h1 className="mt-6 max-w-3xl font-serif text-5xl font-black leading-[0.98] tracking-[-0.04em] text-ocean-950 sm:text-7xl">
               Bring good energy to the table.
             </h1>
             <p className="mt-6 max-w-2xl text-lg font-semibold leading-relaxed text-ocean-800">
               Ocean Samurai is hiring dependable team members for a fast-paced Japanese hibachi and sushi restaurant environment.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button size="lg" className="gap-2 rounded-full bg-ocean-900 px-8 text-white hover:bg-ocean-800" asChild>
+              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-ocean-900 px-8 text-white hover:bg-ocean-800" asChild>
                 <a href={HIRING_FORM_URL} target="_blank" rel="noopener noreferrer">
                   Apply Now
                   <ArrowRight className="h-5 w-5" />
                 </a>
               </Button>
-              <Button size="lg" variant="outline" className="rounded-full border-ocean-700/20 bg-white/80 px-8 text-ocean-900 hover:bg-white" asChild>
+              <Button size="lg" variant="outline" className="whitespace-nowrap rounded-full border-ocean-700/20 bg-white/80 px-8 text-ocean-900 hover:bg-white" asChild>
                 <Link to="/locations">View Locations</Link>
               </Button>
             </div>
           </div>
 
-          <div className="rv d1 relative">
+          <div className="rv d1 relative isolate">
             <img
               src="/home/hiring-team-table.webp"
               alt="Ocean Samurai dining table and restaurant service setting"
-              className="h-80 w-full rounded-[2.5rem] object-cover shadow-2xl shadow-ocean-900/18 ring-1 ring-white/80 lg:h-[520px]"
+              className="relative z-0 h-80 w-full rounded-[2.5rem] object-cover shadow-2xl shadow-ocean-900/18 ring-1 ring-white/80 lg:h-[520px]"
             />
-            <div className="relative mx-3 -mt-12 rounded-[2rem] bg-white/92 p-5 shadow-xl shadow-ocean-900/12 backdrop-blur sm:absolute sm:bottom-5 sm:left-5 sm:right-5 sm:mx-0 sm:mt-0">
+            <div className="relative z-10 mx-3 -mt-12 rounded-[2rem] bg-white/94 p-5 shadow-xl shadow-ocean-900/12 backdrop-blur sm:absolute sm:bottom-5 sm:left-5 sm:right-5 sm:mx-0 sm:mt-0">
               <div className="flex items-center gap-3">
                 <Users className="h-7 w-7 text-cyan-700" />
                 <div>

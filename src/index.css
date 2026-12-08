@@ -66,168 +66,174 @@ body,
   overflow-x: clip;
 }
 
-.ocean-hero {
-  background:
-    radial-gradient(circle at 14% 20%, rgba(255, 255, 255, 0.95), transparent 28%),
-    radial-gradient(circle at 82% 18%, rgba(24, 167, 201, 0.28), transparent 32%),
-    linear-gradient(135deg, #f7fdff 0%, #d8f4fa 48%, #a6e3f0 100%);
-}
+/* Custom component classes inside @layer components so Tailwind utilities (e.g. lg:sticky, z-10) always win */
+@layer components {
+  .ocean-hero {
+    background:
+      radial-gradient(circle at 14% 20%, rgba(255, 255, 255, 0.95), transparent 28%),
+      radial-gradient(circle at 82% 18%, rgba(24, 167, 201, 0.28), transparent 32%),
+      linear-gradient(135deg, #f7fdff 0%, #d8f4fa 48%, #a6e3f0 100%);
+  }
 
-.wave-field {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 20% 80%, rgba(255, 255, 255, 0.65), transparent 28%),
-    repeating-radial-gradient(ellipse at 85% 12%, rgba(7, 83, 109, 0.15) 0 2px, transparent 2px 18px);
-  mask-image: linear-gradient(120deg, transparent 0%, black 18%, black 82%, transparent 100%);
-  animation: ocean-drift 18s ease-in-out infinite alternate;
-}
+  .wave-field {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(255, 255, 255, 0.65), transparent 28%),
+      repeating-radial-gradient(ellipse at 85% 12%, rgba(7, 83, 109, 0.15) 0 2px, transparent 2px 18px);
+    mask-image: linear-gradient(120deg, transparent 0%, black 18%, black 82%, transparent 100%);
+    animation: ocean-drift 18s ease-in-out infinite alternate;
+  }
 
-.hero-food-float {
-  animation: hero-float 7s ease-in-out infinite;
-}
+  .hero-food-float {
+    animation: hero-float 7s ease-in-out infinite;
+  }
 
-.menu-tide-card {
-  position: relative;
-  min-height: 19rem;
-  overflow: hidden;
-  border-radius: 2rem;
-  background: #07384e;
-  box-shadow: 0 20px 52px rgba(5, 35, 51, 0.15);
-  transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 240ms ease;
-}
+  .menu-tide-card {
+    position: relative;
+    isolation: isolate;
+    min-height: 19rem;
+    overflow: hidden;
+    border-radius: 2rem;
+    background: #07384e;
+    box-shadow: 0 20px 52px rgba(5, 35, 51, 0.15);
+    transition: transform 240ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 240ms ease;
+  }
 
-.menu-tide-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 28px 64px rgba(5, 35, 51, 0.24);
-}
+  .menu-tide-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 64px rgba(5, 35, 51, 0.24);
+  }
 
-/* Subtle Pointer-Tracked Ocean Cyan Spotlight */
-.spotlight-card {
-  position: relative;
-  overflow: hidden;
-}
+  /* Subtle Pointer-Tracked Ocean Cyan Spotlight */
+  .spotlight-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
 
-.spotlight-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(24, 167, 201, 0.12),
-    transparent 65%
-  );
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.35s ease;
-  z-index: 1;
-}
+  .spotlight-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      420px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(24, 167, 201, 0.12),
+      transparent 65%
+    );
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+    z-index: 1;
+  }
 
-.spotlight-card:hover::after {
-  opacity: 1;
-}
+  .spotlight-card:hover::after {
+    opacity: 1;
+  }
 
-.spotlight-card > * {
-  position: relative;
-  z-index: 2;
-}
+  .spotlight-card > * {
+    position: relative;
+    z-index: 2;
+  }
 
-/* Subtle Sheen Sweep on Primary CTA Buttons */
-.btn-ocean-sheen {
-  position: relative;
-  overflow: hidden;
-}
+  /* Subtle Sheen Sweep on Primary CTA Buttons */
+  .btn-ocean-sheen {
+    position: relative;
+    overflow: hidden;
+  }
 
-.btn-ocean-sheen::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -130%;
-  width: 60%;
-  height: 100%;
-  background: linear-gradient(
-    115deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.24) 50%,
-    transparent 100%
-  );
-  transition: left 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-  pointer-events: none;
-}
+  .btn-ocean-sheen::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -130%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.24) 50%,
+      transparent 100%
+    );
+    transition: left 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+    pointer-events: none;
+  }
 
-.btn-ocean-sheen:hover::after {
-  left: 140%;
-}
+  .btn-ocean-sheen:hover::after {
+    left: 140%;
+  }
 
-/* Dotted Pricing Leader */
-.dotted-leader {
-  flex: 1 1 auto;
-  height: 1px;
-  margin: 0 0.7rem;
-  border-bottom: 1.5px dotted rgba(7, 56, 78, 0.22);
-  transform: translateY(-4px);
-}
+  /* Dotted Pricing Leader */
+  .dotted-leader {
+    flex: 1 1 auto;
+    height: 1px;
+    margin: 0 0.7rem;
+    border-bottom: 1.5px dotted rgba(7, 56, 78, 0.22);
+    transform: translateY(-4px);
+  }
 
-.dotted-leader-dark {
-  flex: 1 1 auto;
-  height: 1px;
-  margin: 0 0.7rem;
-  border-bottom: 1.5px dotted rgba(216, 244, 250, 0.3);
-  transform: translateY(-4px);
-}
+  .dotted-leader-dark {
+    flex: 1 1 auto;
+    height: 1px;
+    margin: 0 0.7rem;
+    border-bottom: 1.5px dotted rgba(216, 244, 250, 0.3);
+    transform: translateY(-4px);
+  }
 
-/* Mosaic Gallery Hover Tile */
-.mosaic-tile {
-  position: relative;
-  overflow: hidden;
-  border-radius: 1.5rem;
-  background: #07384e;
-  box-shadow: 0 18px 42px rgba(5, 35, 51, 0.14);
-}
+  /* Mosaic Gallery Hover Tile */
+  .mosaic-tile {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    background: #07384e;
+    box-shadow: 0 18px 42px rgba(5, 35, 51, 0.14);
+  }
 
-.mosaic-tile img {
-  transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
+  .mosaic-tile img {
+    transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
 
-.mosaic-tile:hover img {
-  transform: scale(1.06);
-}
+  .mosaic-tile:hover img {
+    transform: scale(1.06);
+  }
 
-/* Scroll Reveal Animations */
-.rv {
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity 0.75s cubic-bezier(0.2, 0.7, 0.2, 1),
-    transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
+  /* Scroll Reveal Animations */
+  .rv {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.75s cubic-bezier(0.2, 0.7, 0.2, 1),
+      transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
 
-.rv.in {
-  opacity: 1;
-  transform: none;
-}
+  .rv.in {
+    opacity: 1;
+    transform: none;
+  }
 
-.rv.d1 {
-  transition-delay: 0.1s;
-}
+  .rv.d1 {
+    transition-delay: 0.1s;
+  }
 
-.rv.d2 {
-  transition-delay: 0.2s;
-}
+  .rv.d2 {
+    transition-delay: 0.2s;
+  }
 
-.rv.d3 {
-  transition-delay: 0.3s;
-}
+  .rv.d3 {
+    transition-delay: 0.3s;
+  }
 
-/* Ocean Rail Conveyor */
-.sushi-rail-track {
-  animation: sushi-rail 38s linear infinite;
-}
+  /* Ocean Rail Conveyor */
+  .sushi-rail-track {
+    animation: sushi-rail 38s linear infinite;
+  }
 
-.sushi-rail:hover .sushi-rail-track {
-  animation-play-state: paused;
+  .sushi-rail:hover .sushi-rail-track {
+    animation-play-state: paused;
+  }
 }
 
 @keyframes ocean-drift {

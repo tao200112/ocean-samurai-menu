@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import {
+  ArrowLeft,
   ArrowRight,
   Check,
   Clock,
@@ -127,16 +128,25 @@ export default function ExpressPage() {
   return (
     <div className="bg-[#eaf8fb] text-ocean-950">
       {/* 1. EXPRESS HERO */}
-      <section className="ocean-hero relative isolate overflow-hidden px-5 py-12 sm:px-8 lg:py-18">
+      <section className="ocean-hero relative isolate overflow-x-clip px-5 py-12 sm:px-8 lg:py-18">
         <div className="wave-field opacity-70" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.02fr_0.98fr]">
           <div className="rv">
-            <span className="inline-flex items-center gap-2 rounded-full bg-coral px-4 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-lg shadow-coral/25">
-              <Sparkles className="h-3.5 w-3.5" />
-              New Concept &middot; Greensboro, NC
-            </span>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <Link
+                to="/"
+                className="inline-flex items-center gap-1.5 rounded-full border border-ocean-900/12 bg-white/85 px-3.5 py-1.5 text-xs font-black text-ocean-800 transition hover:bg-white"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Switch Location
+              </Link>
+              <span className="inline-flex items-center gap-2 rounded-full bg-coral px-4 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-lg shadow-coral/25">
+                <Sparkles className="h-3.5 w-3.5" />
+                New Concept &middot; Greensboro, NC
+              </span>
+            </div>
 
-            <h1 className="mt-5 font-serif text-5xl font-black leading-[0.94] tracking-[-0.04em] text-ocean-950 sm:text-6xl lg:text-7xl">
+            <h1 className="mt-5 font-serif text-5xl font-black leading-[0.98] tracking-[-0.035em] text-ocean-950 sm:text-6xl lg:text-7xl">
               Ocean Samurai <span className="text-ocean-600">Express</span>
             </h1>
             <p className="mt-3 text-xs font-black uppercase tracking-[0.24em] text-cyan-700">
@@ -153,7 +163,7 @@ export default function ExpressPage() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button size="lg" className="gap-2 rounded-full bg-ocean-900 px-8 text-white hover:bg-ocean-800" asChild>
+              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-ocean-900 px-8 text-white hover:bg-ocean-800" asChild>
                 <a href="#bowl-builder">
                   Build Your Bowl
                   <ArrowRight className="h-4 w-4" />
@@ -162,7 +172,7 @@ export default function ExpressPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="gap-2 rounded-full border-ocean-700/20 bg-white/80 px-8 text-ocean-900 hover:bg-white"
+                className="gap-2 whitespace-nowrap rounded-full border-ocean-700/20 bg-white/80 px-8 text-ocean-900 hover:bg-white"
                 asChild
               >
                 <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
@@ -191,16 +201,16 @@ export default function ExpressPage() {
             </div>
           </div>
 
-          <div className="rv d1 relative mx-auto w-full max-w-[540px] pb-16 sm:pb-24">
+          <div className="rv d1 relative isolate mx-auto w-full max-w-[540px] pb-16 sm:pb-24">
             <img
               src="/home/express-sushi-tacos.webp"
               alt="Ocean Samurai Express Signature Crispy Nori Sushi Tacos"
-              className="w-[86%] rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/20 ring-1 ring-white/80"
+              className="relative z-0 w-[86%] rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/20 ring-1 ring-white/80"
             />
             <img
               src="/home/express-aburi-nigiri.webp"
               alt="Flame-Seared Aburi Nigiri at Ocean Samurai Express Greensboro"
-              className="absolute bottom-0 right-0 w-[56%] rounded-[1.75rem] border-[6px] border-[#dff5fa] object-cover shadow-2xl shadow-ocean-900/25"
+              className="absolute bottom-0 right-0 z-10 w-[56%] rounded-[1.75rem] border-[6px] border-[#dff5fa] object-cover shadow-2xl shadow-ocean-900/25"
             />
           </div>
         </div>

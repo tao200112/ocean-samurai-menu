@@ -1,6 +1,5 @@
 import { Link, NavLink, useLocation } from "react-router-dom";
 import {
-  Home,
   BookOpen,
   MapPin,
   ShoppingBag,
@@ -9,25 +8,26 @@ import {
   Facebook,
   UtensilsCrossed,
   Sparkles,
+  Store,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SOCIAL_LINKS } from "@/lib/siteLinks";
 import { OrderLocationMenu } from "@/components/OrderLocationMenu";
-import { EXPRESS_LOCATION } from "@/lib/expressMenu";
+import { STORES } from "@/lib/stores";
 
 const NAV_LINKS = [
-  { to: "/", label: "Home" },
+  { to: "/", label: "Locations", end: true },
+  { to: "/christiansburg", label: "Christiansburg" },
+  { to: "/blacksburg", label: "Blacksburg" },
+  { to: "/express", label: "Greensboro", badge: "New" },
   { to: "/menu", label: "Menu" },
-  { to: "/guide", label: "AYCE" },
-  { to: "/express", label: "Express", badge: "New" },
-  { to: "/locations", label: "Locations" },
   { to: "/hiring", label: "Hiring" },
 ] as const;
 
 export function TopNav() {
   return (
-    <header className="sticky top-0 z-50 border-b border-ocean-900/10 bg-white/90 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+    <header className="sticky top-0 z-50 h-[68px] border-b border-ocean-900/10 bg-white/92 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
+      <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link to="/" className="group flex min-w-0 items-center gap-3 focus-visible:outline-none">
           <img
             src="/logo.png"
@@ -44,17 +44,17 @@ export function TopNav() {
           </div>
         </Link>
 
-        {/* Desktop Navigation Bar (top) */}
+        {/* Desktop Navigation Bar (top) — Direct Separate Store Tabs */}
         <div className="hidden items-center gap-2 md:flex">
-          <nav aria-label="Main navigation" className="flex items-center gap-1">
+          <nav aria-label="Main navigation" className="flex items-center gap-0.5 lg:gap-1">
             {NAV_LINKS.map((link) => (
               <NavLink
                 key={link.to}
                 to={link.to}
-                end={link.to === "/"}
+                end={"end" in link ? link.end : false}
                 className={({ isActive }) =>
                   cn(
-                    "inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-bold transition-colors",
+                    "inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 text-xs font-bold transition-colors lg:px-3.5 lg:text-sm",
                     isActive
                       ? "bg-ocean-100 text-ocean-950"
                       : "text-ocean-800 hover:bg-ocean-50 hover:text-ocean-950"
@@ -81,12 +81,12 @@ export function BottomNav() {
   const location = useLocation();
 
   const navItems = [
-    { name: "Home", path: "/", icon: Home },
+    { name: "Stores", path: "/", icon: Store },
     { name: "Menu", path: "/menu", icon: BookOpen },
     { name: "Order", path: "order", icon: ShoppingBag },
     { name: "Express", path: "/express", icon: Sparkles },
     { name: "AYCE", path: "/guide", icon: UtensilsCrossed },
-    { name: "Locations", path: "/locations", icon: MapPin },
+    { name: "Map", path: "/locations", icon: MapPin },
   ];
 
   return (
@@ -134,7 +134,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-ocean-900/10 bg-ocean-950 px-6 pb-28 pt-12 text-white md:pb-12">
       <div className="mx-auto max-w-7xl">
-        <div className="grid gap-8 lg:grid-cols-[1.1fr_1.15fr_1fr]">
+        <div className="grid gap-8 lg:grid-cols-[1.05fr_1.2fr_1fr]">
           <div>
             <Link to="/" className="inline-flex items-center gap-3">
               <img src="/logo.png" alt="Ocean Samurai Logo" className="h-10 w-10 rounded-full object-contain" />
@@ -146,29 +146,38 @@ export function SiteFooter() {
               </div>
             </Link>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-cyan-50/75">
-              <Link to="/menu" className="transition hover:text-white">Menu</Link>
-              <Link to="/guide" className="transition hover:text-white">AYCE Guide</Link>
+              <Link to="/" className="transition hover:text-white">All 3 Stores</Link>
+              <Link to="/christiansburg" className="transition hover:text-white">Christiansburg</Link>
+              <Link to="/blacksburg" className="transition hover:text-white">Blacksburg</Link>
               <Link to="/express" className="text-cyan-200 transition hover:text-white">Greensboro Express</Link>
-              <Link to="/locations" className="transition hover:text-white">Locations</Link>
+              <Link to="/guide" className="transition hover:text-white">AYCE Guide</Link>
               <Link to="/hiring" className="transition hover:text-white">Hiring</Link>
             </div>
           </div>
 
           <div className="space-y-3 text-sm">
-            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-200">Locations</p>
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-200">Our 3 Locations</p>
             <div>
-              <p className="font-bold text-white">Christiansburg, VA · AYCE &amp; À La Carte</p>
-              <p className="text-xs text-cyan-50/70">1635 N Franklin St, Christiansburg, VA 24073 · (540) 757-0888</p>
+              <Link to="/christiansburg" className="font-bold text-white hover:text-cyan-200">
+                Christiansburg, VA · AYCE &amp; À La Carte
+              </Link>
+              <p className="text-xs text-cyan-50/70">
+                {STORES.christiansburg.address} · {STORES.christiansburg.phone}
+              </p>
             </div>
             <div>
-              <p className="font-bold text-white">Blacksburg, VA · À La Carte</p>
-              <p className="text-xs text-cyan-50/70">1560 S Main St #116, Blacksburg, VA 24060 · (540) 951-0068</p>
+              <Link to="/blacksburg" className="font-bold text-white hover:text-cyan-200">
+                Blacksburg, VA · À La Carte &amp; Pickup
+              </Link>
+              <p className="text-xs text-cyan-50/70">
+                {STORES.blacksburg.address} · {STORES.blacksburg.phone}
+              </p>
             </div>
             <div>
               <Link to="/express" className="font-bold text-cyan-200 hover:underline">
                 Greensboro, NC · Ocean Samurai Express (New)
               </Link>
-              <p className="text-xs text-cyan-50/70">{EXPRESS_LOCATION.address}</p>
+              <p className="text-xs text-cyan-50/70">{STORES.greensboro.address}</p>
             </div>
           </div>
 

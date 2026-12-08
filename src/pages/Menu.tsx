@@ -1,5 +1,5 @@
-import { useState, useMemo, useEffect } from "react";
-import { ArrowRight, Info, Search, SlidersHorizontal, X } from "lucide-react";
+import { useState, useMemo, useEffect, useRef } from "react";
+import { ArrowRight, ChevronLeft, ChevronRight, Info, Search, SlidersHorizontal, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
@@ -22,6 +22,7 @@ const FILTERS = [
 
 export default function MenuPage() {
   const [searchParams, setSearchParams] = useSearchParams();
+  const activeStore = searchParams.get("store") === "blacksburg" ? "blacksburg" : "christiansburg";
   const [searchQuery, setSearchQuery] = useState(searchParams.get("q") || "");
   const initialCategory = searchParams.get("category") || "All";
   const [activeCategory, setActiveCategory] = useState(
@@ -31,6 +32,14 @@ export default function MenuPage() {
     .split(",")
     .filter((filter) => FILTERS.some((item) => item.key === filter));
   const [activeFilters, setActiveFilters] = useState<string[]>(initialFilters);
+  const tabScrollRef = useRef<HTMLDivElement>(null);
+
+  const scrollTabs = (direction: "left" | "right") => {
+    tabScrollRef.current?.scrollBy({
+      left: direction === "right" ? 280 : -280,
+      behavior: "smooth",
+    });
+  };
 
   useEffect(() => {
     const paramCat = searchParams.get("category") || "All";
@@ -41,6 +50,7 @@ export default function MenuPage() {
 
   useEffect(() => {
     const nextParams = new URLSearchParams();
+    if (searchParams.get("store")) nextParams.set("store", searchParams.get("store")!);
     if (activeCategory !== "All") nextParams.set("category", activeCategory);
     if (searchQuery.trim()) nextParams.set("q", searchQuery.trim());
     if (activeFilters.length > 0) nextParams.set("filters", activeFilters.join(","));
@@ -110,23 +120,36 @@ export default function MenuPage() {
   };
 
   const getItemBadge = (item: MenuItem) => {
-    if (item.sashimi_surcharge) return "+$1 / 2 pcs";
-    if (item.tier?.includes("add_on")) return "+$1 / roll";
+    if (item.sashimi_surcharge) return activeStore === "blacksburg" ? "Sashimi" : "+$1 / 2 pcs";
+    if (item.tier?.includes("add_on")) return activeStore === "blacksburg" ? "Add-on" : "+$1 / roll";
     if (item.tier?.includes("condiment")) return "Condiment";
-    return "AYCE";
+    return activeStore === "blacksburg" ? "À La Carte" : "AYCE";
   };
 
   return (
     <div className="flex h-full min-w-0 flex-col overflow-x-clip bg-[#f6fcfd] text-ocean-950">
-      {/* Compact Lunch & Dinner AYCE Context Strip */}
+      {/* Store-Aware Context Strip */}
       <div className="border-b border-ocean-900/10 bg-ocean-950 px-4 py-3 text-white sm:px-6">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
-          <p className="font-semibold text-cyan-50/90">
-            <strong className="font-black text-white">Lunch AYCE:</strong> {LUNCH_AYCE.adultPrice} (Mon–Fri 11AM–3PM)
-            <span className="mx-2 text-cyan-200/60">|</span>
-            <strong className="font-black text-white">Dinner AYCE:</strong> {DINNER_AYCE.adultPrice} (Nights &amp; Weekends)
-          </p>
+          {activeStore === "blacksburg" ? (
+            <p className="font-semibold text-cyan-50/90">
+              <strong className="font-black text-white">Blacksburg Menu:</strong> À La Carte Dine-In &amp; Pickup (1560 S Main St #116 · AYCE temporarily unavailable)
+            </p>
+          ) : (
+            <p className="font-semibold text-cyan-50/90">
+              <strong className="font-black text-white">Christiansburg AYCE:</strong> Lunch {LUNCH_AYCE.adultPrice} (Mon–Fri 11AM–3PM)
+              <span className="mx-2 text-cyan-200/60">|</span>
+              Dinner {DINNER_AYCE.adultPrice} (Nights &amp; Weekends)
+            </p>
+          )}
           <div className="flex flex-wrap items-center gap-4">
+            <Link
+              to={activeStore === "blacksburg" ? "/blacksburg" : "/christiansburg"}
+              className="inline-flex items-center gap-1 font-black text-cyan-200 transition hover:text-white"
+            >
+              {activeStore === "blacksburg" ? "Blacksburg Store" : "Christiansburg Store"}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
             <Link
               to="/express"
               className="inline-flex items-center gap-1 font-black text-coral transition hover:text-white"
@@ -134,21 +157,35 @@ export default function MenuPage() {
               Greensboro Express Menu
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
-            <Link
-              to="/guide"
-              className="inline-flex items-center gap-1 font-black text-cyan-200 transition hover:text-white"
-            >
-              AYCE Rules
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
+            {activeStore !== "blacksburg" && (
+              <Link
+                to="/guide"
+                className="inline-flex items-center gap-1 font-black text-cyan-200 transition hover:text-white"
+              >
+                AYCE Rules
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            )}
           </div>
         </div>
       </div>
 
-      {/* Sticky Category Tabs */}
-      <div className="sticky top-[65px] z-30 border-b border-ocean-900/10 bg-white/95 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
-        <div className="relative mx-auto max-w-7xl">
-          <div className="flex overflow-x-auto px-4 pt-2 pr-12 scrollbar-hide sm:px-6 sm:pr-14">
+      {/* Sticky Category Tabs — Flush Below 68px TopNav */}
+      <div className="sticky top-[68px] z-30 border-b border-ocean-900/10 bg-white/95 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
+        <div className="relative mx-auto flex max-w-7xl items-center">
+          <button
+            type="button"
+            aria-label="Scroll categories left"
+            onClick={() => scrollTabs("left")}
+            className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full text-ocean-700 transition hover:bg-ocean-50 hover:text-ocean-950 sm:ml-2 sm:flex"
+          >
+            <ChevronLeft className="h-4 w-4" />
+          </button>
+
+          <div
+            ref={tabScrollRef}
+            className="flex flex-1 overflow-x-auto px-4 pt-2 scrollbar-hide sm:px-2"
+          >
             <div className="flex gap-5">
               {CATEGORIES.map((cat) => (
                 <button
@@ -175,7 +212,15 @@ export default function MenuPage() {
               ))}
             </div>
           </div>
-          <div className="pointer-events-none absolute inset-y-0 right-0 w-12 bg-gradient-to-l from-white to-transparent" />
+
+          <button
+            type="button"
+            aria-label="Scroll categories right"
+            onClick={() => scrollTabs("right")}
+            className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full text-ocean-700 transition hover:bg-ocean-50 hover:text-ocean-950 sm:mr-2 sm:flex"
+          >
+            <ChevronRight className="h-4 w-4" />
+          </button>
         </div>
       </div>
 

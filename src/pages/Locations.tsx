@@ -163,12 +163,18 @@ const LocationCard: React.FC<{ loc: Location }> = ({ loc }) => {
       {/* Actions */}
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
         <Button asChild className="w-full gap-2 rounded-full bg-ocean-900 text-white hover:bg-ocean-800 sm:col-span-3">
+          <Link to={`/${loc.id}`}>
+            Enter {loc.shortName}
+            <ArrowRight className="h-4 w-4" />
+          </Link>
+        </Button>
+        <Button asChild variant="outline" className="w-full gap-2 rounded-full border-ocean-700/20 text-ocean-900">
           <a href={loc.orderUrl} target="_blank" rel="noopener noreferrer">
             <ShoppingBag className="h-4 w-4" />
-            Order Online
+            Order
           </a>
         </Button>
-        <Button asChild variant="outline" className="w-full gap-2 rounded-full border-ocean-700/20 text-ocean-900 sm:col-span-2">
+        <Button asChild variant="outline" className="w-full gap-2 rounded-full border-ocean-700/20 text-ocean-900">
           <a href={loc.mapUrl} target="_blank" rel="noopener noreferrer">
             <Navigation className="h-4 w-4" />
             Directions
@@ -200,7 +206,7 @@ export default function LocationsPage() {
   useScrollReveal();
 
   return (
-    <div id="order" className="relative overflow-hidden bg-[#eaf8fb] px-5 py-10 sm:px-8 lg:py-14">
+    <div id="order" className="relative isolate overflow-x-clip bg-[#eaf8fb] px-5 py-10 sm:px-8 lg:py-14">
       <div className="wave-field opacity-60" />
       <div className="relative mx-auto max-w-7xl">
         <section className="rv grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">

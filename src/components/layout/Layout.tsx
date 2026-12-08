@@ -4,11 +4,14 @@ import { TopNav, BottomNav, SiteFooter } from "./Navigation";
 import { ScrollProgressBar } from "@/components/ScrollProgressBar";
 
 const ROUTE_TITLES: Record<string, string> = {
-  "/": "Ocean Samurai | Japanese Hibachi & Sushi Bar",
+  "/": "Ocean Samurai | Choose Your Location (Christiansburg, Blacksburg & Greensboro)",
+  "/christiansburg": "Ocean Samurai Christiansburg | AYCE Sushi & Hibachi",
+  "/blacksburg": "Ocean Samurai Blacksburg | Sushi Bar, Hibachi & Takeout",
+  "/express": "Ocean Samurai Express — Greensboro, NC | Bowls, Sushi Tacos & Aburi Nigiri",
+  "/greensboro": "Ocean Samurai Express — Greensboro, NC | Bowls, Sushi Tacos & Aburi Nigiri",
   "/menu": "Menu | Ocean Samurai",
   "/locations": "Locations & Hours | Ocean Samurai",
   "/guide": "All You Can Eat Guide & Pricing | Ocean Samurai",
-  "/express": "Ocean Samurai Express — Greensboro, NC | Bowls, Sushi Tacos & Aburi Nigiri",
   "/hiring": "Hiring & Careers | Ocean Samurai",
 };
 
