@@ -176,33 +176,65 @@ export function OrderLocationMenu({
                   </a>
                 ))}
 
-                <Link
-                  to="/express"
-                  onClick={() => setOpen(false)}
-                  role="menuitem"
-                  className="group rounded-[1.1rem] border border-coral/25 bg-gradient-to-r from-ocean-950 to-ocean-900 p-4 text-left text-white transition hover:-translate-y-0.5"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <p className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-[0.16em] text-coral">
-                        <Sparkles className="h-3 w-3" />
-                        New · Greensboro, NC
-                      </p>
-                      <h3 className="mt-0.5 text-lg font-black text-white">Ocean Samurai Express</h3>
-                      <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-cyan-100/80">
-                        <MapPin className="h-3.5 w-3.5 text-cyan-300" />
-                        {EXPRESS_LOCATION.shortAddress}
-                      </p>
+                {ONLINE_ORDER_LINKS.greensboro ? (
+                  <a
+                    href={ONLINE_ORDER_LINKS.greensboro}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setOpen(false)}
+                    role="menuitem"
+                    className="group rounded-[1.1rem] border border-coral/25 bg-gradient-to-r from-ocean-950 to-ocean-900 p-4 text-left text-white transition hover:-translate-y-0.5"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <p className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-[0.16em] text-coral">
+                          <Sparkles className="h-3 w-3" />
+                          Greensboro, NC
+                        </p>
+                        <h3 className="mt-0.5 text-lg font-black text-white">Ocean Samurai Express</h3>
+                        <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-cyan-100/80">
+                          <MapPin className="h-3.5 w-3.5 text-cyan-300" />
+                          {EXPRESS_LOCATION.shortAddress}
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1 rounded-full bg-coral px-3 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-white">
+                        Order
+                        <ArrowRight className="h-3 w-3" />
+                      </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-coral px-3 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-white">
-                      Menu
-                      <ArrowRight className="h-3 w-3" />
-                    </span>
-                  </div>
-                  <p className="mt-2.5 text-xs font-semibold text-cyan-100/85">
-                    Separate Express menu: Bowls, Sushi Tacos &amp; Aburi Nigiri.
-                  </p>
-                </Link>
+                    <p className="mt-2.5 text-xs font-semibold text-cyan-100/85">
+                      Separate Express menu: Bowls, Sushi Tacos &amp; Aburi Nigiri.
+                    </p>
+                  </a>
+                ) : (
+                  <Link
+                    to="/locations/greensboro"
+                    onClick={() => setOpen(false)}
+                    role="menuitem"
+                    className="group rounded-[1.1rem] border border-coral/25 bg-gradient-to-r from-ocean-950 to-ocean-900 p-4 text-left text-white transition hover:-translate-y-0.5"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <p className="inline-flex items-center gap-1 text-[10px] font-black uppercase tracking-[0.16em] text-[#ff9b7d]">
+                          <Sparkles className="h-3 w-3" />
+                          Coming Soon · Greensboro, NC
+                        </p>
+                        <h3 className="mt-0.5 text-lg font-black text-white">Ocean Samurai Express</h3>
+                        <p className="mt-1 flex items-center gap-1.5 text-xs font-semibold text-cyan-100/80">
+                          <MapPin className="h-3.5 w-3.5 text-cyan-300" />
+                          {EXPRESS_LOCATION.shortAddress}
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 text-[10px] font-black uppercase tracking-[0.12em] text-cyan-100">
+                        Preview
+                        <ArrowRight className="h-3 w-3" />
+                      </span>
+                    </div>
+                    <p className="mt-2.5 text-xs font-semibold text-cyan-100/80">
+                      Online ordering coming soon · Preview Express menu &amp; location.
+                    </p>
+                  </Link>
+                )}
               </div>
             </div>
           </>,

@@ -240,7 +240,7 @@ export default function LocationsPage() {
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-coral px-3.5 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-white">
                   <Sparkles className="h-3.5 w-3.5" />
-                  New Concept · Separate Express Menu
+                  Coming Soon · Separate Express Menu
                 </span>
                 <h2 className="mt-4 font-serif text-4xl font-black text-white">
                   Greensboro, NC — Express
@@ -249,14 +249,17 @@ export default function LocationsPage() {
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
                   <span>{EXPRESS_LOCATION.address}</span>
                 </p>
+                <p className="mt-2 text-xs font-semibold text-cyan-200/80">
+                  Phone, daily hours &amp; online ordering coming soon.
+                </p>
                 <p className="mt-4 rounded-2xl border border-white/12 bg-white/8 p-4 text-xs font-semibold leading-relaxed text-cyan-50/90">
-                  Ocean Samurai Express features its own dedicated menu: Build-Your-Own Bowls (from $9.99), 10 Signature Sushi Tacos, Flame-Seared Aburi Nigiri, and $10 / $15 Tue–Fri Lunch Combos (11AM–4PM).
+                  Ocean Samurai Express will feature its own dedicated menu: Build-Your-Own Bowls (from $9.99), 10 Signature Sushi Tacos, Flame-Seared Aburi Nigiri, and $10 / $15 Tue–Fri Lunch Combos.
                 </p>
 
                 <div className="mt-6 flex flex-wrap gap-3">
                   <Button className="gap-2 rounded-full bg-coral text-white hover:bg-coral/90" asChild>
-                    <Link to="/express">
-                      View Express Menu
+                    <Link to="/locations/greensboro">
+                      Preview Express Menu
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   </Button>

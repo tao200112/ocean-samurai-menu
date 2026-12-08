@@ -22,9 +22,12 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<EntryPage />} />
           <Route path="/christiansburg" element={<ChristiansburgPage />} />
+          <Route path="/locations/christiansburg" element={<ChristiansburgPage />} />
           <Route path="/blacksburg" element={<BlacksburgPage />} />
+          <Route path="/locations/blacksburg" element={<BlacksburgPage />} />
           <Route path="/express" element={<ExpressPage />} />
           <Route path="/greensboro" element={<ExpressPage />} />
+          <Route path="/locations/greensboro" element={<ExpressPage />} />
           <Route path="/menu" element={<MenuPage />} />
           <Route path="/locations" element={<LocationsPage />} />
           <Route path="/guide" element={<GuidePage />} />

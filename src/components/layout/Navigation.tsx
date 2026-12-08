@@ -16,15 +16,30 @@ import { OrderLocationMenu } from "@/components/OrderLocationMenu";
 import { STORES } from "@/lib/stores";
 
 const NAV_LINKS = [
-  { to: "/", label: "Locations", end: true },
-  { to: "/christiansburg", label: "Christiansburg" },
-  { to: "/blacksburg", label: "Blacksburg" },
-  { to: "/express", label: "Greensboro", badge: "New" },
-  { to: "/menu", label: "Menu" },
-  { to: "/hiring", label: "Hiring" },
+  { to: "/", label: "Locations", end: true, matchPrefixes: ["/"] },
+  {
+    to: "/locations/christiansburg",
+    label: "Christiansburg",
+    matchPrefixes: ["/christiansburg", "/locations/christiansburg"],
+  },
+  {
+    to: "/locations/blacksburg",
+    label: "Blacksburg",
+    matchPrefixes: ["/blacksburg", "/locations/blacksburg"],
+  },
+  {
+    to: "/locations/greensboro",
+    label: "Greensboro",
+    badge: "Soon",
+    matchPrefixes: ["/express", "/greensboro", "/locations/greensboro"],
+  },
+  { to: "/menu", label: "Menu", matchPrefixes: ["/menu"] },
+  { to: "/hiring", label: "Hiring", matchPrefixes: ["/hiring"] },
 ] as const;
 
 export function TopNav() {
+  const { pathname } = useLocation();
+
   return (
     <header className="sticky top-0 z-50 h-[68px] border-b border-ocean-900/10 bg-white/92 shadow-sm shadow-ocean-900/5 backdrop-blur-md">
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
@@ -47,28 +62,35 @@ export function TopNav() {
         {/* Desktop Navigation Bar (top) — Direct Separate Store Tabs */}
         <div className="hidden items-center gap-2 md:flex">
           <nav aria-label="Main navigation" className="flex items-center gap-0.5 lg:gap-1">
-            {NAV_LINKS.map((link) => (
-              <NavLink
-                key={link.to}
-                to={link.to}
-                end={"end" in link ? link.end : false}
-                className={({ isActive }) =>
-                  cn(
+            {NAV_LINKS.map((link) => {
+              const isActive =
+                "end" in link && link.end
+                  ? pathname === "/"
+                  : link.matchPrefixes.some(
+                      (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
+                    );
+
+              return (
+                <NavLink
+                  key={link.to}
+                  to={link.to}
+                  end={"end" in link ? link.end : false}
+                  className={cn(
                     "inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 text-xs font-bold transition-colors lg:px-3.5 lg:text-sm",
                     isActive
                       ? "bg-ocean-100 text-ocean-950"
                       : "text-ocean-800 hover:bg-ocean-50 hover:text-ocean-950"
-                  )
-                }
-              >
-                <span>{link.label}</span>
-                {"badge" in link && link.badge && (
-                  <span className="rounded-full bg-coral px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-white">
-                    {link.badge}
-                  </span>
-                )}
-              </NavLink>
-            ))}
+                  )}
+                >
+                  <span>{link.label}</span>
+                  {"badge" in link && link.badge && (
+                    <span className="rounded-full bg-coral px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-white">
+                      {link.badge}
+                    </span>
+                  )}
+                </NavLink>
+              );
+            })}
           </nav>
           <OrderLocationMenu compact />
         </div>
@@ -147,37 +169,100 @@ export function SiteFooter() {
             </Link>
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-cyan-50/75">
               <Link to="/" className="transition hover:text-white">All 3 Stores</Link>
-              <Link to="/christiansburg" className="transition hover:text-white">Christiansburg</Link>
-              <Link to="/blacksburg" className="transition hover:text-white">Blacksburg</Link>
-              <Link to="/express" className="text-cyan-200 transition hover:text-white">Greensboro Express</Link>
+              <Link to="/locations/christiansburg" className="transition hover:text-white">Christiansburg</Link>
+              <Link to="/locations/blacksburg" className="transition hover:text-white">Blacksburg</Link>
+              <Link to="/locations/greensboro" className="text-cyan-200 transition hover:text-white">Greensboro Express</Link>
               <Link to="/guide" className="transition hover:text-white">AYCE Guide</Link>
               <Link to="/hiring" className="transition hover:text-white">Hiring</Link>
             </div>
           </div>
 
-          <div className="space-y-3 text-sm">
-            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-200">Our 3 Locations</p>
-            <div>
-              <Link to="/christiansburg" className="font-bold text-white hover:text-cyan-200">
-                Christiansburg, VA · AYCE &amp; À La Carte
-              </Link>
-              <p className="text-xs text-cyan-50/70">
-                {STORES.christiansburg.address} · {STORES.christiansburg.phone}
+          <div className="space-y-4 text-sm">
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-200">Locations &amp; Hours</p>
+
+            {/* Christiansburg, VA */}
+            <div className="space-y-1 border-b border-white/10 pb-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <Link to="/locations/christiansburg" className="font-bold text-white hover:text-cyan-200">
+                  Christiansburg, VA · AYCE &amp; À La Carte
+                </Link>
+                {STORES.christiansburg.closedDayLabel && (
+                  <span className="rounded-full bg-coral/20 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#ff9b7d]">
+                    {STORES.christiansburg.closedDayLabel}
+                  </span>
+                )}
+              </div>
+              <p className="text-xs text-cyan-50/75">
+                {STORES.christiansburg.address} ·{" "}
+                <a href={STORES.christiansburg.callUrl} className="font-semibold text-cyan-200 hover:underline">
+                  {STORES.christiansburg.phone}
+                </a>
               </p>
+              <div className="space-y-0.5 pt-0.5 text-[11px] leading-relaxed text-cyan-50/65">
+                {STORES.christiansburg.compactHours?.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
             </div>
-            <div>
-              <Link to="/blacksburg" className="font-bold text-white hover:text-cyan-200">
-                Blacksburg, VA · À La Carte &amp; Pickup
-              </Link>
-              <p className="text-xs text-cyan-50/70">
-                {STORES.blacksburg.address} · {STORES.blacksburg.phone}
+
+            {/* Blacksburg, VA */}
+            <div className="space-y-1 border-b border-white/10 pb-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <Link to="/locations/blacksburg" className="font-bold text-white hover:text-cyan-200">
+                  Blacksburg, VA · À La Carte &amp; Pickup
+                </Link>
+                {STORES.blacksburg.closedDayLabel && (
+                  <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-cyan-200">
+                    {STORES.blacksburg.closedDayLabel}
+                  </span>
+                )}
+              </div>
+              <p className="text-xs text-cyan-50/75">
+                {STORES.blacksburg.address} ·{" "}
+                <a href={STORES.blacksburg.callUrl} className="font-semibold text-cyan-200 hover:underline">
+                  {STORES.blacksburg.phone}
+                </a>
               </p>
+              <div className="space-y-0.5 pt-0.5 text-[11px] leading-relaxed text-cyan-50/65">
+                {STORES.blacksburg.compactHours?.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
             </div>
-            <div>
-              <Link to="/express" className="font-bold text-cyan-200 hover:underline">
-                Greensboro, NC · Ocean Samurai Express (New)
-              </Link>
-              <p className="text-xs text-cyan-50/70">{STORES.greensboro.address}</p>
+
+            {/* Greensboro, NC — Ocean Samurai Express */}
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-center gap-2">
+                <Link to="/locations/greensboro" className="font-bold text-cyan-200 hover:underline">
+                  Greensboro, NC · Ocean Samurai Express
+                </Link>
+                <span className="rounded-full bg-coral/20 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#ff9b7d]">
+                  Coming Soon
+                </span>
+              </div>
+              <p className="text-xs text-cyan-50/75">
+                {STORES.greensboro.address}
+                {STORES.greensboro.phone && STORES.greensboro.callUrl ? (
+                  <>
+                    {" "}·{" "}
+                    <a href={STORES.greensboro.callUrl} className="font-semibold text-cyan-200 hover:underline">
+                      {STORES.greensboro.phone}
+                    </a>
+                  </>
+                ) : null}
+              </p>
+              {/* TODO: Greensboro phone & daily hours will automatically render here once added in src/lib/stores.ts */}
+              {STORES.greensboro.compactHours && STORES.greensboro.compactHours.length > 0 ? (
+                <div className="space-y-0.5 pt-0.5 text-[11px] leading-relaxed text-cyan-50/65">
+                  {STORES.greensboro.compactHours.map((line) => (
+                    <p key={line}>{line}</p>
+                  ))}
+                </div>
+              ) : (
+                <p className="text-[11px] text-cyan-50/55">
+                  Phone, daily hours &amp; online ordering coming soon.
+                </p>
+              )}
             </div>
           </div>
 

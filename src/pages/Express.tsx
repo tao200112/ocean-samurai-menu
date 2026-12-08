@@ -142,7 +142,7 @@ export default function ExpressPage() {
               </Link>
               <span className="inline-flex items-center gap-2 rounded-full bg-coral px-4 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-lg shadow-coral/25">
                 <Sparkles className="h-3.5 w-3.5" />
-                New Concept &middot; Greensboro, NC
+                Coming Soon &middot; Greensboro, NC
               </span>
             </div>
 
@@ -154,12 +154,15 @@ export default function ExpressPage() {
             </p>
 
             <p className="mt-5 max-w-xl text-base font-semibold leading-relaxed text-ocean-800 sm:text-lg">
-              Our brand-new Greensboro fast-casual concept features its own dedicated menu — customizable Build-Your-Own stir-fry bowls, crispy Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 weekday lunch combos.
+              Our upcoming Greensboro fast-casual concept will feature its own dedicated menu — customizable Build-Your-Own stir-fry bowls, crispy Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 weekday lunch combos.
             </p>
 
             <p className="mt-4 flex items-start gap-2 text-sm font-black text-ocean-900">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-700" />
               <span>{EXPRESS_LOCATION.address}</span>
+            </p>
+            <p className="mt-1.5 text-xs font-bold text-cyan-700">
+              Opening date, phone number, daily hours &amp; online ordering link coming soon.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">

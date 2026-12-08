@@ -27,13 +27,17 @@ export type StoreInfo = {
   mapEmbedUrl: string;
   orderUrl?: string;
   path: string;
+  seoPath: string;
   menuPath: string;
   heroImage: string;
   highlights: string[];
   instagramUrl?: string;
   facebookUrl?: string;
   hours?: StoreHour[];
+  compactHours?: string[];
+  closedDayLabel?: string;
   scheduleNote: string;
+  isComingSoon?: boolean;
 };
 
 export const STORES: Record<StoreId, StoreInfo> = {
@@ -57,6 +61,7 @@ export const STORES: Record<StoreId, StoreInfo> = {
       "https://www.google.com/maps?q=1635+N+Franklin+St,+Christiansburg,+VA+24073&output=embed",
     orderUrl: ONLINE_ORDER_LINKS.christiansburg,
     path: "/christiansburg",
+    seoPath: "/locations/christiansburg",
     menuPath: "/menu?store=christiansburg",
     heroImage: "/home/hero-ocean-samurai.webp",
     highlights: [
@@ -66,7 +71,13 @@ export const STORES: Record<StoreId, StoreInfo> = {
     ],
     instagramUrl: SOCIAL_LINKS.instagramChristiansburg,
     facebookUrl: SOCIAL_LINKS.facebookChristiansburg,
-    scheduleNote: "Closed Tuesdays · AYCE Lunch Mon, Wed–Fri 11AM–3PM",
+    closedDayLabel: "Tue: Closed",
+    compactHours: [
+      "Mon, Wed–Thu: 11:00 AM–3:00 PM & 4:30–9:30 PM",
+      "Fri: 11:00 AM–3:00 PM & 4:30–10:00 PM",
+      "Sat: 12:00–10:00 PM · Sun: 12:00–9:30 PM",
+    ],
+    scheduleNote: "Tue: Closed · AYCE Lunch Mon, Wed–Fri 11AM–3PM",
     hours: [
       { day: "Sunday", time: "12:00 PM – 9:30 PM" },
       { day: "Monday", time: "11:00 AM – 3:00 PM, 4:30 PM – 9:30 PM" },
@@ -97,6 +108,7 @@ export const STORES: Record<StoreId, StoreInfo> = {
       "https://www.google.com/maps?q=1560+S+Main+St+%23116,+Blacksburg,+VA+24060&output=embed",
     orderUrl: ONLINE_ORDER_LINKS.blacksburg,
     path: "/blacksburg",
+    seoPath: "/locations/blacksburg",
     menuPath: "/menu?store=blacksburg",
     heroImage: "/home/category-sushi-rolls.webp",
     highlights: [
@@ -106,7 +118,13 @@ export const STORES: Record<StoreId, StoreInfo> = {
     ],
     instagramUrl: SOCIAL_LINKS.instagramBlacksburg,
     facebookUrl: SOCIAL_LINKS.facebookBlacksburg,
-    scheduleNote: "Closed Mondays · Dine-In À La Carte & Pickup",
+    closedDayLabel: "Mon: Closed",
+    compactHours: [
+      "Tue–Thu: 11:00 AM–3:00 PM & 4:30–9:30 PM",
+      "Fri: 11:00 AM–3:00 PM & 4:30–10:00 PM",
+      "Sat: 12:00–10:00 PM · Sun: 12:00–9:30 PM",
+    ],
+    scheduleNote: "Mon: Closed · Dine-In À La Carte & Pickup",
     hours: [
       { day: "Sunday", time: "12:00 PM – 9:30 PM" },
       { day: "Monday", time: "Closed" },
@@ -122,16 +140,22 @@ export const STORES: Record<StoreId, StoreInfo> = {
     name: "Ocean Samurai Express",
     shortName: "Greensboro Express",
     cityState: "Greensboro, NC",
-    conceptBadge: "New · Express Menu",
+    conceptBadge: "Coming Soon · Express",
     badgeTone: "teal",
     tagline: "Fresh, Fast, Customizable",
     description:
-      "Our brand-new Greensboro fast-casual concept with its own exclusive menu: Build-Your-Own Bowls, Signature Sushi Tacos, and Aburi Nigiri.",
+      "Our upcoming Greensboro fast-casual concept with its own exclusive menu: Build-Your-Own Bowls, Signature Sushi Tacos, and Aburi Nigiri.",
     address: EXPRESS_LOCATION.address,
     streetAddress: "948 Walker Ave",
+    // TODO: Add Greensboro Express phone number & tel: link once live.
+    phone: "",
+    callUrl: "",
     mapUrl: EXPRESS_LOCATION.mapUrl,
     mapEmbedUrl: EXPRESS_LOCATION.mapEmbedUrl,
+    // TODO: Set ONLINE_ORDER_LINKS.greensboro in src/lib/onlineOrder.ts once live.
+    orderUrl: ONLINE_ORDER_LINKS.greensboro,
     path: "/express",
+    seoPath: "/locations/greensboro",
     menuPath: "/express",
     heroImage: "/home/express-sushi-tacos.webp",
     highlights: [
@@ -139,7 +163,10 @@ export const STORES: Record<StoreId, StoreInfo> = {
       "10 Crispy Nori Signature Sushi Tacos",
       "Aburi Nigiri & $10/$15 Lunch Combos",
     ],
-    scheduleNote: "Lunch Specials: Tue – Fri, 11:00 AM – 4:00 PM",
+    // TODO: Add Greensboro Express daily hours once officially announced.
+    compactHours: [],
+    scheduleNote: "Coming Soon · Hours & Online Ordering TBA",
+    isComingSoon: true,
   },
 };
 
