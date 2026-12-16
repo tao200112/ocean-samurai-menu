@@ -140,19 +140,17 @@ export const STORES: Record<StoreId, StoreInfo> = {
     name: "Ocean Samurai Express",
     shortName: "Greensboro Express",
     cityState: "Greensboro, NC",
-    conceptBadge: "Coming Soon · Express",
+    conceptBadge: "New · Express Menu",
     badgeTone: "teal",
-    tagline: "Fresh, Fast, Customizable",
+    tagline: "Mongolian Grill & Sushi Taco",
     description:
-      "Our upcoming Greensboro fast-casual concept with its own exclusive menu: Build-Your-Own Bowls, Signature Sushi Tacos, and Aburi Nigiri.",
+      "Our Greensboro fast-casual concept near UNCG with its own exclusive menu: Build-Your-Own Bowls, Signature Sushi Tacos, and Aburi Nigiri.",
     address: EXPRESS_LOCATION.address,
-    streetAddress: "948 Walker Ave",
-    // TODO: Add Greensboro Express phone number & tel: link once live.
-    phone: "",
-    callUrl: "",
+    streetAddress: "948B Walker Ave",
+    phone: EXPRESS_LOCATION.phone,
+    callUrl: EXPRESS_LOCATION.callUrl,
     mapUrl: EXPRESS_LOCATION.mapUrl,
     mapEmbedUrl: EXPRESS_LOCATION.mapEmbedUrl,
-    // TODO: Set ONLINE_ORDER_LINKS.greensboro in src/lib/onlineOrder.ts once live.
     orderUrl: ONLINE_ORDER_LINKS.greensboro,
     path: "/express",
     seoPath: "/locations/greensboro",
@@ -163,10 +161,22 @@ export const STORES: Record<StoreId, StoreInfo> = {
       "10 Crispy Nori Signature Sushi Tacos",
       "Aburi Nigiri & $10/$15 Lunch Combos",
     ],
-    // TODO: Add Greensboro Express daily hours once officially announced.
-    compactHours: [],
-    scheduleNote: "Coming Soon · Hours & Online Ordering TBA",
-    isComingSoon: true,
+    closedDayLabel: "Mon: Closed",
+    compactHours: [
+      "Tue–Sat: 11:00 AM–10:00 PM",
+      "Sun: 11:00 AM–12:30 AM",
+    ],
+    scheduleNote: "Mon: Closed · Lunch Combos Tue–Fri 11AM–4PM",
+    isComingSoon: false,
+    hours: [
+      { day: "Sunday", time: "11:00 AM – 12:30 AM" },
+      { day: "Monday", time: "Closed" },
+      { day: "Tuesday", time: "11:00 AM – 10:00 PM" },
+      { day: "Wednesday", time: "11:00 AM – 10:00 PM" },
+      { day: "Thursday", time: "11:00 AM – 10:00 PM" },
+      { day: "Friday", time: "11:00 AM – 10:00 PM" },
+      { day: "Saturday", time: "11:00 AM – 10:00 PM" },
+    ],
   },
 };
 

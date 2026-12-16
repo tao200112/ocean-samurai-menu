@@ -30,7 +30,7 @@ const NAV_LINKS = [
   {
     to: "/locations/greensboro",
     label: "Greensboro",
-    badge: "Soon",
+    badge: "New",
     matchPrefixes: ["/express", "/greensboro", "/locations/greensboro"],
   },
   { to: "/menu", label: "Menu", matchPrefixes: ["/menu"] },
@@ -236,9 +236,11 @@ export function SiteFooter() {
                 <Link to="/locations/greensboro" className="font-bold text-cyan-200 hover:underline">
                   Greensboro, NC · Ocean Samurai Express
                 </Link>
-                <span className="rounded-full bg-coral/20 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#ff9b7d]">
-                  Coming Soon
-                </span>
+                {STORES.greensboro.closedDayLabel && (
+                  <span className="rounded-full bg-white/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-cyan-200">
+                    {STORES.greensboro.closedDayLabel}
+                  </span>
+                )}
               </div>
               <p className="text-xs text-cyan-50/75">
                 {STORES.greensboro.address}
@@ -251,17 +253,12 @@ export function SiteFooter() {
                   </>
                 ) : null}
               </p>
-              {/* TODO: Greensboro phone & daily hours will automatically render here once added in src/lib/stores.ts */}
-              {STORES.greensboro.compactHours && STORES.greensboro.compactHours.length > 0 ? (
+              {STORES.greensboro.compactHours && STORES.greensboro.compactHours.length > 0 && (
                 <div className="space-y-0.5 pt-0.5 text-[11px] leading-relaxed text-cyan-50/65">
                   {STORES.greensboro.compactHours.map((line) => (
                     <p key={line}>{line}</p>
                   ))}
                 </div>
-              ) : (
-                <p className="text-[11px] text-cyan-50/55">
-                  Phone, daily hours &amp; online ordering coming soon.
-                </p>
               )}
             </div>
           </div>

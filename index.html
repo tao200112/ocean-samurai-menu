@@ -6,7 +6,7 @@
     <title>Ocean Samurai | Japanese Hibachi, Sushi &amp; AYCE in VA &amp; NC</title>
     <meta
       name="description"
-      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express coming soon to Greensboro, NC."
+      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online."
     />
     <meta name="theme-color" content="#07384e" />
     <link rel="canonical" href="https://www.oceansam.net" />
@@ -22,7 +22,7 @@
     />
     <meta
       property="og:description"
-      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express coming soon to Greensboro, NC."
+      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online."
     />
     <meta property="og:url" content="https://www.oceansam.net" />
     <meta
@@ -38,7 +38,7 @@
     />
     <meta
       name="twitter:description"
-      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express coming soon to Greensboro, NC."
+      content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online."
     />
     <meta
       name="twitter:image"
@@ -53,7 +53,6 @@
     />
 
     <!-- Structured Data: Restaurant (3 Locations) + FAQPage -->
-    <!-- TODO (Greensboro Launch): Add telephone, openingHoursSpecification, and potentialAction OrderAction to #greensboro-express once live. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -211,22 +210,49 @@
           {
             "@type": "Restaurant",
             "@id": "https://www.oceansam.net/#greensboro-express",
-            "name": "Ocean Samurai Express",
-            "description": "Upcoming fast-casual Japanese concept in Greensboro, NC featuring build-your-own stir-fry bowls, signature sushi tacos, and flame-seared aburi nigiri.",
+            "name": "Ocean Samurai Express (Mongolian Grill & Sushi Taco)",
+            "description": "Fast-casual Japanese concept near UNCG in Greensboro, NC featuring build-your-own Mongolian grill & stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi nigiri.",
             "url": "https://www.oceansam.net/locations/greensboro",
             "image": "https://www.oceansam.net/home/express-sushi-tacos.webp",
             "logo": "https://www.oceansam.net/logo.png",
+            "telephone": "+1-336-285-7957",
             "priceRange": "$",
-            "servesCuisine": ["Japanese", "Sushi Tacos", "Stir-Fry Bowls", "Aburi Nigiri"],
+            "servesCuisine": ["Japanese", "Mongolian Grill", "Sushi Tacos", "Stir-Fry Bowls", "Aburi Nigiri"],
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "948 Walker Ave",
+              "streetAddress": "948B Walker Ave",
               "addressLocality": "Greensboro",
               "addressRegion": "NC",
               "postalCode": "27403",
               "addressCountry": "US"
             },
-            "hasMenu": "https://www.oceansam.net/locations/greensboro"
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "11:00",
+                "closes": "22:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "11:00",
+                "closes": "00:30"
+              }
+            ],
+            "hasMenu": "https://www.oceansam.net/locations/greensboro",
+            "potentialAction": {
+              "@type": "OrderAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://order.toasttab.com/online/kazoku-japanese-restaurant-948-walker-avenue",
+                "actionPlatform": [
+                  "http://schema.org/DesktopWebPlatform",
+                  "http://schema.org/MobileWebPlatform"
+                ]
+              },
+              "deliveryMethod": ["http://purl.org/goodrelations/v1#DeliveryModePickUp"]
+            }
           },
           {
             "@type": "FAQPage",
@@ -245,7 +271,7 @@
                 "name": "Are you open on Tuesdays?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes — our Blacksburg location is open on Tuesdays (11:00 AM–3:00 PM and 4:30 PM–9:30 PM), while Christiansburg is closed on Tuesdays. Our upcoming Greensboro Express location's official weekly hours will be announced when the store opens."
+                  "text": "Yes — both our Blacksburg location (11:00 AM–3:00 PM and 4:30 PM–9:30 PM) and Ocean Samurai Express in Greensboro (11:00 AM–10:00 PM) are open on Tuesdays. Christiansburg is closed on Tuesdays, while Blacksburg and Greensboro Express are closed on Mondays."
                 }
               },
               {
@@ -253,7 +279,7 @@
                 "name": "How is Ocean Samurai Express in Greensboro different from the Virginia restaurants?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Ocean Samurai Express (948 Walker Ave, Greensboro, NC — coming soon) is our dedicated fast-casual concept featuring build-your-own stir-fry bowls starting at $9.99, 10 Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 Tue–Fri lunch combos. Full launch details and online ordering will be added soon."
+                  "text": "Ocean Samurai Express (948B Walker Ave, Greensboro, NC near UNCG) is our dedicated fast-casual Mongolian grill & sushi taco concept featuring build-your-own stir-fry bowls starting at $9.99, 10 Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 Tue–Fri lunch combos — with online pickup ordering available now."
                 }
               },
               {
@@ -261,7 +287,7 @@
                 "name": "Do you accommodate large groups or birthday celebrations?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes! We love hosting family gatherings, Virginia Tech group dinners, and birthday celebrations. For larger parties, we recommend calling Christiansburg at (540) 757-0888 or Blacksburg at (540) 951-0068 ahead of time so we can prepare your table."
+                  "text": "Yes! We love hosting family gatherings, Virginia Tech & UNCG group dinners, and birthday celebrations. For larger parties, we recommend calling Christiansburg at (540) 757-0888, Blacksburg at (540) 951-0068, or Greensboro Express at (336) 285-7957 ahead of time so we can prepare for your group."
                 }
               },
               {

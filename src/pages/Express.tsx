@@ -9,7 +9,9 @@ import {
   Leaf,
   MapPin,
   Navigation,
+  Phone,
   RotateCcw,
+  ShoppingBag,
   Sparkles,
 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -32,6 +34,8 @@ import {
   EXPRESS_VEGETABLES,
   type ExpressTag,
 } from "@/lib/expressMenu";
+import { ONLINE_ORDER_LINKS } from "@/lib/onlineOrder";
+import { STORES, getTodayWeekdayET } from "@/lib/stores";
 import { useScrollReveal } from "@/lib/useReveal";
 
 function TagBadges({ tags }: { tags?: ExpressTag[] }) {
@@ -142,7 +146,7 @@ export default function ExpressPage() {
               </Link>
               <span className="inline-flex items-center gap-2 rounded-full bg-coral px-4 py-1.5 text-xs font-black uppercase tracking-[0.18em] text-white shadow-lg shadow-coral/25">
                 <Sparkles className="h-3.5 w-3.5" />
-                Coming Soon &middot; Greensboro, NC
+                New Location &middot; Greensboro, NC
               </span>
             </div>
 
@@ -150,23 +154,41 @@ export default function ExpressPage() {
               Ocean Samurai <span className="text-ocean-600">Express</span>
             </h1>
             <p className="mt-3 text-xs font-black uppercase tracking-[0.24em] text-cyan-700">
-              {EXPRESS_LOCATION.tagline}
+              Mongolian Grill &amp; Sushi Taco &middot; {EXPRESS_LOCATION.tagline}
             </p>
 
             <p className="mt-5 max-w-xl text-base font-semibold leading-relaxed text-ocean-800 sm:text-lg">
-              Our upcoming Greensboro fast-casual concept will feature its own dedicated menu — customizable Build-Your-Own stir-fry bowls, crispy Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 weekday lunch combos.
+              Our Greensboro fast-casual concept near UNCG features its own dedicated menu — customizable Build-Your-Own Mongolian grill &amp; stir-fry bowls, crispy Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 weekday lunch combos.
             </p>
 
-            <p className="mt-4 flex items-start gap-2 text-sm font-black text-ocean-900">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-700" />
-              <span>{EXPRESS_LOCATION.address}</span>
-            </p>
-            <p className="mt-1.5 text-xs font-bold text-cyan-700">
-              Opening date, phone number, daily hours &amp; online ordering link coming soon.
-            </p>
+            <div className="mt-4 space-y-1.5 text-sm font-black text-ocean-900">
+              <p className="flex items-start gap-2">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-700" />
+                <span>{EXPRESS_LOCATION.address}</span>
+              </p>
+              <p className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-bold text-ocean-800">
+                <a
+                  href={EXPRESS_LOCATION.callUrl}
+                  className="inline-flex items-center gap-1.5 text-cyan-700 hover:text-ocean-950 hover:underline"
+                >
+                  <Phone className="h-3.5 w-3.5" />
+                  {EXPRESS_LOCATION.phone}
+                </a>
+                <span className="inline-flex items-center gap-1.5">
+                  <Clock className="h-3.5 w-3.5 text-cyan-700" />
+                  Mon: Closed &middot; Tue–Sat 11AM–10PM &middot; Sun 11AM–12:30AM
+                </span>
+              </p>
+            </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-ocean-900 px-8 text-white hover:bg-ocean-800" asChild>
+              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-coral px-7 text-white shadow-lg shadow-coral/25 hover:bg-coral/90" asChild>
+                <a href={ONLINE_ORDER_LINKS.greensboro} target="_blank" rel="noopener noreferrer">
+                  <ShoppingBag className="h-4 w-4" />
+                  Order Online
+                </a>
+              </Button>
+              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-ocean-900 px-7 text-white hover:bg-ocean-800" asChild>
                 <a href="#bowl-builder">
                   Build Your Bowl
                   <ArrowRight className="h-4 w-4" />
@@ -175,7 +197,7 @@ export default function ExpressPage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="gap-2 whitespace-nowrap rounded-full border-ocean-700/20 bg-white/80 px-8 text-ocean-900 hover:bg-white"
+                className="gap-2 whitespace-nowrap rounded-full border-ocean-700/20 bg-white/80 px-6 text-ocean-900 hover:bg-white"
                 asChild
               >
                 <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
@@ -726,21 +748,86 @@ export default function ExpressPage() {
         </div>
       </section>
 
-      {/* 7. GREENSBORO LOCATION & MAP */}
+      {/* 7. GREENSBORO LOCATION, HOURS & MAP */}
       <section className="bg-[#eaf8fb] px-5 py-16 sm:px-8">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="mx-auto grid max-w-7xl items-start gap-8 lg:grid-cols-[0.95fr_1.05fr]">
           <div className="rv rounded-[2rem] border border-ocean-900/10 bg-white p-7 shadow-xl shadow-ocean-900/8">
-            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Visit Greensboro Express</p>
-            <h2 className="mt-2 font-serif text-4xl font-black text-ocean-950">948 Walker Ave</h2>
-            <p className="mt-1 text-sm font-bold text-cyan-700">Greensboro, NC 27403</p>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">
+                Visit Greensboro Express
+              </p>
+              <a
+                href={EXPRESS_LOCATION.callUrl}
+                className="text-sm font-black text-cyan-700 hover:text-ocean-950 hover:underline"
+              >
+                {EXPRESS_LOCATION.phone}
+              </a>
+            </div>
+            <h2 className="mt-2 font-serif text-4xl font-black text-ocean-950">948B Walker Ave</h2>
+            <p className="mt-1 text-sm font-bold text-cyan-700">Greensboro, NC 27403 &middot; Near UNCG</p>
             <p className="mt-4 text-sm font-semibold leading-relaxed text-ocean-700">
-              Ocean Samurai Express serves an exclusive fast-casual menu (Build-Your-Own Bowls, Signature Sushi Tacos, Aburi Nigiri &amp; Lunch Combos) separate from our Virginia All-You-Can-Eat locations.
+              Ocean Samurai Express serves an exclusive fast-casual menu (Build-Your-Own Mongolian Grill Bowls, Signature Sushi Tacos, Aburi Nigiri &amp; Lunch Combos) separate from our Virginia All-You-Can-Eat locations.
             </p>
+
+            {/* Weekly Hours with Today Indicator */}
+            {STORES.greensboro.hours && (
+              <div className="mt-5 rounded-2xl border border-ocean-900/10 bg-[#f6fcfd] p-4">
+                <p className="mb-2.5 flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-cyan-700">
+                  <Clock className="h-3.5 w-3.5" />
+                  Store Hours
+                </p>
+                <div className="divide-y divide-ocean-900/8 text-sm">
+                  {STORES.greensboro.hours.map((h) => {
+                    const isToday = h.day === getTodayWeekdayET();
+                    const isClosed = h.time === "Closed";
+                    return (
+                      <div
+                        key={h.day}
+                        className={cn(
+                          "grid grid-cols-[96px_1fr] items-baseline gap-3 py-1.5",
+                          isToday && "font-black text-ocean-950"
+                        )}
+                      >
+                        <span className={cn("flex items-center gap-1.5", !isToday && "font-bold text-ocean-700")}>
+                          {h.day}
+                          {isToday && <span className="h-2 w-2 rounded-full bg-coral" aria-label="Today" />}
+                        </span>
+                        <span
+                          className={cn(
+                            "text-right",
+                            isClosed ? "font-bold text-coral" : isToday ? "text-cyan-700" : "font-semibold text-ocean-900"
+                          )}
+                        >
+                          {h.time}
+                        </span>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
             <div className="mt-6 flex flex-wrap gap-3">
+              <Button className="gap-2 rounded-full bg-coral text-white hover:bg-coral/90" asChild>
+                <a href={ONLINE_ORDER_LINKS.greensboro} target="_blank" rel="noopener noreferrer">
+                  <ShoppingBag className="h-4 w-4" />
+                  Order Online
+                </a>
+              </Button>
               <Button className="gap-2 rounded-full bg-ocean-900 text-white hover:bg-ocean-800" asChild>
                 <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
                   <Navigation className="h-4 w-4" />
                   Directions
+                </a>
+              </Button>
+              <Button
+                variant="outline"
+                className="gap-2 rounded-full border-ocean-700/20 text-ocean-900 hover:bg-cyan-50"
+                asChild
+              >
+                <a href={EXPRESS_LOCATION.callUrl}>
+                  <Phone className="h-4 w-4" />
+                  Call
                 </a>
               </Button>
               <Button
@@ -759,7 +846,7 @@ export default function ExpressPage() {
               src={EXPRESS_LOCATION.mapEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-80 w-full border-0"
+              className="h-80 w-full border-0 lg:h-[480px]"
             />
           </div>
         </div>

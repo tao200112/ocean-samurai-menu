@@ -210,7 +210,7 @@ export default function EntryPage() {
                         asChild
                       >
                         <Link to={store.seoPath}>
-                          {isExpress ? "Preview Greensboro Express" : `Enter ${store.shortName}`}
+                          Enter {store.shortName}
                           <ArrowRight className="h-4 w-4" />
                         </Link>
                       </Button>
@@ -220,7 +220,12 @@ export default function EntryPage() {
                           <Button
                             variant="outline"
                             size="sm"
-                            className="h-10 w-full gap-1.5 whitespace-nowrap rounded-full border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
+                            className={cn(
+                              "h-10 w-full gap-1.5 whitespace-nowrap rounded-full",
+                              isExpress
+                                ? "border-white/25 bg-white/10 text-white hover:bg-white/20"
+                                : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
+                            )}
                             asChild
                           >
                             <a href={store.orderUrl} target="_blank" rel="noopener noreferrer">
@@ -237,7 +242,7 @@ export default function EntryPage() {
                           >
                             <Link to="/locations/greensboro#bowl-builder">
                               <Sparkles className="h-3.5 w-3.5" />
-                              Preview Menu
+                              Build Bowl
                             </Link>
                           </Button>
                         )}
@@ -310,20 +315,18 @@ export default function EntryPage() {
                       >
                         {store.cityState}
                       </span>
-                      {store.closedDayLabel ? (
+                      {store.closedDayLabel && (
                         <span
                           className={cn(
                             "rounded-full px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider",
-                            idx === 0
-                              ? "bg-coral/12 text-coral"
-                              : "bg-ocean-900/8 text-ocean-800"
+                            isExpress
+                              ? "bg-white/12 text-cyan-200"
+                              : idx === 0
+                                ? "bg-coral/12 text-coral"
+                                : "bg-ocean-900/8 text-ocean-800"
                           )}
                         >
                           {store.closedDayLabel}
-                        </span>
-                      ) : (
-                        <span className="rounded-full bg-coral/25 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-[#ff9b7d]">
-                          Coming Soon
                         </span>
                       )}
                     </div>
@@ -354,7 +357,7 @@ export default function EntryPage() {
                       )}
                     >
                       {isExpress
-                        ? "Dedicated fast-casual Express menu with build-your-own bowls, sushi tacos & aburi nigiri. Online ordering link coming soon."
+                        ? "Fast-casual pickup near UNCG for build-your-own Mongolian grill bowls, 10 crispy nori sushi tacos & flame-seared aburi nigiri."
                         : idx === 0
                           ? "Order regular à la carte sushi, rolls, hibachi & appetizers for quick pickup (Lunch & Dinner AYCE is dine-in only)."
                           : "Fast online pickup near Virginia Tech for fresh rolls, sashimi platters, hibachi entrées & appetizers."}
@@ -365,7 +368,12 @@ export default function EntryPage() {
                     {store.orderUrl ? (
                       <Button
                         size="sm"
-                        className="h-10 flex-1 gap-1.5 whitespace-nowrap rounded-full bg-ocean-900 text-xs font-black text-white hover:bg-ocean-800"
+                        className={cn(
+                          "h-10 flex-1 gap-1.5 whitespace-nowrap rounded-full text-xs font-black text-white",
+                          isExpress
+                            ? "bg-coral hover:bg-coral/90"
+                            : "bg-ocean-900 hover:bg-ocean-800"
+                        )}
                         asChild
                       >
                         <a href={store.orderUrl} target="_blank" rel="noopener noreferrer">
@@ -381,7 +389,7 @@ export default function EntryPage() {
                       >
                         <Link to={store.seoPath}>
                           <Sparkles className="h-3.5 w-3.5" />
-                          Ordering Coming Soon · Preview
+                          View Express Menu
                         </Link>
                       </Button>
                     )}
@@ -390,7 +398,12 @@ export default function EntryPage() {
                       <Button
                         variant="outline"
                         size="sm"
-                        className="h-10 gap-1.5 whitespace-nowrap rounded-full border-ocean-900/15 bg-white text-xs font-bold text-ocean-900 hover:bg-cyan-50"
+                        className={cn(
+                          "h-10 gap-1.5 whitespace-nowrap rounded-full text-xs font-bold",
+                          isExpress
+                            ? "border-white/25 bg-white/10 text-white hover:bg-white/20"
+                            : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
+                        )}
                         asChild
                       >
                         <a href={store.callUrl}>
@@ -427,7 +440,7 @@ export default function EntryPage() {
                   Across Virginia&apos;s New River Valley, our Blacksburg restaurant brings everyday à la carte sushi and fast pickup near Virginia Tech, while our Christiansburg dining room is a local favorite for Lunch and Dinner All-You-Can-Eat sushi and hibachi.
                 </p>
                 <p>
-                  Now, we are expanding that same kitchen craft to North Carolina with <span className="font-extrabold text-ocean-950">Ocean Samurai Express</span> in Greensboro—an upcoming fast-casual concept dedicated to customizable stir-fry bowls, crispy nori sushi tacos, and flame-seared aburi nigiri.
+                  Now, we&apos;ve brought that same kitchen craft to North Carolina with <span className="font-extrabold text-ocean-950">Ocean Samurai Express</span> at 948B Walker Ave in Greensboro—our fast-casual concept dedicated to customizable Mongolian grill stir-fry bowls, crispy nori sushi tacos, and flame-seared aburi nigiri.
                 </p>
               </div>
               <div className="mt-6 flex flex-wrap gap-3">

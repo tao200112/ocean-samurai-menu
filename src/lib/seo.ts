@@ -26,7 +26,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
   "/": {
     title: "Ocean Samurai | Japanese Hibachi, Sushi & AYCE in VA & NC",
     description:
-      "Fresh Japanese hibachi, sushi, sashimi & AYCE at Ocean Samurai in Christiansburg & Blacksburg, VA, plus Ocean Samurai Express coming soon to Greensboro, NC.",
+      "Fresh Japanese hibachi, sushi, sashimi & AYCE at Ocean Samurai in Christiansburg & Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online.",
     canonical: SITE_URL,
     ogImage: `${SITE_URL}/home/hero-ocean-samurai.webp`,
   },
@@ -64,25 +64,25 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
   },
   "/express": {
     title:
-      "Ocean Samurai Express Greensboro | Fast-Casual Sushi Tacos, Bowls & Aburi in NC",
+      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
     description:
-      "Coming soon to 948 Walker Ave in Greensboro, NC: Ocean Samurai Express with build-your-own stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi.",
+      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
     canonical: `${SITE_URL}/locations/greensboro`,
     ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
   },
   "/greensboro": {
     title:
-      "Ocean Samurai Express Greensboro | Fast-Casual Sushi Tacos, Bowls & Aburi in NC",
+      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
     description:
-      "Coming soon to 948 Walker Ave in Greensboro, NC: Ocean Samurai Express with build-your-own stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi.",
+      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
     canonical: `${SITE_URL}/locations/greensboro`,
     ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
   },
   "/locations/greensboro": {
     title:
-      "Ocean Samurai Express Greensboro | Fast-Casual Sushi Tacos, Bowls & Aburi in NC",
+      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
     description:
-      "Coming soon to 948 Walker Ave in Greensboro, NC: Ocean Samurai Express with build-your-own stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi.",
+      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
     canonical: `${SITE_URL}/locations/greensboro`,
     ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
   },
@@ -110,7 +110,7 @@ export const ROUTE_SEO: Record<string, RouteSeo> = {
   "/hiring": {
     title: "Careers & Hiring | Ocean Samurai in VA & NC",
     description:
-      "Join the Ocean Samurai hospitality team across Christiansburg & Blacksburg, VA and our upcoming Ocean Samurai Express location in Greensboro, NC.",
+      "Join the Ocean Samurai hospitality team across Christiansburg & Blacksburg, VA and Ocean Samurai Express in Greensboro, NC.",
     canonical: `${SITE_URL}/hiring`,
     ogImage: `${SITE_URL}/home/hiring-team-table.webp`,
   },
@@ -140,20 +140,20 @@ export const HOMEPAGE_FAQS: FaqItem[] = [
     id: "open-tuesdays",
     question: "Are you open on Tuesdays?",
     answer:
-      "Yes — our Blacksburg location is open on Tuesdays (11:00 AM–3:00 PM and 4:30 PM–9:30 PM), while Christiansburg is closed on Tuesdays. Our upcoming Greensboro Express location's official weekly hours will be announced when the store opens.",
+      "Yes — both our Blacksburg location (11:00 AM–3:00 PM and 4:30 PM–9:30 PM) and Ocean Samurai Express in Greensboro (11:00 AM–10:00 PM) are open on Tuesdays. Christiansburg is closed on Tuesdays, while Blacksburg and Greensboro Express are closed on Mondays.",
   },
   {
     id: "greensboro-difference",
     question:
       "How is Ocean Samurai Express in Greensboro different from the Virginia restaurants?",
     answer:
-      "Ocean Samurai Express (948 Walker Ave, Greensboro, NC — coming soon) is our dedicated fast-casual concept featuring build-your-own stir-fry bowls starting at $9.99, 10 Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 Tue–Fri lunch combos. Full launch details and online ordering will be added soon.",
+      "Ocean Samurai Express (948B Walker Ave, Greensboro, NC near UNCG) is our dedicated fast-casual Mongolian grill & sushi taco concept featuring build-your-own stir-fry bowls starting at $9.99, 10 Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 Tue–Fri lunch combos — with online pickup ordering available now.",
   },
   {
     id: "large-groups",
     question: "Do you accommodate large groups or birthday celebrations?",
     answer:
-      "Yes! We love hosting family gatherings, Virginia Tech group dinners, and birthday celebrations. For larger parties, we recommend calling Christiansburg at (540) 757-0888 or Blacksburg at (540) 951-0068 ahead of time so we can prepare your table.",
+      "Yes! We love hosting family gatherings, Virginia Tech & UNCG group dinners, and birthday celebrations. For larger parties, we recommend calling Christiansburg at (540) 757-0888, Blacksburg at (540) 951-0068, or Greensboro Express at (336) 285-7957 ahead of time so we can prepare for your group.",
   },
   {
     id: "allergies-dietary",
@@ -219,11 +219,11 @@ export const OCEAN_RAIL_PHOTOS = [
   {
     src: "/home/express-sushi-tacos.webp",
     title: "Crispy Nori Sushi Tacos",
-    subtitle: "Greensboro Express · Preview",
+    subtitle: "Greensboro Express · 948B Walker Ave",
   },
   {
     src: "/home/express-aburi-nigiri.webp",
     title: "Flame-Seared Aburi",
-    subtitle: "Greensboro Express · Preview",
+    subtitle: "Greensboro Express · 948B Walker Ave",
   },
 ];

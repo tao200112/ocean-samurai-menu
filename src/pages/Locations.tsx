@@ -236,12 +236,20 @@ export default function LocationsPage() {
         {/* Greensboro NC — Ocean Samurai Express */}
         <section className="mt-8">
           <SpotlightCard className="rv rounded-[2rem] bg-ocean-950 p-6 text-white shadow-2xl shadow-ocean-900/20 sm:p-8">
-            <div className="grid items-center gap-8 lg:grid-cols-[1fr_1fr]">
+            <div className="grid items-start gap-8 lg:grid-cols-[1.05fr_0.95fr]">
               <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-coral px-3.5 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-white">
-                  <Sparkles className="h-3.5 w-3.5" />
-                  Coming Soon · Separate Express Menu
-                </span>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-coral px-3.5 py-1 text-[10px] font-black uppercase tracking-[0.18em] text-white">
+                    <Sparkles className="h-3.5 w-3.5" />
+                    New Location · Separate Express Menu
+                  </span>
+                  <a
+                    href={EXPRESS_LOCATION.callUrl}
+                    className="text-sm font-black text-cyan-200 hover:text-white hover:underline"
+                  >
+                    {EXPRESS_LOCATION.phone}
+                  </a>
+                </div>
                 <h2 className="mt-4 font-serif text-4xl font-black text-white">
                   Greensboro, NC — Express
                 </h2>
@@ -249,19 +257,66 @@ export default function LocationsPage() {
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-cyan-300" />
                   <span>{EXPRESS_LOCATION.address}</span>
                 </p>
-                <p className="mt-2 text-xs font-semibold text-cyan-200/80">
-                  Phone, daily hours &amp; online ordering coming soon.
-                </p>
                 <p className="mt-4 rounded-2xl border border-white/12 bg-white/8 p-4 text-xs font-semibold leading-relaxed text-cyan-50/90">
-                  Ocean Samurai Express will feature its own dedicated menu: Build-Your-Own Bowls (from $9.99), 10 Signature Sushi Tacos, Flame-Seared Aburi Nigiri, and $10 / $15 Tue–Fri Lunch Combos.
+                  Ocean Samurai Express (Mongolian Grill &amp; Sushi Taco) near UNCG features its own dedicated fast-casual menu: Build-Your-Own Bowls (from $9.99), 10 Signature Sushi Tacos, Flame-Seared Aburi Nigiri, and $10 / $15 Tue–Fri Lunch Combos (11AM–4PM).
                 </p>
+
+                <div className="mt-5 rounded-2xl border border-white/12 bg-white/6 p-4">
+                  <p className="mb-2.5 flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-cyan-200">
+                    <Clock className="h-3.5 w-3.5" />
+                    Store Hours
+                  </p>
+                  <div className="divide-y divide-white/10 text-xs sm:text-sm">
+                    {[
+                      { day: "Sunday", time: "11:00 AM – 12:30 AM" },
+                      { day: "Monday", time: "Closed" },
+                      { day: "Tuesday", time: "11:00 AM – 10:00 PM" },
+                      { day: "Wednesday", time: "11:00 AM – 10:00 PM" },
+                      { day: "Thursday", time: "11:00 AM – 10:00 PM" },
+                      { day: "Friday", time: "11:00 AM – 10:00 PM" },
+                      { day: "Saturday", time: "11:00 AM – 10:00 PM" },
+                    ].map((h) => (
+                      <div key={h.day} className="grid grid-cols-[96px_1fr] items-baseline gap-3 py-1.5">
+                        <span className="font-bold text-cyan-100/80">{h.day}</span>
+                        <span
+                          className={cn(
+                            "text-right font-semibold",
+                            h.time === "Closed" ? "font-bold text-[#ff9b7d]" : "text-white"
+                          )}
+                        >
+                          {h.time}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
 
                 <div className="mt-6 flex flex-wrap gap-3">
                   <Button className="gap-2 rounded-full bg-coral text-white hover:bg-coral/90" asChild>
+                    <a href={ONLINE_ORDER_LINKS.greensboro} target="_blank" rel="noopener noreferrer">
+                      <ShoppingBag className="h-4 w-4" />
+                      Order Online
+                    </a>
+                  </Button>
+                  <Button
+                    variant="outline"
+                    className="gap-2 rounded-full border-white/25 bg-white/10 text-white hover:bg-white/20"
+                    asChild
+                  >
                     <Link to="/locations/greensboro">
-                      Preview Express Menu
+                      View Express Menu
                       <ArrowRight className="h-4 w-4" />
                     </Link>
+                  </Button>
+                  <Button
+                    variant="outline"
+                    className="gap-2 rounded-full border-white/25 bg-white/10 text-white hover:bg-white/20"
+                    asChild
+                  >
+                    <a href={EXPRESS_LOCATION.callUrl}>
+                      <Phone className="h-4 w-4" />
+                      Call
+                    </a>
                   </Button>
                   <Button
                     variant="outline"
@@ -282,7 +337,7 @@ export default function LocationsPage() {
                   src={EXPRESS_LOCATION.mapEmbedUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="h-64 w-full border-0"
+                  className="h-80 w-full border-0 lg:h-[420px]"
                 />
               </div>
             </div>

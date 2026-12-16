@@ -9,13 +9,16 @@ export type ExpressMenuItem = {
 
 export const EXPRESS_LOCATION = {
   brand: "Ocean Samurai Express",
+  googleName: "Ocean Samurai Express (Mongolian Grill & Sushi Taco)",
   tagline: "Fresh, Fast, Customizable",
-  address: "948 Walker Ave, Greensboro, NC 27403",
-  shortAddress: "948 Walker Ave · Greensboro, NC",
+  address: "948B Walker Ave, Greensboro, NC 27403",
+  shortAddress: "948B Walker Ave · Greensboro, NC",
+  phone: "+1 (336) 285-7957",
+  callUrl: "tel:+13362857957",
   mapUrl:
-    "https://www.google.com/maps/search/?api=1&query=948+Walker+Ave,+Greensboro,+NC+27403",
+    "https://www.google.com/maps/search/?api=1&query=Ocean+Samurai+Express+948B+Walker+Ave,+Greensboro,+NC+27403",
   mapEmbedUrl:
-    "https://www.google.com/maps?q=948+Walker+Ave,+Greensboro,+NC+27403&output=embed",
+    "https://www.google.com/maps?q=948B+Walker+Ave,+Greensboro,+NC+27403&output=embed",
   lunchSchedule: "Tuesday – Friday | 11:00 AM – 4:00 PM",
   disclaimer:
     "Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness.",
