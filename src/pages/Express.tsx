@@ -520,18 +520,44 @@ export default function ExpressPage() {
               </div>
 
               <p className="mt-4 text-xs font-semibold leading-relaxed text-cyan-100/75">
-                Order fresh at the counter at {EXPRESS_LOCATION.shortAddress}. Ask about our $10 &amp; $15 weekday lunch combos!
+                Dine-in or takeout at {EXPRESS_LOCATION.shortAddress}. Order online now or call {EXPRESS_LOCATION.phone}!
               </p>
 
-              <Button
-                className="mt-6 w-full rounded-full bg-coral text-white hover:bg-coral/90"
-                asChild
-              >
-                <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
-                  <Navigation className="mr-2 h-4 w-4" />
-                  Get Directions to Express
-                </a>
-              </Button>
+              <div className="mt-6 space-y-2.5">
+                <Button
+                  className="w-full gap-2 rounded-full bg-coral text-white hover:bg-coral/90"
+                  asChild
+                >
+                  <a href={ONLINE_ORDER_LINKS.greensboro} target="_blank" rel="noopener noreferrer">
+                    <ShoppingBag className="h-4 w-4" />
+                    Order Online (Toast)
+                  </a>
+                </Button>
+                <div className="grid grid-cols-2 gap-2">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="h-10 w-full gap-1.5 rounded-full border-white/25 bg-white/8 text-white hover:bg-white/15"
+                    asChild
+                  >
+                    <a href={EXPRESS_LOCATION.callUrl}>
+                      <Phone className="h-3.5 w-3.5" />
+                      Call
+                    </a>
+                  </Button>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="h-10 w-full gap-1.5 rounded-full border-white/25 bg-white/8 text-white hover:bg-white/15"
+                    asChild
+                  >
+                    <a href={EXPRESS_LOCATION.mapUrl} target="_blank" rel="noopener noreferrer">
+                      <Navigation className="h-3.5 w-3.5" />
+                      Directions
+                    </a>
+                  </Button>
+                </div>
+              </div>
             </SpotlightCard>
           </div>
         </div>

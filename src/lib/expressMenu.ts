@@ -32,7 +32,7 @@ export const EXPRESS_BOWL_PROTEINS = [
 ] as const;
 
 export const EXPRESS_STIR_FRY_SAUCES = [
-  { id: "mongolian", name: "Signature Mongolian BBQ", spicy: true },
+  { id: "mongolian", name: "Signature Mongolian BBQ", spicy: false },
   { id: "hibachi", name: "Hibachi", spicy: false },
   { id: "teriyaki", name: "Teriyaki", spicy: false },
 ] as const;
@@ -57,8 +57,8 @@ export const EXPRESS_BASES = [
 
 export const EXPRESS_FINISHERS = [
   { id: "yum-yum", name: "Yum Yum Sauce", spicy: false },
-  { id: "spicy-mayo", name: "Spicy Mayo", spicy: true },
-  { id: "sriracha", name: "Sriracha", spicy: true },
+  { id: "spicy-mayo", name: "Spicy Mayo Sauce", spicy: true },
+  { id: "sriracha", name: "Sriracha Sauce", spicy: true },
   { id: "nori-sesame", name: "Nori & Sesame", spicy: false },
   { id: "crispy-onions", name: "Crispy Fried Onions", spicy: false },
 ] as const;
