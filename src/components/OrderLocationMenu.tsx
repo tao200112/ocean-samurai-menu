@@ -19,7 +19,7 @@ type OrderLocationMenuProps = {
 const ORDER_LOCATIONS = [
   {
     name: "Christiansburg, VA",
-    address: "1635 N Franklin St",
+    address: "1635 N Franklin St, Suite A",
     note: "AYCE (Lunch $17.99 / Dinner $25.99) & À La Carte",
     url: ONLINE_ORDER_LINKS.christiansburg,
   },

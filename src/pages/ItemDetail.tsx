@@ -5,6 +5,8 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import menuData from "../../data/menu-completed.json";
 import { cn } from "@/lib/utils";
 import { OrderLocationMenu } from "@/components/OrderLocationMenu";
+import { applyDocumentSeo, getItemSeo, getNotFoundSeo } from "@/lib/seo";
+import { getStructuredDataForRoute } from "@/lib/structuredData";
 
 export default function ItemDetailPage() {
   const navigate = useNavigate();
@@ -14,9 +16,14 @@ export default function ItemDetailPage() {
 
   useEffect(() => {
     if (item) {
-      document.title = `${item.name} | Ocean Samurai`;
+      applyDocumentSeo(
+        getItemSeo(item),
+        getStructuredDataForRoute(`/menu/${item.id}`, { menuItem: item })
+      );
+    } else {
+      applyDocumentSeo(getNotFoundSeo(`/menu/${id || ""}`), null);
     }
-  }, [item]);
+  }, [item, id]);
 
   if (!item) {
     return (

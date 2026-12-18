@@ -55,8 +55,9 @@ export default function EntryPage() {
               </span>
             </div>
 
-            <h1 className="mt-5 font-serif text-4xl font-black leading-[1.04] tracking-[-0.035em] text-ocean-950 sm:text-6xl">
-              Choose Your <span className="text-ocean-600">Location.</span>
+            <h1 className="mt-5 font-serif text-4xl font-black leading-[1.06] tracking-[-0.035em] text-ocean-950 sm:text-5xl lg:text-6xl">
+              Japanese Hibachi, Sushi &amp; AYCE.{" "}
+              <span className="block text-ocean-600">Choose Your Location.</span>
             </h1>
 
             <p className="mx-auto mt-4 max-w-2xl text-base font-semibold leading-relaxed text-ocean-800 sm:text-lg">

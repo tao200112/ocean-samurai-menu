@@ -144,14 +144,14 @@ export default function MenuPage() {
           )}
           <div className="flex flex-wrap items-center gap-4">
             <Link
-              to={activeStore === "blacksburg" ? "/blacksburg" : "/christiansburg"}
+              to={activeStore === "blacksburg" ? "/locations/blacksburg" : "/locations/christiansburg"}
               className="inline-flex items-center gap-1 font-black text-cyan-200 transition hover:text-white"
             >
               {activeStore === "blacksburg" ? "Blacksburg Store" : "Christiansburg Store"}
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
             <Link
-              to="/express"
+              to="/locations/greensboro"
               className="inline-flex items-center gap-1 font-black text-coral transition hover:text-white"
             >
               Greensboro Express Menu
@@ -225,6 +225,22 @@ export default function MenuPage() {
       </div>
 
       <div className="mx-auto w-full max-w-7xl space-y-6 p-4 sm:p-6">
+        <header className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">
+              {activeStore === "blacksburg" ? "Blacksburg, VA · À La Carte Menu" : "Christiansburg & Blacksburg, VA"}
+            </p>
+            <h1 className="mt-1 font-serif text-3xl font-black tracking-[-0.03em] text-ocean-950 sm:text-4xl">
+              {activeStore === "blacksburg"
+                ? "Ocean Samurai Blacksburg Sushi & Hibachi Menu"
+                : "Ocean Samurai Sushi, Hibachi & AYCE Menu"}
+            </h1>
+          </div>
+          <p className="text-xs font-bold text-ocean-700 sm:text-sm">
+            {menuData.length} made-to-order rolls, nigiri, sashimi, hibachi &amp; starters
+          </p>
+        </header>
+
         {/* Contextual Surcharge Note for Sashimi / Add-ons */}
         {(activeCategory === "Sashimi" || activeCategory === "Add-ons") && (
           <div className="flex items-start gap-3 rounded-2xl border border-cyan-600/20 bg-cyan-50/90 p-4 text-sm font-semibold text-ocean-900">

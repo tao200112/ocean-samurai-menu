@@ -47,6 +47,8 @@ export function TopNav() {
           <img
             src="/logo.png"
             alt="Ocean Samurai Logo"
+            width={40}
+            height={40}
             className="h-10 w-10 rounded-full object-contain shadow-[0_0_18px_rgba(24,167,201,0.22)] transition-transform group-hover:scale-105"
           />
           <div className="min-w-0">
@@ -106,7 +108,7 @@ export function BottomNav() {
     { name: "Stores", path: "/", icon: Store },
     { name: "Menu", path: "/menu", icon: BookOpen },
     { name: "Order", path: "order", icon: ShoppingBag },
-    { name: "Express", path: "/express", icon: Sparkles },
+    { name: "Express", path: "/locations/greensboro", icon: Sparkles },
     { name: "AYCE", path: "/guide", icon: UtensilsCrossed },
     { name: "Map", path: "/locations", icon: MapPin },
   ];
@@ -159,7 +161,7 @@ export function SiteFooter() {
         <div className="grid gap-8 lg:grid-cols-[1.05fr_1.2fr_1fr]">
           <div>
             <Link to="/" className="inline-flex items-center gap-3">
-              <img src="/logo.png" alt="Ocean Samurai Logo" className="h-10 w-10 rounded-full object-contain" />
+              <img src="/logo.png" alt="Ocean Samurai Logo" width={40} height={40} loading="lazy" className="h-10 w-10 rounded-full object-contain" />
               <div>
                 <p className="font-serif text-2xl font-extrabold tracking-tight text-white">Ocean Samurai</p>
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-200/80">

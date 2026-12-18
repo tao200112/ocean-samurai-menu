@@ -8,10 +8,12 @@
       name="description"
       content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online."
     />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#07384e" />
-    <link rel="canonical" href="https://www.oceansam.net" />
+    <link rel="canonical" href="https://www.oceansam.net/" />
     <link rel="icon" type="image/png" href="/logo.png" />
     <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="preload" as="image" href="/home/hero-ocean-samurai.webp" fetchpriority="high" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -24,7 +26,7 @@
       property="og:description"
       content="Fresh Japanese hibachi, sushi, sashimi &amp; AYCE at Ocean Samurai in Christiansburg &amp; Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online."
     />
-    <meta property="og:url" content="https://www.oceansam.net" />
+    <meta property="og:url" content="https://www.oceansam.net/" />
     <meta
       property="og:image"
       content="https://www.oceansam.net/og/home.jpg"
@@ -54,260 +56,11 @@
       rel="stylesheet"
     />
 
-    <!-- Structured Data: Restaurant (3 Locations) + FAQPage -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Restaurant",
-            "@id": "https://www.oceansam.net/#christiansburg",
-            "name": "Ocean Samurai Christiansburg",
-            "url": "https://www.oceansam.net/locations/christiansburg",
-            "image": "https://www.oceansam.net/home/hero-ocean-samurai.webp",
-            "logo": "https://www.oceansam.net/logo.png",
-            "telephone": "+1-540-757-0888",
-            "priceRange": "$$",
-            "servesCuisine": ["Japanese", "Sushi", "Hibachi", "All You Can Eat"],
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "1635 N Franklin St",
-              "addressLocality": "Christiansburg",
-              "addressRegion": "VA",
-              "postalCode": "24073",
-              "addressCountry": "US"
-            },
-            "openingHoursSpecification": [
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
-                "opens": "11:00",
-                "closes": "15:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
-                "opens": "16:30",
-                "closes": "21:30"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Friday",
-                "opens": "11:00",
-                "closes": "15:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Friday",
-                "opens": "16:30",
-                "closes": "22:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Saturday",
-                "opens": "12:00",
-                "closes": "22:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Sunday",
-                "opens": "12:00",
-                "closes": "21:30"
-              }
-            ],
-            "hasMenu": "https://www.oceansam.net/menu?store=christiansburg",
-            "acceptsReservations": "True",
-            "sameAs": [
-              "https://www.instagram.com/ocean_samurai_cburg/",
-              "https://www.facebook.com/oceansamuraicburg"
-            ],
-            "potentialAction": {
-              "@type": "OrderAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://order.mealkeyway.com/customer/release/index?mid=444176796c4c484f7263385465686a317a626e542b673d3d#/main",
-                "actionPlatform": [
-                  "http://schema.org/DesktopWebPlatform",
-                  "http://schema.org/MobileWebPlatform"
-                ]
-              },
-              "deliveryMethod": ["http://purl.org/goodrelations/v1#DeliveryModePickUp"]
-            }
-          },
-          {
-            "@type": "Restaurant",
-            "@id": "https://www.oceansam.net/#blacksburg",
-            "name": "Ocean Samurai Blacksburg",
-            "url": "https://www.oceansam.net/locations/blacksburg",
-            "image": "https://www.oceansam.net/home/category-sushi-rolls.webp",
-            "logo": "https://www.oceansam.net/logo.png",
-            "telephone": "+1-540-951-0068",
-            "priceRange": "$$",
-            "servesCuisine": ["Japanese", "Sushi", "Sashimi", "Hibachi"],
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "1560 S Main St #116",
-              "addressLocality": "Blacksburg",
-              "addressRegion": "VA",
-              "postalCode": "24060",
-              "addressCountry": "US"
-            },
-            "openingHoursSpecification": [
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
-                "opens": "11:00",
-                "closes": "15:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
-                "opens": "16:30",
-                "closes": "21:30"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Friday",
-                "opens": "11:00",
-                "closes": "15:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Friday",
-                "opens": "16:30",
-                "closes": "22:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Saturday",
-                "opens": "12:00",
-                "closes": "22:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Sunday",
-                "opens": "12:00",
-                "closes": "21:30"
-              }
-            ],
-            "hasMenu": "https://www.oceansam.net/menu?store=blacksburg",
-            "acceptsReservations": "True",
-            "sameAs": [
-              "https://www.instagram.com/ocean_samurai_bburg/",
-              "https://www.facebook.com/oceansamuraibburg"
-            ],
-            "potentialAction": {
-              "@type": "OrderAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://order.mealkeyway.com/customer/release/index?mid=3662744853314365513176736830727a4e6c424744413d3d#/main",
-                "actionPlatform": [
-                  "http://schema.org/DesktopWebPlatform",
-                  "http://schema.org/MobileWebPlatform"
-                ]
-              },
-              "deliveryMethod": ["http://purl.org/goodrelations/v1#DeliveryModePickUp"]
-            }
-          },
-          {
-            "@type": "Restaurant",
-            "@id": "https://www.oceansam.net/#greensboro-express",
-            "name": "Ocean Samurai Express (Mongolian Grill & Sushi Taco)",
-            "description": "Fast-casual Japanese concept near UNCG in Greensboro, NC featuring build-your-own Mongolian grill & stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi nigiri.",
-            "url": "https://www.oceansam.net/locations/greensboro",
-            "image": "https://www.oceansam.net/home/express-sushi-tacos.webp",
-            "logo": "https://www.oceansam.net/logo.png",
-            "telephone": "+1-336-285-7957",
-            "priceRange": "$",
-            "servesCuisine": ["Japanese", "Mongolian Grill", "Sushi Tacos", "Stir-Fry Bowls", "Aburi Nigiri"],
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "948B Walker Ave",
-              "addressLocality": "Greensboro",
-              "addressRegion": "NC",
-              "postalCode": "27403",
-              "addressCountry": "US"
-            },
-            "openingHoursSpecification": [
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-                "opens": "11:00",
-                "closes": "22:00"
-              },
-              {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": "Sunday",
-                "opens": "11:00",
-                "closes": "00:30"
-              }
-            ],
-            "hasMenu": "https://www.oceansam.net/locations/greensboro",
-            "potentialAction": {
-              "@type": "OrderAction",
-              "target": {
-                "@type": "EntryPoint",
-                "urlTemplate": "https://order.toasttab.com/online/kazoku-japanese-restaurant-948-walker-avenue",
-                "actionPlatform": [
-                  "http://schema.org/DesktopWebPlatform",
-                  "http://schema.org/MobileWebPlatform"
-                ]
-              },
-              "deliveryMethod": ["http://purl.org/goodrelations/v1#DeliveryModePickUp"]
-            }
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "https://www.oceansam.net/#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Does the Blacksburg location offer All-You-Can-Eat (AYCE)?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Blacksburg currently offers regular À La Carte dining and fast online pickup only. Full All-You-Can-Eat Lunch ($17.99) and Dinner ($25.99) is available at our Christiansburg location (1635 N Franklin St)."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Are you open on Tuesdays?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes — both our Blacksburg location (11:00 AM–3:00 PM and 4:30 PM–9:30 PM) and Ocean Samurai Express in Greensboro (11:00 AM–10:00 PM) are open on Tuesdays. Christiansburg is closed on Tuesdays, while Blacksburg and Greensboro Express are closed on Mondays."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How is Ocean Samurai Express in Greensboro different from the Virginia restaurants?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Ocean Samurai Express (948B Walker Ave, Greensboro, NC near UNCG) is our dedicated fast-casual Mongolian grill & sushi taco concept featuring build-your-own stir-fry bowls starting at $9.99, 10 Signature Sushi Tacos, flame-seared Aburi Nigiri, and $10/$15 Tue–Fri lunch combos — with online pickup ordering available now."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do you accommodate large groups or birthday celebrations?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes! We love hosting family gatherings, Virginia Tech & UNCG group dinners, and birthday celebrations. For larger parties, we recommend calling Christiansburg at (540) 757-0888, Blacksburg at (540) 951-0068, or Greensboro Express at (336) 285-7957 ahead of time so we can prepare for your group."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can you accommodate food allergies or dietary preferences?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We offer cooked hibachi entrées, vegetarian rolls, gluten-friendly options, and customizable bowls. Please inform your server of any allergies before ordering—or leave a note in your online pickup order—so our kitchen can take extra care."
-                }
-              }
-            ]
-          }
-        ]
-      }
-    </script>
+    <!-- Structured Data (replaced per route during SSR prerender & runtime navigation) -->
+    <script id="route-structured-data" type="application/ld+json">{}</script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

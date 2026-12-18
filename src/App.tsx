@@ -3,17 +3,20 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { lazy } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./components/layout/Layout";
-import EntryPage from "./pages/Entry";
-import ChristiansburgPage from "./pages/Christiansburg";
-import BlacksburgPage from "./pages/Blacksburg";
-import ExpressPage from "./pages/Express";
-import MenuPage from "./pages/Menu";
-import LocationsPage from "./pages/Locations";
-import GuidePage from "./pages/Guide";
-import ItemDetailPage from "./pages/ItemDetail";
-import HiringPage from "./pages/Hiring";
+
+const EntryPage = lazy(() => import("./pages/Entry"));
+const ChristiansburgPage = lazy(() => import("./pages/Christiansburg"));
+const BlacksburgPage = lazy(() => import("./pages/Blacksburg"));
+const ExpressPage = lazy(() => import("./pages/Express"));
+const MenuPage = lazy(() => import("./pages/Menu"));
+const LocationsPage = lazy(() => import("./pages/Locations"));
+const GuidePage = lazy(() => import("./pages/Guide"));
+const ItemDetailPage = lazy(() => import("./pages/ItemDetail"));
+const HiringPage = lazy(() => import("./pages/Hiring"));
+const NotFoundPage = lazy(() => import("./pages/NotFound"));
 
 export default function App() {
   return (
@@ -33,7 +36,7 @@ export default function App() {
           <Route path="/guide" element={<GuidePage />} />
           <Route path="/hiring" element={<HiringPage />} />
           <Route path="/menu/:id" element={<ItemDetailPage />} />
-          <Route path="*" element={<EntryPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

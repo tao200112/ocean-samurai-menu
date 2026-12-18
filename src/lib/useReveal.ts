@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 
 /**
- * Observes all `.rv` elements inside the document and adds `.in` when scrolled into view.
+ * Progressively reveals below-the-fold `.rv` elements on scroll while keeping
+ * above-the-fold and SSR-rendered content immediately visible for LCP & SEO.
  */
 export function useScrollReveal(deps: unknown[] = []) {
   useEffect(() => {
@@ -13,7 +14,10 @@ export function useScrollReveal(deps: unknown[] = []) {
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     if (prefersReduced || typeof IntersectionObserver === "undefined") {
-      elements.forEach((el) => el.classList.add("in"));
+      elements.forEach((el) => {
+        el.classList.remove("rv-pending");
+        el.classList.add("in");
+      });
       return;
     }
 
@@ -21,6 +25,7 @@ export function useScrollReveal(deps: unknown[] = []) {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            entry.target.classList.remove("rv-pending");
             entry.target.classList.add("in");
             observer.unobserve(entry.target);
           }
@@ -32,8 +37,10 @@ export function useScrollReveal(deps: unknown[] = []) {
     elements.forEach((el) => {
       const rect = el.getBoundingClientRect();
       if (rect.top < window.innerHeight * 0.96) {
+        el.classList.remove("rv-pending");
         el.classList.add("in");
       } else {
+        el.classList.add("rv-pending");
         observer.observe(el);
       }
     });

@@ -41,11 +41,11 @@ const LOCATIONS: Location[] = [
     id: "christiansburg",
     name: "Ocean Samurai Christiansburg",
     shortName: "Christiansburg, VA",
-    address: "1635 N Franklin St, Christiansburg, VA 24073",
+    address: "1635 N Franklin St, Suite A, Christiansburg, VA 24073",
     phone: "+1 (540) 757-0888",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=1635+N+Franklin+St,+Christiansburg,+VA+24073",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=1635+N+Franklin+St+Suite+A,+Christiansburg,+VA+24073",
     mapEmbedUrl:
-      "https://www.google.com/maps?q=1635+N+Franklin+St,+Christiansburg,+VA+24073&output=embed",
+      "https://www.google.com/maps?q=1635+N+Franklin+St+Suite+A,+Christiansburg,+VA+24073&output=embed",
     callUrl: "tel:+15407570888",
     orderUrl: ONLINE_ORDER_LINKS.christiansburg,
     ayceStatus: "AYCE & À La Carte",
@@ -268,7 +268,7 @@ export default function LocationsPage() {
                   </p>
                   <div className="divide-y divide-white/10 text-xs sm:text-sm">
                     {[
-                      { day: "Sunday", time: "11:00 AM – 12:30 AM" },
+                      { day: "Sunday", time: "11:00 AM – 10:00 PM" },
                       { day: "Monday", time: "Closed" },
                       { day: "Tuesday", time: "11:00 AM – 10:00 PM" },
                       { day: "Wednesday", time: "11:00 AM – 10:00 PM" },

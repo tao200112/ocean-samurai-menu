@@ -1,16 +1,59 @@
 {
-  "rewrites": [
-    { "source": "/express", "destination": "/express/index.html" },
-    { "source": "/greensboro", "destination": "/greensboro/index.html" },
-    { "source": "/locations/greensboro", "destination": "/locations/greensboro/index.html" },
-    { "source": "/christiansburg", "destination": "/christiansburg/index.html" },
-    { "source": "/locations/christiansburg", "destination": "/locations/christiansburg/index.html" },
-    { "source": "/blacksburg", "destination": "/blacksburg/index.html" },
-    { "source": "/locations/blacksburg", "destination": "/locations/blacksburg/index.html" },
-    { "source": "/menu", "destination": "/menu/index.html" },
-    { "source": "/locations", "destination": "/locations/index.html" },
-    { "source": "/guide", "destination": "/guide/index.html" },
-    { "source": "/hiring", "destination": "/hiring/index.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/christiansburg",
+      "destination": "/locations/christiansburg",
+      "permanent": true
+    },
+    {
+      "source": "/blacksburg",
+      "destination": "/locations/blacksburg",
+      "permanent": true
+    },
+    {
+      "source": "/express",
+      "destination": "/locations/greensboro",
+      "permanent": true
+    },
+    {
+      "source": "/greensboro",
+      "destination": "/locations/greensboro",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(home|og|menu)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    }
   ]
 }

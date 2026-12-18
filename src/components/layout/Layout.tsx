@@ -2,27 +2,8 @@ import { Suspense, useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { TopNav, BottomNav, SiteFooter } from "./Navigation";
 import { ScrollProgressBar } from "@/components/ScrollProgressBar";
-import { DEFAULT_OG_IMAGE, getRouteSeo } from "@/lib/seo";
-
-function upsertMetaTag(attr: "name" | "property", key: string, content: string) {
-  let tag = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
-  if (!tag) {
-    tag = document.createElement("meta");
-    tag.setAttribute(attr, key);
-    document.head.appendChild(tag);
-  }
-  tag.setAttribute("content", content);
-}
-
-function upsertCanonical(href: string) {
-  let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-  if (!link) {
-    link = document.createElement("link");
-    link.setAttribute("rel", "canonical");
-    document.head.appendChild(link);
-  }
-  link.setAttribute("href", href);
-}
+import { applyDocumentSeo, getRouteSeo, HOMEPAGE_FAQS } from "@/lib/seo";
+import { getStructuredDataForRoute } from "@/lib/structuredData";
 
 function PageFallback() {
   return (
@@ -36,19 +17,15 @@ export default function Layout() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    const seo = getRouteSeo(pathname);
-    const ogImage = seo.ogImage || DEFAULT_OG_IMAGE;
+    const normalized = pathname !== "/" ? pathname.replace(/\/+$/, "") : "/";
 
-    document.title = seo.title;
-    upsertMetaTag("name", "description", seo.description);
-    upsertCanonical(seo.canonical);
-    upsertMetaTag("property", "og:title", seo.title);
-    upsertMetaTag("property", "og:description", seo.description);
-    upsertMetaTag("property", "og:url", seo.canonical);
-    upsertMetaTag("property", "og:image", ogImage);
-    upsertMetaTag("name", "twitter:title", seo.title);
-    upsertMetaTag("name", "twitter:description", seo.description);
-    upsertMetaTag("name", "twitter:image", ogImage);
+    if (!normalized.startsWith("/menu/")) {
+      const seo = getRouteSeo(normalized);
+      const structuredData = getStructuredDataForRoute(normalized, {
+        faqs: normalized === "/" ? HOMEPAGE_FAQS : undefined,
+      });
+      applyDocumentSeo(seo, structuredData);
+    }
 
     if (hash) {
       const target = document.getElementById(hash.slice(1));

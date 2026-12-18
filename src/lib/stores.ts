@@ -51,16 +51,16 @@ export const STORES: Record<StoreId, StoreInfo> = {
     tagline: "All-You-Can-Eat Sushi & Hibachi",
     description:
       "Our full-service Christiansburg dining room featuring All-You-Can-Eat Lunch & Dinner plus regular à la carte and online pickup.",
-    address: "1635 N Franklin St, Christiansburg, VA 24073",
-    streetAddress: "1635 N Franklin St",
+    address: "1635 N Franklin St, Suite A, Christiansburg, VA 24073",
+    streetAddress: "1635 N Franklin St, Suite A",
     phone: "+1 (540) 757-0888",
     callUrl: "tel:+15407570888",
     mapUrl:
-      "https://www.google.com/maps/search/?api=1&query=1635+N+Franklin+St,+Christiansburg,+VA+24073",
+      "https://www.google.com/maps/search/?api=1&query=1635+N+Franklin+St+Suite+A,+Christiansburg,+VA+24073",
     mapEmbedUrl:
-      "https://www.google.com/maps?q=1635+N+Franklin+St,+Christiansburg,+VA+24073&output=embed",
+      "https://www.google.com/maps?q=1635+N+Franklin+St+Suite+A,+Christiansburg,+VA+24073&output=embed",
     orderUrl: ONLINE_ORDER_LINKS.christiansburg,
-    path: "/christiansburg",
+    path: "/locations/christiansburg",
     seoPath: "/locations/christiansburg",
     menuPath: "/menu?store=christiansburg",
     heroImage: "/home/hero-ocean-samurai.webp",
@@ -107,7 +107,7 @@ export const STORES: Record<StoreId, StoreInfo> = {
     mapEmbedUrl:
       "https://www.google.com/maps?q=1560+S+Main+St+%23116,+Blacksburg,+VA+24060&output=embed",
     orderUrl: ONLINE_ORDER_LINKS.blacksburg,
-    path: "/blacksburg",
+    path: "/locations/blacksburg",
     seoPath: "/locations/blacksburg",
     menuPath: "/menu?store=blacksburg",
     heroImage: "/home/category-sushi-rolls.webp",
@@ -152,9 +152,9 @@ export const STORES: Record<StoreId, StoreInfo> = {
     mapUrl: EXPRESS_LOCATION.mapUrl,
     mapEmbedUrl: EXPRESS_LOCATION.mapEmbedUrl,
     orderUrl: ONLINE_ORDER_LINKS.greensboro,
-    path: "/express",
+    path: "/locations/greensboro",
     seoPath: "/locations/greensboro",
-    menuPath: "/express",
+    menuPath: "/locations/greensboro",
     heroImage: "/home/express-sushi-tacos.webp",
     highlights: [
       "Build-Your-Own Stir-Fry Bowls from $9.99",
@@ -163,13 +163,12 @@ export const STORES: Record<StoreId, StoreInfo> = {
     ],
     closedDayLabel: "Mon: Closed",
     compactHours: [
-      "Tue–Sat: 11:00 AM–10:00 PM",
-      "Sun: 11:00 AM–12:30 AM",
+      "Tue–Sun: 11:00 AM–10:00 PM",
     ],
     scheduleNote: "Mon: Closed · Lunch Combos Tue–Fri 11AM–4PM",
     isComingSoon: false,
     hours: [
-      { day: "Sunday", time: "11:00 AM – 12:30 AM" },
+      { day: "Sunday", time: "11:00 AM – 10:00 PM" },
       { day: "Monday", time: "Closed" },
       { day: "Tuesday", time: "11:00 AM – 10:00 PM" },
       { day: "Wednesday", time: "11:00 AM – 10:00 PM" },

@@ -1,4 +1,5 @@
 import routeSeoData from "./routeSeoData.json";
+import type { MenuItemSchemaInput } from "./structuredData";
 
 export const SITE_URL = "https://www.oceansam.net";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og/home.jpg`;
@@ -8,6 +9,9 @@ export type RouteSeo = {
   description: string;
   canonical: string;
   ogImage?: string;
+  preloadImage?: string;
+  robots?: string;
+  isNotFound?: boolean;
 };
 
 export type FaqItem = {
@@ -26,17 +30,122 @@ export type CustomerReview = {
 
 export const ROUTE_SEO: Record<string, RouteSeo> = routeSeoData;
 
+export function getNotFoundSeo(pathname: string): RouteSeo {
+  return {
+    title: "Page Not Found | Ocean Samurai",
+    description:
+      "The requested page could not be found. Explore Ocean Samurai locations in Christiansburg & Blacksburg, VA and Greensboro, NC.",
+    canonical: `${SITE_URL}${pathname}`,
+    ogImage: DEFAULT_OG_IMAGE,
+    robots: "noindex, follow",
+    isNotFound: true,
+  };
+}
+
+export function getItemSeo(item: MenuItemSchemaInput): RouteSeo {
+  const rawTitle = `${item.name} — ${item.category} | Ocean Samurai`;
+  const title = rawTitle.length <= 64 ? rawTitle : `${item.name} | Ocean Samurai`;
+  const baseDesc =
+    item.description_short ||
+    item.description_long ||
+    `${item.name} (${item.category}) made fresh to order.`;
+  const suffix = " Available at Ocean Samurai in Christiansburg & Blacksburg, VA.";
+  const combined = `${baseDesc.replace(/\.*$/, ".")}${suffix}`;
+  const description =
+    combined.length <= 160 ? combined : `${combined.slice(0, 157).trimEnd()}...`;
+  const ogImage = item.image?.main
+    ? `${SITE_URL}${item.image.main}`
+    : `${SITE_URL}/og/menu.jpg`;
+
+  return {
+    title,
+    description,
+    canonical: `${SITE_URL}/menu/${item.id}`,
+    ogImage,
+    preloadImage: item.image?.main,
+    robots: "index, follow",
+  };
+}
+
 export function getRouteSeo(pathname: string): RouteSeo {
-  if (ROUTE_SEO[pathname]) {
-    return ROUTE_SEO[pathname];
-  }
-  if (pathname.startsWith("/menu/")) {
+  const normalized = pathname !== "/" ? pathname.replace(/\/+$/, "") : "/";
+  if (ROUTE_SEO[normalized]) {
     return {
-      ...ROUTE_SEO["/menu"],
-      canonical: `${SITE_URL}${pathname}`,
+      robots: "index, follow",
+      ...ROUTE_SEO[normalized],
     };
   }
-  return ROUTE_SEO["/"];
+  if (normalized.startsWith("/menu/")) {
+    return {
+      ...ROUTE_SEO["/menu"],
+      canonical: `${SITE_URL}${normalized}`,
+      robots: "index, follow",
+    };
+  }
+  return getNotFoundSeo(normalized);
+}
+
+function upsertMetaTag(attr: "name" | "property", key: string, content: string) {
+  let tag = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
+  if (!tag) {
+    tag = document.createElement("meta");
+    tag.setAttribute(attr, key);
+    document.head.appendChild(tag);
+  }
+  tag.setAttribute("content", content);
+}
+
+function upsertCanonical(href: string) {
+  let link = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+  if (!link) {
+    link = document.createElement("link");
+    link.setAttribute("rel", "canonical");
+    document.head.appendChild(link);
+  }
+  link.setAttribute("href", href);
+}
+
+function upsertStructuredData(data: Record<string, unknown> | null) {
+  const existing = document.head.querySelector<HTMLScriptElement>(
+    'script[type="application/ld+json"]'
+  );
+  if (!data) {
+    existing?.remove();
+    return;
+  }
+  const json = JSON.stringify(data);
+  if (existing) {
+    existing.textContent = json;
+  } else {
+    const script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.id = "route-structured-data";
+    script.textContent = json;
+    document.head.appendChild(script);
+  }
+}
+
+export function applyDocumentSeo(
+  seo: RouteSeo,
+  structuredData?: Record<string, unknown> | null
+) {
+  const ogImage = seo.ogImage || DEFAULT_OG_IMAGE;
+
+  document.title = seo.title;
+  upsertMetaTag("name", "description", seo.description);
+  upsertMetaTag("name", "robots", seo.robots || "index, follow");
+  upsertCanonical(seo.canonical);
+  upsertMetaTag("property", "og:title", seo.title);
+  upsertMetaTag("property", "og:description", seo.description);
+  upsertMetaTag("property", "og:url", seo.canonical);
+  upsertMetaTag("property", "og:image", ogImage);
+  upsertMetaTag("name", "twitter:title", seo.title);
+  upsertMetaTag("name", "twitter:description", seo.description);
+  upsertMetaTag("name", "twitter:image", ogImage);
+
+  if (structuredData !== undefined) {
+    upsertStructuredData(structuredData);
+  }
 }
 
 export const HOMEPAGE_FAQS: FaqItem[] = [
@@ -44,7 +153,7 @@ export const HOMEPAGE_FAQS: FaqItem[] = [
     id: "blacksburg-ayce",
     question: "Does the Blacksburg location offer All-You-Can-Eat (AYCE)?",
     answer:
-      "Blacksburg currently offers regular À La Carte dining and fast online pickup only. Full All-You-Can-Eat Lunch ($17.99) and Dinner ($25.99) is available at our Christiansburg location (1635 N Franklin St).",
+      "Blacksburg currently offers regular À La Carte dining and fast online pickup only. Full All-You-Can-Eat Lunch ($17.99) and Dinner ($25.99) is available at our Christiansburg location (1635 N Franklin St, Suite A).",
   },
   {
     id: "open-tuesdays",

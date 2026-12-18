@@ -241,7 +241,7 @@ export default function BlacksburgPage() {
             </div>
           </div>
           <Link
-            to="/christiansburg"
+            to="/locations/christiansburg"
             className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-black text-cyan-200 transition hover:bg-white/20 hover:text-white"
           >
             View Christiansburg AYCE

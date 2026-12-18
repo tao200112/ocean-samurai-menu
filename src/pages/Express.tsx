@@ -176,7 +176,7 @@ export default function ExpressPage() {
                 </a>
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="h-3.5 w-3.5 text-cyan-700" />
-                  Mon: Closed &middot; Tue–Sat 11AM–10PM &middot; Sun 11AM–12:30AM
+                  Mon: Closed &middot; Tue–Sun 11AM–10PM
                 </span>
               </p>
             </div>
