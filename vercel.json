@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    { "source": "/express", "destination": "/express/index.html" },
+    { "source": "/greensboro", "destination": "/greensboro/index.html" },
+    { "source": "/locations/greensboro", "destination": "/locations/greensboro/index.html" },
+    { "source": "/christiansburg", "destination": "/christiansburg/index.html" },
+    { "source": "/locations/christiansburg", "destination": "/locations/christiansburg/index.html" },
+    { "source": "/blacksburg", "destination": "/blacksburg/index.html" },
+    { "source": "/locations/blacksburg", "destination": "/locations/blacksburg/index.html" },
+    { "source": "/menu", "destination": "/menu/index.html" },
+    { "source": "/locations", "destination": "/locations/index.html" },
+    { "source": "/guide", "destination": "/guide/index.html" },
+    { "source": "/hiring", "destination": "/hiring/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

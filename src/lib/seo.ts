@@ -1,5 +1,7 @@
+import routeSeoData from "./routeSeoData.json";
+
 export const SITE_URL = "https://www.oceansam.net";
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/home/hero-ocean-samurai.webp`;
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/og/home.jpg`;
 
 export type RouteSeo = {
   title: string;
@@ -22,99 +24,7 @@ export type CustomerReview = {
   highlight: string;
 };
 
-export const ROUTE_SEO: Record<string, RouteSeo> = {
-  "/": {
-    title: "Ocean Samurai | Japanese Hibachi, Sushi & AYCE in VA & NC",
-    description:
-      "Fresh Japanese hibachi, sushi, sashimi & AYCE at Ocean Samurai in Christiansburg & Blacksburg, VA, plus Ocean Samurai Express in Greensboro, NC. Order online.",
-    canonical: SITE_URL,
-    ogImage: `${SITE_URL}/home/hero-ocean-samurai.webp`,
-  },
-  "/christiansburg": {
-    title:
-      "Ocean Samurai Christiansburg | AYCE Sushi, Sashimi & Hibachi in Christiansburg, VA",
-    description:
-      "Visit Ocean Samurai in Christiansburg, VA (1635 N Franklin St) for Lunch ($17.99) & Dinner ($25.99) All-You-Can-Eat sushi, sashimi, hibachi & online pickup.",
-    canonical: `${SITE_URL}/locations/christiansburg`,
-    ogImage: `${SITE_URL}/home/hero-ocean-samurai.webp`,
-  },
-  "/locations/christiansburg": {
-    title:
-      "Ocean Samurai Christiansburg | AYCE Sushi, Sashimi & Hibachi in Christiansburg, VA",
-    description:
-      "Visit Ocean Samurai in Christiansburg, VA (1635 N Franklin St) for Lunch ($17.99) & Dinner ($25.99) All-You-Can-Eat sushi, sashimi, hibachi & online pickup.",
-    canonical: `${SITE_URL}/locations/christiansburg`,
-    ogImage: `${SITE_URL}/home/hero-ocean-samurai.webp`,
-  },
-  "/blacksburg": {
-    title:
-      "Ocean Samurai Blacksburg | Fresh Sushi, Sashimi & Hibachi in Blacksburg, VA",
-    description:
-      "Dine in or order online pickup at Ocean Samurai Blacksburg (1560 S Main St #116) near Virginia Tech for fresh sushi rolls, sashimi, and Japanese hibachi.",
-    canonical: `${SITE_URL}/locations/blacksburg`,
-    ogImage: `${SITE_URL}/home/category-sushi-rolls.webp`,
-  },
-  "/locations/blacksburg": {
-    title:
-      "Ocean Samurai Blacksburg | Fresh Sushi, Sashimi & Hibachi in Blacksburg, VA",
-    description:
-      "Dine in or order online pickup at Ocean Samurai Blacksburg (1560 S Main St #116) near Virginia Tech for fresh sushi rolls, sashimi, and Japanese hibachi.",
-    canonical: `${SITE_URL}/locations/blacksburg`,
-    ogImage: `${SITE_URL}/home/category-sushi-rolls.webp`,
-  },
-  "/express": {
-    title:
-      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
-    description:
-      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
-    canonical: `${SITE_URL}/locations/greensboro`,
-    ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
-  },
-  "/greensboro": {
-    title:
-      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
-    description:
-      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
-    canonical: `${SITE_URL}/locations/greensboro`,
-    ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
-  },
-  "/locations/greensboro": {
-    title:
-      "Ocean Samurai Express Greensboro | Mongolian Grill Bowls, Sushi Tacos & Aburi in NC",
-    description:
-      "Order online or visit Ocean Samurai Express at 948B Walker Ave near UNCG in Greensboro, NC for build-your-own bowls, 10 signature sushi tacos & aburi nigiri.",
-    canonical: `${SITE_URL}/locations/greensboro`,
-    ogImage: `${SITE_URL}/home/express-sushi-tacos.webp`,
-  },
-  "/menu": {
-    title: "Menu | Ocean Samurai Japanese Hibachi & Sushi Bar (VA)",
-    description:
-      "Browse Ocean Samurai's full sushi, sashimi, signature rolls, hibachi, appetizers, and All-You-Can-Eat menu for Christiansburg and Blacksburg, VA.",
-    canonical: `${SITE_URL}/menu`,
-    ogImage: `${SITE_URL}/home/category-nigiri-sashimi.webp`,
-  },
-  "/locations": {
-    title: "Locations & Hours | Ocean Samurai in Christiansburg, Blacksburg & Greensboro",
-    description:
-      "Find addresses, daily hours, phone numbers, maps, and online ordering for Ocean Samurai in Christiansburg & Blacksburg, VA and Greensboro Express, NC.",
-    canonical: `${SITE_URL}/locations`,
-    ogImage: `${SITE_URL}/home/location-order-table.webp`,
-  },
-  "/guide": {
-    title: "All-You-Can-Eat Sushi & Hibachi Guide | Ocean Samurai Christiansburg",
-    description:
-      "View Lunch ($17.99) and Dinner ($25.99) All-You-Can-Eat pricing, kids rates, and dining guidelines at Ocean Samurai in Christiansburg, VA.",
-    canonical: `${SITE_URL}/guide`,
-    ogImage: `${SITE_URL}/home/ayce-spread.webp`,
-  },
-  "/hiring": {
-    title: "Careers & Hiring | Ocean Samurai in VA & NC",
-    description:
-      "Join the Ocean Samurai hospitality team across Christiansburg & Blacksburg, VA and Ocean Samurai Express in Greensboro, NC.",
-    canonical: `${SITE_URL}/hiring`,
-    ogImage: `${SITE_URL}/home/hiring-team-table.webp`,
-  },
-};
+export const ROUTE_SEO: Record<string, RouteSeo> = routeSeoData;
 
 export function getRouteSeo(pathname: string): RouteSeo {
   if (ROUTE_SEO[pathname]) {
