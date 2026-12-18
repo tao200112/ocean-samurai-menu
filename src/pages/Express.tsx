@@ -273,13 +273,23 @@ export default function ExpressPage() {
                         type="button"
                         onClick={() => setProteinId(bowl.id)}
                         className={cn(
-                          "flex items-center justify-between rounded-2xl border px-4 py-3.5 text-left transition-all",
+                          "group flex items-center justify-between gap-3 rounded-2xl border p-2.5 pr-4 text-left transition-all",
                           active
                             ? "border-ocean-900 bg-ocean-900 text-white shadow-md"
                             : "border-ocean-900/10 bg-white text-ocean-950 hover:border-cyan-500/40 hover:bg-cyan-50/50"
                         )}
                       >
-                        <span className="text-base font-black">{bowl.name}</span>
+                        <div className="flex items-center gap-3">
+                          <div className="h-14 w-[74px] shrink-0 overflow-hidden rounded-xl bg-ocean-950/90 ring-1 ring-black/10">
+                            <img
+                              src={bowl.image}
+                              alt={bowl.name}
+                              loading="lazy"
+                              className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            />
+                          </div>
+                          <span className="text-base font-black">{bowl.name}</span>
+                        </div>
                         <span className={cn("text-xl font-black", active ? "text-cyan-200" : "text-ocean-700")}>
                           ${bowl.price.toFixed(2)}
                         </span>
@@ -467,7 +477,15 @@ export default function ExpressPage() {
                 </button>
               </div>
 
-              <h3 className="mt-2 font-serif text-3xl font-black text-white">{selectedProtein.name}</h3>
+              <div className="mt-4 overflow-hidden rounded-2xl bg-black/30 ring-1 ring-white/10">
+                <img
+                  src={selectedProtein.image}
+                  alt={selectedProtein.name}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </div>
+
+              <h3 className="mt-4 font-serif text-3xl font-black text-white">{selectedProtein.name}</h3>
 
               <div className="mt-5 space-y-3 border-y border-white/12 py-5 text-sm">
                 <div className="flex items-baseline justify-between gap-3">
@@ -583,29 +601,39 @@ export default function ExpressPage() {
                 <SpotlightCard
                   key={combo.name}
                   className={cn(
-                    "rv flex flex-col justify-between rounded-[1.75rem] p-6 shadow-lg",
+                    "rv group flex flex-col justify-between overflow-hidden rounded-[1.75rem] shadow-lg",
                     isFeat
                       ? "bg-ocean-900 text-white shadow-ocean-900/25"
                       : "border border-white/80 bg-white/95 text-ocean-950 shadow-ocean-900/8"
                   )}
                 >
                   <div>
-                    {isFeat && (
-                      <span className="mb-3 inline-block rounded-full bg-coral px-3 py-0.5 text-[10px] font-black uppercase tracking-wider text-white">
-                        Best Value
-                      </span>
-                    )}
-                    <h3 className="text-xl font-black">{combo.name}</h3>
-                    <p
-                      className={cn(
-                        "mt-2 text-sm font-semibold leading-relaxed",
-                        isFeat ? "text-cyan-50/85" : "text-ocean-700"
+                    <div className="relative aspect-[4/3] w-full overflow-hidden bg-ocean-950/90">
+                      <img
+                        src={combo.image}
+                        alt={combo.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      {isFeat && (
+                        <span className="absolute left-3.5 top-3.5 inline-block rounded-full bg-coral px-3 py-1 text-[10px] font-black uppercase tracking-wider text-white shadow-md">
+                          Best Value
+                        </span>
                       )}
-                    >
-                      {combo.description}
-                    </p>
+                    </div>
+                    <div className="p-5 pb-0 sm:p-6 sm:pb-0">
+                      <h3 className="text-xl font-black">{combo.name}</h3>
+                      <p
+                        className={cn(
+                          "mt-2 text-sm font-semibold leading-relaxed",
+                          isFeat ? "text-cyan-50/85" : "text-ocean-700"
+                        )}
+                      >
+                        {combo.description}
+                      </p>
+                    </div>
                   </div>
-                  <p className={cn("mt-6 font-serif text-4xl font-black", isFeat ? "text-cyan-200" : "text-ocean-950")}>
+                  <p className={cn("p-5 pt-4 font-serif text-4xl font-black sm:p-6 sm:pt-5", isFeat ? "text-cyan-200" : "text-ocean-950")}>
                     {combo.price}
                   </p>
                 </SpotlightCard>
@@ -664,21 +692,37 @@ export default function ExpressPage() {
             </div>
           </div>
 
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
             {filteredTacos.map((taco) => (
               <div
                 key={taco.name}
-                className="rv rounded-2xl border border-ocean-900/10 bg-[#f6fcfd] p-5 transition hover:border-cyan-500/40 hover:bg-white hover:shadow-md"
+                className="rv group flex flex-col overflow-hidden rounded-2xl border border-ocean-900/10 bg-[#f6fcfd] transition hover:border-cyan-500/40 hover:bg-white hover:shadow-lg sm:flex-row sm:items-stretch"
               >
-                <div className="flex items-baseline gap-2">
-                  <h3 className="text-lg font-black text-ocean-950">{taco.name}</h3>
-                  <TagBadges tags={taco.tags} />
-                  <span className="dotted-leader" />
-                  <span className="text-lg font-black text-ocean-900">{taco.price}</span>
-                </div>
-                {taco.description && (
-                  <p className="mt-1.5 text-sm font-semibold text-ocean-700">{taco.description}</p>
+                {taco.image && (
+                  <div className="aspect-[4/3] w-full shrink-0 overflow-hidden bg-ocean-950/90 sm:w-44 md:w-48">
+                    <img
+                      src={taco.image}
+                      alt={taco.name}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
                 )}
+                <div className="flex flex-1 flex-col justify-center p-4 sm:p-5">
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <h3 className="text-lg font-black text-ocean-950">{taco.name}</h3>
+                    <TagBadges tags={taco.tags} />
+                    <span className="dotted-leader" />
+                    {taco.price && (
+                      <span className="text-lg font-black text-ocean-900">{taco.price}</span>
+                    )}
+                  </div>
+                  {taco.description && (
+                    <p className="mt-1.5 text-sm font-semibold leading-relaxed text-ocean-700">
+                      {taco.description}
+                    </p>
+                  )}
+                </div>
               </div>
             ))}
           </div>
@@ -708,11 +752,28 @@ export default function ExpressPage() {
 
             <div className="mt-7 space-y-4">
               {EXPRESS_ABURI_NIGIRI.map((item) => (
-                <div key={item.name} className="flex items-baseline gap-2 border-b border-ocean-900/10 pb-3">
-                  <span className="text-lg font-black text-ocean-950">{item.name}</span>
-                  <TagBadges tags={item.tags} />
-                  <span className="dotted-leader" />
-                  <span className="text-lg font-black text-ocean-900">{item.price}</span>
+                <div
+                  key={item.name}
+                  className="group flex items-center gap-3.5 border-b border-ocean-900/10 pb-3.5"
+                >
+                  {item.image && (
+                    <div className="h-14 w-[74px] shrink-0 overflow-hidden rounded-xl bg-ocean-950/90 shadow-sm ring-1 ring-ocean-900/10">
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-1 items-baseline gap-2">
+                    <span className="text-lg font-black text-ocean-950">{item.name}</span>
+                    <TagBadges tags={item.tags} />
+                    <span className="dotted-leader" />
+                    {item.price && (
+                      <span className="text-lg font-black text-ocean-900">{item.price}</span>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -728,11 +789,25 @@ export default function ExpressPage() {
             <h3 className="mt-1 font-serif text-3xl font-black text-ocean-950">Appetizers</h3>
             <div className="mt-5 space-y-3">
               {EXPRESS_APPETIZERS.map((item) => (
-                <div key={item.name} className="flex items-baseline gap-2">
-                  <span className="text-sm font-bold text-ocean-900">{item.name}</span>
-                  <TagBadges tags={item.tags} />
-                  <span className="dotted-leader" />
-                  <span className="text-base font-black text-ocean-950">{item.price}</span>
+                <div key={item.name} className="flex items-center gap-3">
+                  {item.image && (
+                    <div className="h-12 w-16 shrink-0 overflow-hidden rounded-lg bg-ocean-950/90 shadow-sm ring-1 ring-ocean-900/10">
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-1 items-baseline gap-2">
+                    <span className="text-sm font-bold text-ocean-900">{item.name}</span>
+                    <TagBadges tags={item.tags} />
+                    <span className="dotted-leader" />
+                    {item.price && (
+                      <span className="text-base font-black text-ocean-950">{item.price}</span>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -743,11 +818,25 @@ export default function ExpressPage() {
             <h3 className="mt-1 font-serif text-3xl font-black text-ocean-950">Salads</h3>
             <div className="mt-5 space-y-3">
               {EXPRESS_SALADS.map((item) => (
-                <div key={item.name} className="flex items-baseline gap-2">
-                  <span className="text-sm font-bold text-ocean-900">{item.name}</span>
-                  <TagBadges tags={item.tags} />
-                  <span className="dotted-leader" />
-                  <span className="text-base font-black text-ocean-950">{item.price}</span>
+                <div key={item.name} className="flex items-center gap-3">
+                  {item.image && (
+                    <div className="h-12 w-16 shrink-0 overflow-hidden rounded-lg bg-ocean-950/90 shadow-sm ring-1 ring-ocean-900/10">
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-1 items-baseline gap-2">
+                    <span className="text-sm font-bold text-ocean-900">{item.name}</span>
+                    <TagBadges tags={item.tags} />
+                    <span className="dotted-leader" />
+                    {item.price && (
+                      <span className="text-base font-black text-ocean-950">{item.price}</span>
+                    )}
+                  </div>
                 </div>
               ))}
             </div>
@@ -757,12 +846,33 @@ export default function ExpressPage() {
             <div>
               <p className="text-xs font-black uppercase tracking-[0.2em] text-cyan-700">Refreshments</p>
               <h3 className="mt-1 font-serif text-3xl font-black text-ocean-950">Beverages</h3>
-              <div className="mt-5 space-y-3">
+              <div className="mt-5 space-y-3.5">
                 {EXPRESS_BEVERAGES.map((item) => (
-                  <div key={item.name} className="flex items-baseline gap-2">
-                    <span className="text-sm font-bold text-ocean-900">{item.name}</span>
-                    <span className="dotted-leader" />
-                    <span className="text-base font-black text-ocean-950">{item.price}</span>
+                  <div key={item.name} className="flex items-start gap-3">
+                    {item.image && (
+                      <div className="h-12 w-16 shrink-0 overflow-hidden rounded-lg bg-ocean-950/90 shadow-sm ring-1 ring-ocean-900/10">
+                        <img
+                          src={item.image}
+                          alt={item.name}
+                          loading="lazy"
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                    )}
+                    <div className="flex-1">
+                      <div className="flex items-baseline gap-2">
+                        <span className="text-sm font-bold text-ocean-900">{item.name}</span>
+                        {item.price && <span className="dotted-leader" />}
+                        {item.price && (
+                          <span className="text-base font-black text-ocean-950">{item.price}</span>
+                        )}
+                      </div>
+                      {item.description && (
+                        <p className="mt-0.5 text-xs font-semibold text-ocean-700">
+                          {item.description}
+                        </p>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>

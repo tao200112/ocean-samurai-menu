@@ -2,9 +2,10 @@ export type ExpressTag = "spicy" | "raw" | "veg";
 
 export type ExpressMenuItem = {
   name: string;
-  price: string;
+  price?: string;
   description?: string;
   tags?: ExpressTag[];
+  image?: string;
 };
 
 export const EXPRESS_LOCATION = {
@@ -25,10 +26,10 @@ export const EXPRESS_LOCATION = {
 } as const;
 
 export const EXPRESS_BOWL_PROTEINS = [
-  { id: "chicken", name: "Chicken Bowl", price: 9.99 },
-  { id: "veggie", name: "Veggie Bowl", price: 11.99 },
-  { id: "steak", name: "Steak Bowl", price: 13.99 },
-  { id: "shrimp", name: "Shrimp Bowl", price: 13.99 },
+  { id: "chicken", name: "Chicken Bowl", price: 9.99, image: "/menu/express/bowls/chicken-bowl.jpg" },
+  { id: "veggie", name: "Veggie Bowl", price: 11.99, image: "/menu/express/bowls/veggie-bowl.jpg" },
+  { id: "steak", name: "Steak Bowl", price: 13.99, image: "/menu/express/bowls/steak-bowl.jpg" },
+  { id: "shrimp", name: "Shrimp Bowl", price: 13.99, image: "/menu/express/bowls/shrimp-bowl.jpg" },
 ] as const;
 
 export const EXPRESS_STIR_FRY_SAUCES = [
@@ -76,86 +77,196 @@ export const EXPRESS_SUSHI_TACOS: ExpressMenuItem[] = [
     name: "Greensboro Taco",
     price: "$5.49",
     description: "Crab, cucumber, avocado, cream cheese & eel sauce.",
+    image: "/menu/express/tacos/greensboro-taco.jpg",
   },
   {
     name: "Spicy Crab Taco",
     price: "$5.49",
     description: "Spicy crab, cucumber, avocado, tempura crisps & spicy mayo.",
     tags: ["spicy"],
+    image: "/menu/express/tacos/spicy-crab-taco.jpg",
   },
   {
     name: "Vegetable Taco",
     price: "$4.99",
     description: "Cucumber, avocado & Japanese pickled radish.",
     tags: ["veg"],
+    image: "/menu/express/tacos/vegetable-taco.jpg",
   },
   {
     name: "Crab Rangoon Taco",
     price: "$5.49",
     description: "Crab, cream cheese, tempura crisps & eel sauce.",
+    image: "/menu/express/tacos/crab-rangoon-taco.jpg",
   },
   {
     name: "Shrimp Tempura Taco",
     price: "$5.99",
     description: "Shrimp tempura, cucumber, avocado & eel sauce.",
+    image: "/menu/express/tacos/shrimp-tempura-taco.jpg",
   },
   {
     name: "Salmon Taco",
     price: "$5.99",
     description: "Salmon, cucumber & avocado.",
     tags: ["raw"],
+    image: "/menu/express/tacos/salmon-taco.jpg",
   },
   {
     name: "Spicy Salmon Taco",
     price: "$6.49",
     description: "Spicy salmon, cucumber, avocado & spicy mayo.",
     tags: ["spicy", "raw"],
+    image: "/menu/express/tacos/spicy-salmon-taco.jpg",
   },
   {
     name: "Tuna Taco",
     price: "$5.99",
     description: "Tuna, cucumber & avocado.",
     tags: ["raw"],
+    image: "/menu/express/tacos/tuna-taco.jpg",
   },
   {
     name: "Spicy Tuna Taco",
     price: "$6.49",
     description: "Spicy tuna, cucumber, avocado & spicy mayo.",
     tags: ["spicy", "raw"],
+    image: "/menu/express/tacos/spicy-tuna-taco.jpg",
   },
   {
     name: "Eel Taco",
     price: "$5.99",
     description: "Eel, cucumber, avocado & eel sauce.",
+    image: "/menu/express/tacos/eel-taco.jpg",
   },
 ];
 
 export const EXPRESS_ABURI_NIGIRI: ExpressMenuItem[] = [
-  { name: "Aburi Salmon", price: "$5.99", tags: ["raw"] },
-  { name: "Aburi Tuna", price: "$6.49", tags: ["raw"] },
-  { name: "Aburi Kani (Crab Stick)", price: "$4.99" },
-  { name: "Aburi Eel", price: "$6.49" },
+  {
+    name: "Aburi Salmon",
+    price: "$5.99",
+    tags: ["raw"],
+    image: "/menu/express/aburi-nigiri/aburi-salmon.jpg",
+  },
+  {
+    name: "Aburi Tuna",
+    price: "$6.49",
+    tags: ["raw"],
+    image: "/menu/express/aburi-nigiri/aburi-tuna.jpg",
+  },
+  {
+    name: "Aburi Kani (Crab Stick)",
+    price: "$4.99",
+    image: "/menu/express/aburi-nigiri/aburi-kani.jpg",
+  },
+  {
+    name: "Aburi Eel",
+    price: "$6.49",
+    image: "/menu/express/aburi-nigiri/aburi-eel.jpg",
+  },
 ];
 
 export const EXPRESS_APPETIZERS: ExpressMenuItem[] = [
-  { name: "Beef Dumplings (3 pcs)", price: "$3.99" },
-  { name: "Spring Rolls (2 pcs)", price: "$2.99", tags: ["veg"] },
-  { name: "Edamame", price: "$4.99", tags: ["veg"] },
-  { name: "Shrimp Shumai (3 pcs)", price: "$3.99" },
-  { name: "Shrimp Tempura (2 pcs)", price: "$4.99" },
-  { name: "Crab Rangoon (3 pcs)", price: "$3.99" },
+  {
+    name: "Beef Dumplings (3 pcs)",
+    price: "$3.99",
+    image: "/menu/express/appetizers/beef-dumplings.jpg",
+  },
+  {
+    name: "Spring Rolls (2 pcs)",
+    price: "$2.99",
+    tags: ["veg"],
+    image: "/menu/express/appetizers/spring-rolls.jpg",
+  },
+  {
+    name: "Edamame",
+    price: "$4.99",
+    tags: ["veg"],
+    image: "/menu/express/appetizers/edamame.jpg",
+  },
+  {
+    name: "Shrimp Shumai (3 pcs)",
+    price: "$3.99",
+    image: "/menu/express/appetizers/shrimp-shumai.jpg",
+  },
+  {
+    name: "Shrimp Tempura (2 pcs)",
+    price: "$4.99",
+    image: "/menu/express/appetizers/shrimp-tempura.jpg",
+  },
+  {
+    name: "Crab Rangoon (3 pcs)",
+    price: "$3.99",
+    image: "/menu/express/appetizers/crab-rangoon.jpg",
+  },
 ];
 
 export const EXPRESS_SALADS: ExpressMenuItem[] = [
-  { name: "Seaweed Salad", price: "$4.99", tags: ["veg"] },
-  { name: "Avocado Salad", price: "$5.99", tags: ["veg"] },
-  { name: "Spicy Octopus Salad", price: "$6.49", tags: ["spicy"] },
-  { name: "Squid Salad", price: "$6.49" },
+  {
+    name: "Seaweed Salad",
+    price: "$4.99",
+    tags: ["veg"],
+    image: "/menu/express/salads/seaweed-salad.jpg",
+  },
+  {
+    name: "Avocado Salad",
+    price: "$5.99",
+    tags: ["veg"],
+    image: "/menu/express/salads/avocado-salad.jpg",
+  },
+  {
+    name: "Spicy Octopus Salad",
+    price: "$6.49",
+    tags: ["spicy"],
+    image: "/menu/express/salads/spicy-octopus-salad.jpg",
+  },
+  {
+    name: "Squid Salad",
+    price: "$6.49",
+    image: "/menu/express/salads/squid-salad.jpg",
+  },
 ];
 
 export const EXPRESS_BEVERAGES: ExpressMenuItem[] = [
-  { name: "Japanese Ramune Soda", price: "$3.49" },
-  { name: "Canned Soda", price: "$1.99" },
+  {
+    name: "Japanese Ramune Soda",
+    price: "$3.49",
+    image: "/menu/express/beverages/ramune-soda.jpg",
+  },
+  {
+    name: "Gold Peak Sweet Tea",
+    description: "16.9 fl oz bottle · Real Brewed Tea",
+    image: "/menu/express/beverages/gold-peak-sweet-tea.jpg",
+  },
+  {
+    name: "Pepsi Can",
+    price: "$1.99",
+    image: "/menu/express/beverages/pepsi-can.jpg",
+  },
+  {
+    name: "Coke Can",
+    price: "$1.99",
+    image: "/menu/express/beverages/coke-can.jpg",
+  },
+  {
+    name: "Diet Coke Can",
+    price: "$1.99",
+    image: "/menu/express/beverages/diet-coke-can.jpg",
+  },
+  {
+    name: "Sprite Can",
+    price: "$1.99",
+    image: "/menu/express/beverages/sprite-can.jpg",
+  },
+  {
+    name: "Dr Pepper Can",
+    price: "$1.99",
+    image: "/menu/express/beverages/dr-pepper-can.jpg",
+  },
+  {
+    name: "Bottled Water",
+    image: "/menu/express/beverages/bottled-water.jpg",
+  },
 ];
 
 export const EXPRESS_LUNCH_SPECIALS = [
@@ -163,21 +274,25 @@ export const EXPRESS_LUNCH_SPECIALS = [
     name: "Samurai Bowl Combo",
     price: "$10",
     description: "Chicken Bowl + Canned Soda",
+    image: "/menu/express/lunch-specials/samurai-bowl-combo.jpg",
   },
   {
     name: "Samurai Signature Combo",
     price: "$15",
     description: "Chicken Bowl + Any 1 Sushi Taco + Canned Soda",
     featured: true,
+    image: "/menu/express/lunch-specials/samurai-signature-combo.jpg",
   },
   {
     name: "Taco Duo",
     price: "$10",
     description: "Any 2 Sushi Tacos + Canned Soda",
+    image: "/menu/express/lunch-specials/taco-duo.jpg",
   },
   {
     name: "Taco Trio",
     price: "$15",
     description: "Any 3 Sushi Tacos + Canned Soda",
+    image: "/menu/express/lunch-specials/taco-trio.jpg",
   },
 ] as const;
