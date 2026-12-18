@@ -4,7 +4,7 @@ export const ONLINE_ORDER_LINKS = {
   blacksburg:
     "https://order.mealkeyway.com/customer/release/index?mid=3662744853314365513176736830727a4e6c424744413d3d#/main",
   greensboro:
-    "https://order.toasttab.com/online/kazoku-japanese-restaurant-948-walker-avenue",
+    "https://order.toasttab.com/online/oceansamuraigso",
 } as const;
 
 export const ORDER_SELECTION_PATH = "/locations#order";
