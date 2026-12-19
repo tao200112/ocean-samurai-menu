@@ -155,7 +155,7 @@ export const STORES: Record<StoreId, StoreInfo> = {
     path: "/locations/greensboro",
     seoPath: "/locations/greensboro",
     menuPath: "/locations/greensboro",
-    heroImage: "/home/express-sushi-tacos.webp",
+    heroImage: "/home/express-greensboro-hero.jpg",
     highlights: [
       "Build-Your-Own Stir-Fry Bowls from $9.99",
       "10 Crispy Nori Signature Sushi Tacos",

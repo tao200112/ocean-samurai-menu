@@ -218,7 +218,7 @@ export const GREENSBORO_RESTAURANT_SCHEMA = {
   description:
     "Fast-casual Japanese concept near UNCG in Greensboro, NC featuring build-your-own Mongolian grill & stir-fry bowls, 10 signature sushi tacos, and flame-seared aburi nigiri.",
   url: `${SITE_URL}/locations/greensboro`,
-  image: `${SITE_URL}/home/express-sushi-tacos.webp`,
+  image: `${SITE_URL}/home/express-greensboro-hero.jpg`,
   logo: `${SITE_URL}/logo.png`,
   telephone: "+1-336-285-7957",
   priceRange: "$",

@@ -200,70 +200,112 @@ export default function EntryPage() {
 
                     {/* Store Entry Actions */}
                     <div className="mt-6 space-y-2.5">
-                      <Button
-                        size="lg"
-                        className={cn(
-                          "h-12 w-full gap-2 whitespace-nowrap rounded-full text-sm font-black",
-                          isExpress
-                            ? "bg-coral text-white hover:bg-coral/90"
-                            : "bg-ocean-900 text-white hover:bg-ocean-800"
-                        )}
-                        asChild
-                      >
-                        <Link to={store.seoPath}>
-                          Enter {store.shortName}
-                          <ArrowRight className="h-4 w-4" />
-                        </Link>
-                      </Button>
-
-                      <div className="grid grid-cols-2 gap-2">
-                        {store.orderUrl ? (
+                      {isExpress && store.orderUrl ? (
+                        <>
                           <Button
-                            variant="outline"
-                            size="sm"
-                            className={cn(
-                              "h-10 w-full gap-1.5 whitespace-nowrap rounded-full",
-                              isExpress
-                                ? "border-white/25 bg-white/10 text-white hover:bg-white/20"
-                                : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
-                            )}
+                            size="lg"
+                            className="h-12 w-full gap-2 whitespace-nowrap rounded-full bg-coral text-sm font-black text-white shadow-lg shadow-coral/25 hover:bg-coral/90"
                             asChild
                           >
                             <a href={store.orderUrl} target="_blank" rel="noopener noreferrer">
-                              <ShoppingBag className="h-3.5 w-3.5" />
+                              <ShoppingBag className="h-4 w-4" />
                               Order Online
                             </a>
                           </Button>
-                        ) : (
+
+                          <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-[minmax(0,1fr)_auto]">
+                            <Button
+                              variant="outline"
+                              size="sm"
+                              className="h-10 w-full gap-1.5 whitespace-nowrap rounded-full border-white/25 bg-white/8 px-3.5 text-xs font-normal text-cyan-100 hover:bg-white/15"
+                              asChild
+                            >
+                              <Link to={store.seoPath}>
+                                Enter {store.shortName}
+                                <ArrowRight className="h-3.5 w-3.5" />
+                              </Link>
+                            </Button>
+                            <Button
+                              variant="outline"
+                              size="sm"
+                              className="h-10 w-full gap-1.5 whitespace-nowrap rounded-full border-white/25 bg-white/8 px-3.5 text-xs font-normal text-white hover:bg-white/15"
+                              asChild
+                            >
+                              <a href={store.mapUrl} target="_blank" rel="noopener noreferrer">
+                                <Navigation className="h-3.5 w-3.5" />
+                                Directions
+                              </a>
+                            </Button>
+                          </div>
+                        </>
+                      ) : (
+                        <>
                           <Button
-                            variant="outline"
-                            size="sm"
-                            className="h-10 w-full gap-1.5 whitespace-nowrap rounded-full border-white/25 bg-white/8 text-white hover:bg-white/15"
+                            size="lg"
+                            className={cn(
+                              "h-12 w-full gap-2 whitespace-nowrap rounded-full text-sm font-black",
+                              isExpress
+                                ? "bg-coral text-white hover:bg-coral/90"
+                                : "bg-ocean-900 text-white hover:bg-ocean-800"
+                            )}
                             asChild
                           >
-                            <Link to="/locations/greensboro#bowl-builder">
-                              <Sparkles className="h-3.5 w-3.5" />
-                              Build Bowl
+                            <Link to={store.seoPath}>
+                              Enter {store.shortName}
+                              <ArrowRight className="h-4 w-4" />
                             </Link>
                           </Button>
-                        )}
-                        <Button
-                          variant="outline"
-                          size="sm"
-                          className={cn(
-                            "h-10 w-full gap-1.5 whitespace-nowrap rounded-full",
-                            isExpress
-                              ? "border-white/25 bg-white/8 text-white hover:bg-white/15"
-                              : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
-                          )}
-                          asChild
-                        >
-                          <a href={store.mapUrl} target="_blank" rel="noopener noreferrer">
-                            <Navigation className="h-3.5 w-3.5" />
-                            Directions
-                          </a>
-                        </Button>
-                      </div>
+
+                          <div className="grid grid-cols-2 gap-2">
+                            {store.orderUrl ? (
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                className={cn(
+                                  "h-10 w-full gap-1.5 whitespace-nowrap rounded-full",
+                                  isExpress
+                                    ? "border-white/25 bg-white/10 text-white hover:bg-white/20"
+                                    : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
+                                )}
+                                asChild
+                              >
+                                <a href={store.orderUrl} target="_blank" rel="noopener noreferrer">
+                                  <ShoppingBag className="h-3.5 w-3.5" />
+                                  Order Online
+                                </a>
+                              </Button>
+                            ) : (
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                className="h-10 w-full gap-1.5 whitespace-nowrap rounded-full border-white/25 bg-white/8 text-white hover:bg-white/15"
+                                asChild
+                              >
+                                <Link to="/locations/greensboro#bowl-builder">
+                                  <Sparkles className="h-3.5 w-3.5" />
+                                  Build Bowl
+                                </Link>
+                              </Button>
+                            )}
+                            <Button
+                              variant="outline"
+                              size="sm"
+                              className={cn(
+                                "h-10 w-full gap-1.5 whitespace-nowrap rounded-full",
+                                isExpress
+                                  ? "border-white/25 bg-white/8 text-white hover:bg-white/15"
+                                  : "border-ocean-900/15 bg-white text-ocean-900 hover:bg-cyan-50"
+                              )}
+                              asChild
+                            >
+                              <a href={store.mapUrl} target="_blank" rel="noopener noreferrer">
+                                <Navigation className="h-3.5 w-3.5" />
+                                Directions
+                              </a>
+                            </Button>
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 </SpotlightCard>

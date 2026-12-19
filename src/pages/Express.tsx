@@ -182,7 +182,7 @@ export default function ExpressPage() {
             </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-coral px-7 text-white shadow-lg shadow-coral/25 hover:bg-coral/90" asChild>
+              <Button size="lg" className="gap-2 whitespace-nowrap rounded-full bg-coral px-7 font-black text-white shadow-lg shadow-coral/25 hover:bg-coral/90" asChild>
                 <a href={ONLINE_ORDER_LINKS.greensboro} target="_blank" rel="noopener noreferrer">
                   <ShoppingBag className="h-4 w-4" />
                   Order Online
@@ -226,16 +226,11 @@ export default function ExpressPage() {
             </div>
           </div>
 
-          <div className="rv d1 relative isolate mx-auto w-full max-w-[540px] pb-16 sm:pb-24">
+          <div className="rv d1 relative isolate mx-auto w-full max-w-[580px]">
             <img
-              src="/home/express-sushi-tacos.webp"
-              alt="Ocean Samurai Express Signature Crispy Nori Sushi Tacos"
-              className="relative z-0 w-[86%] rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/20 ring-1 ring-white/80"
-            />
-            <img
-              src="/home/express-aburi-nigiri.webp"
-              alt="Flame-Seared Aburi Nigiri at Ocean Samurai Express Greensboro"
-              className="absolute bottom-0 right-0 z-10 w-[56%] rounded-[1.75rem] border-[6px] border-[#dff5fa] object-cover shadow-2xl shadow-ocean-900/25"
+              src="/home/express-greensboro-hero.jpg"
+              alt="Ocean Samurai Express Greensboro spread with stir-fry noodles, rice bowl, signature crispy nori sushi tacos, aburi nigiri, gyoza, crab rangoon, and spring rolls"
+              className="w-full rounded-[2rem] object-cover shadow-2xl shadow-ocean-900/20 ring-1 ring-white/80"
             />
           </div>
         </div>
